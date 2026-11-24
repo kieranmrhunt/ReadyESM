@@ -41,7 +41,7 @@ using ReadyESM, Test, Dates, SHA
     @test !config.atmosphere_moist_mass_coupling
     @test config.atmosphere_saturation_law == :mixed_phase
     @test config.atmosphere_convection == :betts_miller_sigma_rh_v1
-    @test config.atmosphere_convection_upper_relative_humidity == 0.5
+    @test config.atmosphere_convection_upper_relative_humidity == 0.6
     @test config.atmosphere_convection_lower_relative_humidity == 0.7
     @test config.atmosphere_convection_transition_top_sigma == 0.3
     @test config.atmosphere_convection_transition_bottom_sigma == 0.7

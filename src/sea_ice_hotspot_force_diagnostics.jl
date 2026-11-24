@@ -345,6 +345,10 @@ function save_sea_ice_hotspot_force_diagnostics(
             end
             variable[:, :] = values[:, :, column]
         end
+        dataset.attrib["strain_invariant_definition"] =
+            "raw strain-rate invariant before the viscosity floor"
+        dataset.attrib["replacement_pressure_definition"] =
+            "ice strength times raw strain divided by max(raw strain, minimum strain)"
         dataset.attrib["diagnostic_phase"] =
             "after final SplitRK momentum solve and before dynamic/thermodynamic ice update"
         dataset.attrib["force_convention"] =

@@ -20,8 +20,12 @@ struct ElastoViscoPlasticRheology{FT, IP} <: AbstractRheology
     max_relaxation_parameter :: FT # maximum number of substeps expressed as the dynamic coefficient
     relaxation_strength :: FT # strength of the relaxation parameter
     pressure_formulation :: IP # formulation of ice pressure
-    ElastoViscoPlasticRheology(P::FT, C::FT, e::FT, Δ_min::FT, α⁻::FT, α⁺::FT, c::FT, ip::IP) where {FT, IP}  =
-        new{FT, IP}(P, C, e, Δ_min, α⁻, α⁺, c, ip)
+    function ElastoViscoPlasticRheology(P::FT, C::FT, e::FT, Δ_min::FT,
+                                         α⁻::FT, α⁺::FT, c::FT, ip::IP) where {FT, IP}
+        isfinite(Δ_min) && Δ_min > zero(FT) ||
+            throw(ArgumentError("minimum_plastic_stress must be finite and positive"))
+        return new{FT, IP}(P, C, e, Δ_min, α⁻, α⁺, c, ip)
+    end
 end
 
 function Base.show(io::IO, evpr::ElastoViscoPlasticRheology{FT}) where FT
@@ -96,6 +100,7 @@ Keyword Arguments
 - `minimum_plastic_stress`: Minimum value for the visco-plastic parameter.
                             Limits the maximum viscosity of the ice, transitioning
                             the rheology from plastic to viscous behavior.
+                            Must be finite and strictly positive.
                             Default: `2e-9`.
 - `min_relaxation_parameter`: Minimum value for the relaxation parameter `α`.
                               Default: `50`.
@@ -262,14 +267,17 @@ end
     # Visco - Plastic parameter
     # if Δ is very small we assume a linear viscous response
     # adding a minimum Δ_min (at Centers)
-    Δᶜᶜᶜ = max(sqrt(δᶜᶜᶜ^2 + sᶜᶜᶜ^2 * e⁻²), Δm)
+    Δrawᶜᶜᶜ = sqrt(δᶜᶜᶜ^2 + sᶜᶜᶜ^2 * e⁻²)
+    Δᶜᶜᶜ = max(Δrawᶜᶜᶜ, Δm)
     Δᶠᶠᶜ = max(sqrt(δᶠᶠᶜ^2 + sᶠᶠᶜ^2 * e⁻²), Δm)
     Pᶜᶜᶜ = @inbounds P[i, j, 1]
     Pᶠᶠᶜ = ℑxyᶠᶠᵃ(i, j, 1, grid, P)
 
     @inbounds fields.ζᶠᶠᶜ[i, j, 1] = Pᶠᶠᶜ / 2Δᶠᶠᶜ
     @inbounds fields.ζᶜᶜᶜ[i, j, 1] = Pᶜᶜᶜ / 2Δᶜᶜᶜ
-    @inbounds fields.Δ[i, j, 1] = Δᶜᶜᶜ
+    # Replacement pressure uses the physical strain invariant, including zero.
+    # The viscosity floor belongs only in the viscosity denominator above.
+    @inbounds fields.Δ[i, j, 1] = Δrawᶜᶜᶜ
 end
 
 function finalize_rheology!(fields, ::ElastoViscoPlasticRheology)
@@ -285,7 +293,9 @@ end
     Pᶜᶜᶜ = @inbounds fields.P[i, j, k]
     Δᶜᶜᶜ = @inbounds fields.Δ[i, j, k]
     Δm   = r.minimum_plastic_stress
-    return Pᶜᶜᶜ * Δᶜᶜᶜ / (Δᶜᶜᶜ + Δm)
+    # Use the same regularization as viscosity: replacement pressure = 2ζΔraw.
+    # Lemieux and Dupont (2020), equations 4–5, doi:10.5194/gmd-13-1763-2020.
+    return Pᶜᶜᶜ * (Δᶜᶜᶜ / max(Δᶜᶜᶜ, Δm))
 end
 
 # Compute the visco-plastic stresses for a slab sea ice model.

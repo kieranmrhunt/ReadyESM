@@ -527,6 +527,10 @@ function save_sea_ice_mechanics_diagnostics(callback, path::AbstractString)
         peak_j[:] = callback.peak_j
         peak_Ah.attrib["units"] = "m"
         peak_Ah[:] = callback.peak_area_equivalent_thickness
+        dataset.attrib["strain_invariant_definition"] =
+            "raw strain-rate invariant before the viscosity floor"
+        dataset.attrib["replacement_pressure_definition"] =
+            "ice strength times raw strain divided by max(raw strain, minimum strain)"
         dataset.attrib["diagnostic_phase"] =
             "after coupled update; EVP auxiliaries are from the most recent momentum solve"
         dataset.attrib["observer_mutates_live_state"] = Int8(0)

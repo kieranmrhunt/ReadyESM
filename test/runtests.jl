@@ -1,6 +1,9 @@
 using ReadyESM
 using Test
 
+include("conservative_humidity_floor.jl")
+include("conservative_humidity_expanded.jl")
+
 include("precompile_mode.jl")
 include("lazy_plotting_first_load.jl")
 include("precipitation_dispatch_paths.jl")
@@ -91,6 +94,8 @@ include("precipitation_diagnostics.jl")
 include("precipitation_pressure.jl")
 include("large_scale_melt_cooling.jl")
 include("sea_ice_branch_types.jl")
+include("sea_ice_consistent_pressure.jl")
+include("sea_ice_physical_limits.jl")
 include("sea_ice_lead_closing.jl")
 include("sea_ice_lead_closing_hemispheric.jl")
 include("sea_ice_branch_observer.jl")
@@ -107,5 +112,6 @@ include("radiative_surface_albedo_diagnostic.jl")
 include("seasonal_vegetation.jl")
 include("tiedtke_bechtold_column.jl")
 include("tiedtke_bechtold_stage1b.jl")
+include("progress_flush.jl")
 include("climate_writer/runtests.jl")
 println("READYESM_CPU_SUITE_PASS")

@@ -9,6 +9,22 @@ realistic bathymetry, active momentum/tracer transport, and dynamic/advected sea
 Ocean temperature and salinity are in degrees Celsius and practical salinity.
 """
 
+struct _FlushingProgressCallback{P}
+    progress::P
+end
+
+function (cb::_FlushingProgressCallback)(sim)
+    result = cb.progress(sim)
+    logger = Base.CoreLogging.current_logger()
+    if hasproperty(logger, :stream)
+        stream = getproperty(logger, :stream)
+        stream isa IO && flush(stream)
+    end
+    flush(stdout)
+    flush(stderr)
+    return result
+end
+
 const _TROPICAL_SEA_ICE_MAXIMUM_ABSOLUTE_LATITUDE_DEGREES = 30.0
 
 """
@@ -2607,7 +2623,7 @@ function build_dynamic_esm(config::ExperimentConfig; steps::Union{Nothing, Int} 
     _bind_dynamic_restart_identity!(earth_model, config)
     Oceananigans.add_callback!(
         simulation,
-        ClimaOcean.Progress(),
+        _FlushingProgressCallback(ClimaOcean.Progress()),
         Oceananigans.TimeInterval(86_400),
     )
     budget_sample_every_n_steps = if !isnothing(steps) &&

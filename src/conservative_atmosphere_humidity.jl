@@ -1,13 +1,16 @@
 """
-Remove negative grid-space specific humidity without changing the Gaussian-area
-mean of any sigma layer.
+Remove negative grid-space specific humidity without changing the computed
+Gaussian-area mean of any sigma layer.
 
 Spectral transforms can produce small negative humidity values. Simply clipping
 them to zero adds water to the grid state used by physics and radiation. This
 scheme removes the negatives and reduces the remaining positive values in the
-same layer by the exact amount introduced by clipping. No vertical water
-transfer is made, and a layer whose pre-clipping global mean is non-positive is
-set to zero.
+same layer according to the computed weighted means. No vertical water
+transfer is made, and a layer whose computed pre-clipping global mean is
+non-positive is set to zero when the computed positive mean differs. At
+subnormal magnitudes both weighted means can round to the same value despite
+real-arithmetic cancellation; equal computed means retain the small positive
+values instead of inventing a correction from rounded zeros.
 """
 struct LayerConservativeHumidityHoleFilling{W, Q, L} <:
        SpeedyWeather.AbstractHoleFilling
@@ -45,6 +48,17 @@ function LayerConservativeHumidityHoleFilling(
     )
 end
 
+@inline function _conservative_humidity_layer_scale(original, positive)
+    # An all-positive layer has equal computed means even when its mean is
+    # smaller than eps(Float32). Preserve it exactly, including subnormals.
+    original == positive && return one(positive)
+    if !(isfinite(original) && isfinite(positive))
+        return original + positive
+    end
+    positive > zero(positive) || return zero(positive)
+    return max(original, zero(original)) / positive
+end
+
 function SpeedyWeather.hole_filling!(
     humidity,
     scheme::LayerConservativeHumidityHoleFilling,
@@ -60,8 +74,10 @@ function SpeedyWeather.hole_filling!(
     scheme.weighted_humidity .= q .* weights
     sum!(scheme.positive_layer_mean, scheme.weighted_humidity)
 
-    scheme.layer_scale .= max.(scheme.original_layer_mean, zero(eltype(q))) ./
-        max.(scheme.positive_layer_mean, eps(eltype(q)))
+    scheme.layer_scale .= _conservative_humidity_layer_scale.(
+        scheme.original_layer_mean,
+        scheme.positive_layer_mean,
+    )
     q .*= scheme.layer_scale
     return nothing
 end

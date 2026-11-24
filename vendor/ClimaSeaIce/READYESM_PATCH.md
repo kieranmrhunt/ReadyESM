@@ -1,5 +1,14 @@
 # ReadyESM patch
 
+The EVP viscosity kernel retains the raw strain invariant for replacement
+pressure. Viscosity keeps its existing maximum-denominator regularization.
+Replacement pressure uses the same denominator, giving P * raw / max(raw,
+minimum), consistent with equations 4–5 of Lemieux and Dupont (2020),
+doi:10.5194/gmd-13-1763-2020. It is zero at rest and reaches the ice strength
+at and above the threshold. This also removes the former mixed use of a
+maximum denominator in viscosity and an additive denominator in pressure.
+The diagnostic strain invariant is the raw value in this revision.
+
 Based on ClimaSeaIce 0.5.8, tree
 `220b3720187532df0ed33bc48fb262c342e31bb8`. Runtime source, package metadata,
 README and license are retained; upstream examples and tests are omitted.

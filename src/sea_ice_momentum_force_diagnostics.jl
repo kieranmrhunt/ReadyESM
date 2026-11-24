@@ -834,6 +834,10 @@ function save_sea_ice_momentum_force_diagnostics(
             callback.coordinates.longitude[callback.hotspot_i, callback.hotspot_j]
         dataset.attrib["hotspot_latitude_degrees_north"] =
             callback.coordinates.latitude[callback.hotspot_i, callback.hotspot_j]
+        dataset.attrib["strain_invariant_definition"] =
+            "raw strain-rate invariant before the viscosity floor"
+        dataset.attrib["replacement_pressure_definition"] =
+            "ice strength times raw strain divided by max(raw strain, minimum strain)"
         dataset.attrib["diagnostic_phase"] =
             "after final SplitRK momentum solve and before dynamic/thermodynamic ice update"
         dataset.attrib["force_convention"] =
