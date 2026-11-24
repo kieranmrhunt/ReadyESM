@@ -54,12 +54,18 @@ end
     for config in (released, production, global_on)
         @test R._dynamic_config_identity_hash(config) == hash_without_key(config)
     end
-    # The released v0.1.21 serializer and production config have these exact
-    # portable identities; output paths and checkout directories are excluded.
-    @test R._dynamic_config_identity_hash(released) ==
+    # The released v0.1.21 production config used BM upper RH 0.5. Restore
+    # that one historical setting before checking its portable goldens; the
+    # current v0.1.22 production config deliberately uses 0.6. Output paths
+    # and checkout directories are excluded from these identities.
+    v021_production = with(production; atmosphere_convection_upper_relative_humidity = 0.5)
+    v021_released = with(v021_production; sea_ice_lead_closing_thickness_m = 0.0)
+    @test R._dynamic_config_identity_hash(v021_released) ==
         "42f78154105e1810160d5a97886ae3e788adf488e9df40463ebf6b42759da899"
-    @test R._dynamic_config_identity_hash(production) ==
+    @test R._dynamic_config_identity_hash(v021_production) ==
         "fe4f0d8c32835a40530a1294a3465adc733a48127ab57369b9d5abb017a5d3b4"
+    @test R._dynamic_config_identity_hash(released) != R._dynamic_config_identity_hash(v021_released)
+    @test R._dynamic_config_identity_hash(production) != R._dynamic_config_identity_hash(v021_production)
     hashes = R._dynamic_config_identity_hash.((released, global_on, north, south, split))
     @test allunique(hashes)
 
