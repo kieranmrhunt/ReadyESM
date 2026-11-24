@@ -4,9 +4,10 @@ SpeedyWeather/RRTMGP atmosphere.
 
 SpeedyWeather's NumericalEarth exchanger already conservatively remaps
 downwelling shortwave and longwave radiation onto the shared exchange grid.
-This bridge copies those live fields into NumericalEarth's radiation state at
-the net-flux assembly phase, then reuses NumericalEarth's native CPU/GPU
-surface-radiation kernels to heat the ocean and sea ice.
+The atmosphere interpolation hook copies those live fields into
+NumericalEarth's radiation state before its interface skin solve, then
+NumericalEarth's native CPU/GPU surface-radiation kernels heat the ocean and
+sea ice.
 """
 mutable struct AtmosphereDrivenRadiation{S, FT}
     surface_properties::S
@@ -81,6 +82,9 @@ function NumericalEarth.EarthSystemModels.update_net_fluxes!(
     coupled_model,
     ::AtmosphereDrivenRadiation,
 )
+    # Keep the phase-3 copy for other atmosphere exchangers and for the
+    # radiative flux assembly. The production SpeedyWeather hook already
+    # synchronized these fields in phase 1 for the phase-2 skin solve.
     atmosphere_state = coupled_model.interfaces.exchanger.atmosphere.state
     radiation_state = coupled_model.interfaces.exchanger.radiation.state
     radiation_state.ℐꜜˢʷ .= atmosphere_state.ℐꜜˢʷ

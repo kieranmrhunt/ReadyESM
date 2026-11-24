@@ -756,6 +756,16 @@ function NumericalEarth.EarthSystemModels.interpolate_state!(
         exchanger.state.Jʳⁿ.data,
         exchanger.state.Jˢⁿ.data,
     )
+
+    # NumericalEarth solves interface skin temperatures in update_state!
+    # phase 2, before its phase-3 update_net_fluxes! hook. Synchronize the
+    # live atmosphere radiation now, after both fields have been regridded
+    # in phase 1, so ocean and sea-ice skins use this update's fluxes.
+    if coupled_model.radiation isa AtmosphereDrivenRadiation
+        radiation_state = coupled_model.interfaces.exchanger.radiation.state
+        radiation_state.ℐꜜˢʷ .= exchange_state.ℐꜜˢʷ
+        radiation_state.ℐꜜˡʷ .= exchange_state.ℐꜜˡʷ
+    end
     return nothing
 end
 
