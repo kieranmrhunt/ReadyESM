@@ -101,3 +101,12 @@ observed start and four scored months do not establish run-to-run spread,
 long-term climate skill, equilibrium or seasonal robustness. The limits in
 [NOTES.md](../NOTES.md) remain in force unless this release qualifies them
 separately.
+
+Two diagnostic-output defects remain open for later work. O-012 affects the
+timestamps recorded for atmospheric diagnostic states in `diagnostics.nc`.
+O-015 writes tripolar staggered ocean and sea-ice velocities as if they were
+geographic zonal and meridional values on tracer centres. The Part C scorer
+uses the separate `monthly.nc`, `wind.nc` and `toa_monthly.nc` scored files;
+it does not consume those affected diagnostic fields. This release does not
+qualify time-resolved atmospheric diagnostic-state timestamps or those
+exported native ocean and ice velocity labels.
