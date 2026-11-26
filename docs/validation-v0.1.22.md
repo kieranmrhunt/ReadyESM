@@ -33,6 +33,7 @@ release by itself. The following exact-source checks remain open.
 | January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
 | Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
 | Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
+| Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
 
 The prepared and asset-free full suites run `test/runtests.jl` independently.
 The production snow fixed-point test and both GPU regressions are separate
