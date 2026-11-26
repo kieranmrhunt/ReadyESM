@@ -27,7 +27,7 @@ release by itself. The following exact-source checks remain open.
 | Full CPU suite, asset-free checkout | Job `6942855`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
 | Production 0.5 m layered snow fixed point | Job `6943485`, 2340/2340 assertions, source/tree receipt and result seal | Submitted, audit pending |
 | CUDA graph-cache regression | MIG job `6967876`, exact-source receipt, unique test marker and result seal | Submitted, audit pending |
-| Deterministic CSR regridding regression | MIG job `6968015`, production-geometry checks, exact-source receipt and result seal | Submitted, audit pending |
+| Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
 | January–June configuration preflight | Job `6980350`, source/tree and configuration receipt | Running; audit pending |
 | January–June A100 climate run | Job ID, six windows, 17,376 steps, source/tree and result seal | Pending CPU and preflight gates |
 | January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
