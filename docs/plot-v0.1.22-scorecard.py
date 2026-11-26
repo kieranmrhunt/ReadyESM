@@ -178,7 +178,7 @@ def render(score_path, seal_path, mask_audit_path, mask_auditor_path, candidate_
     for i, value in enumerate(bars):
         ax.text(value + .025, i, f"{value:.2f}", va="center", fontsize=11, weight="bold")
     ax.text(.98, 1.04,
-            f"v0.1.22 − v0.1.21: {values[3]-values[2]:+.3f} on this mask · month-choice changes ≈0.03–0.07",
+            f"v0.1.22 − v0.1.21: {values[3]-values[2]:+.3f} on this audited mask",
             transform=ax.transAxes, ha="right", color=runs[3][2], weight="bold")
 
     cmap = plt.get_cmap("RdBu_r")
