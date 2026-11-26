@@ -75,12 +75,12 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   third of the bulk stress slowing the air. The two components therefore do
   not exchange equal and opposite surface momentum in the selected setup.
   Which drag is more realistic has not been established (O-089).
-- The qualified v0.1.22 release has a one-start January–June overall error
-  ratio of 1.106 across eight fields on the audited five-run
-  mask, improved from v0.1.21's 1.179 on that same mask but above the
-  typical CMIP6 model's 1.043. Northern midlatitude 500-hPa temperature
-  improves from an error ratio of 1.56 to 1.36, yet misses the declared
-  target of at most 1.10. Nine 850-hPa cells leave the earlier common mask.
+- One January–June run of v0.1.22 has an overall error ratio of 1.106 across
+  eight fields on the audited five-run mask. The ratio for v0.1.21 on the
+  same mask is 1.179. The typical CMIP6 model scores 1.043. The northern
+  midlatitude 500-hPa temperature ratio improves from 1.56 to 1.36. It does
+  not meet the target of 1.10 or less. Nine 850-hPa cells leave the earlier
+  common mask.
   Historical scores were recalculated. January–June net top-of-atmosphere
   bias is +1.005 W m⁻² and June alone +4.895 W m⁻² against ERA5. Day-31
   sea-ice area is 0.802 million km² below the pinned 31 January NSIDC

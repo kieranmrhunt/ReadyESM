@@ -41,9 +41,9 @@ the selected science parent byte-for-byte. Its `diagnostics.nc` has the same
 input paths and its creation time differ. The January–June net
 top-of-atmosphere bias against ERA5 is +1.005 W m⁻². Day-31 sea-ice area is
 0.802 million km² below the pinned 31 January NSIDC daily product. The
-native January–February restart pickup passed its exact physical comparison
-and independent terminal audit with an exception for a count of validated
-aerosol writes that each process keeps separately. The uninterrupted run
+January–February restart test passed its exact physical comparison and
+independent audit. The audit has one exception, for a count of validated
+aerosol writes that each run keeps separately. The uninterrupted run
 recorded 1417 writes and the resumed run recorded 672.
 The original auditor failed on this counter and is retained in the record.
 This is a qualified release: the exact-source tests and tested restart pass,
