@@ -25,9 +25,9 @@ The surface heat fluxes use the current radiation. A change that moves the
 copy before the solve is planned for testing with several starts and is not
 in this release source.
 
-The asset-free full CPU suite has passed on the exact versioned source. The
-prepared-input suite, January–June climate score, native restart and final
-figures remain release gates. See the draft
+Both full CPU suites have passed on the exact versioned source. The
+January–June climate run, native restart, joint score and final figures
+remain release gates. See the draft
 [validation record](docs/validation-v0.1.22.md) for the source pin and current
 evidence. This section will be completed with the terminal run results and
 publication date before release.

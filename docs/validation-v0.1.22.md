@@ -19,17 +19,17 @@ The phase-1 downward-radiation timing change and W3b are outside this release.
 The production profile retains packaged 1993 greenhouse-gas values, monthly
 historical ozone, the sampled monthly upper radiative cap and the diagnostic
 cloud threshold selected for v0.1.21. A code change does not qualify a
-release by itself. The following exact-source checks remain open.
+release by itself. The following exact-source checks determine this release.
 
 | Gate | Evidence to enter after terminal audit | Current state |
 | --- | --- | --- |
-| Full CPU suite, prepared inputs | Job `6942844`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
+| Full CPU suite, prepared inputs | Job `6942844`, exact source/tree, full-suite marker, independent terminal audit and result seal `a821b6006ebbc29f8751094b7d4847ad6f59bbc489e43bd32e3f05d99c58b49d` | Terminal audited PASS |
 | Full CPU suite, asset-free checkout | Job `6942855`, exact source/tree, full-suite marker, independent terminal audit and result seal `3b35622e9ff987430ae75ffcfa409ca5c58ba993101172ad7aed33cfb0193cbf` | Terminal audited PASS |
 | Production 0.5 m layered snow fixed point | Rerun `6987400`, 2340/2340 assertions, source/tree receipt and result seal `2e32b12d3a1836a54ec8e38e240143ccca6553bcc19b3e48d05156413a3c954d` | Terminal audited PASS; original `6943485` timed out during compilation |
 | CUDA graph-cache regression | MIG job `6967876`, 35/35 assertions, exact-source receipt, unique test marker and result seal `ea3c3b395ade4f4807d26f1d9064d3dcbc935aecf6bbb9cf99b0ae36a8057d4e` | Terminal audited PASS |
 | Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
-| January–June A100 climate run | Job ID, six windows, 17,376 steps, source/tree and result seal | Pending CPU and preflight gates |
+| January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal | Submitted, terminal audit pending |
 | January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
 | Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
 | Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
