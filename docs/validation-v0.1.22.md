@@ -31,7 +31,7 @@ release by itself. The following exact-source checks determine this release.
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
 | GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final documentation commit requires a new green CI result |
 | January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal | Running; live effective configuration matches the audited preflight after normalizing 13 run-local paths; terminal audit pending |
-| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control running, with configuration and A100 identity checks passed; first control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot; no restart verdict |
+| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control terminal audited PASS, 59 days / 5664 steps / 33-file seal `144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a`; pickup running with matching config identity and January checkpoint SHA-256 `1608eff6109b589492b930edeb38c5c3957e4fa15057b8586a5cf7223a870c58`; exact comparison and terminal audit pending. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
 | Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
 | Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
 | Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
@@ -43,7 +43,14 @@ need no production input downloads and use MIG devices, leaving A100 release
 slots to the climate and restart runs. The corrected native restart packet
 passed an independent static seal check and Claude's second read. Its
 job-private depot remains first; the existing W3b artifact depot is second.
-Static checks and a queued chain do not establish its runtime result.
+The corrected control finished `COMPLETED 0:0` and its 33-file result seal
+passed an independent strict rehash. Its 31 January checkpoint receipt binds
+the selected source, configuration and iteration 2976. The resumed job has
+the same model config-identity marker and an A100, and its receipt records
+the control result seal plus the January checkpoint receipt/model digests;
+independent rehash agrees with those values. The resumed integration,
+final-state comparison and terminal audit remain open, so this is still no
+restart verdict.
 
 ## Climate comparison method
 
