@@ -23,7 +23,7 @@
   repeats or whether energy stays in balance over many years. The land
   brightness input only approximates how snow reflects light of different
   colours. See [its provenance](data/era5_realistic_albedo_1993/README.md).
-- Two-hour Betts–Miller convection with reference RH 0.5 above sigma 0.3,
+- Two-hour Betts–Miller convection with reference RH 0.6 above sigma 0.3,
   increasing to 0.7 at sigma 0.7, then constant below. Net-column rain diagnosis.
 - Mixed liquid/ice saturation and net-column large-scale rain diagnosis:
   surface precipitation equals that scheme's net column water removal,
@@ -61,6 +61,14 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
 
 ## Main known limitations
 
+- At each coupling step, the ocean and sea-ice surface temperatures are
+  solved before the new downward shortwave and longwave radiation from the
+  atmosphere is copied to the surface. The solve therefore uses radiation
+  from the previous coupling step, while the later surface heat fluxes use
+  current-step radiation. The effect may be largest when radiation changes
+  quickly. A timing correction was tested from one observed start but is not
+  in the selected v0.1.22 source. It needs tests from several starts before
+  its climate-skill effect can be judged.
 - v0.1.21 meets its declared six-month radiation target but its eight-field
   Part C error ratio is 1.1788, 0.0185 worse than v0.1.20 on a common mask.
   Northern midlatitude 500-hPa air is too cold; the winter model top is
