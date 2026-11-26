@@ -25,12 +25,26 @@ The surface heat fluxes use the current radiation. A change that moves the
 copy before the solve is planned for testing with several starts and is not
 in this release source.
 
-Both full CPU suites have passed on the exact versioned source. The
-January–June climate run, native restart, joint score and final figures
-remain release gates. See the draft
-[validation record](docs/validation-v0.1.22.md) for the source pin and current
-evidence. This section will be completed with the terminal run results and
-publication date before release.
+Both full CPU suites and the standalone snow and GPU regression tests passed
+on the exact versioned source. Its A100 run reached 181 days and 17,376
+steps. On the common mask of five six-month runs, the eight-field error
+ratio is **1.106** for v0.1.22 and **1.179** for v0.1.21; a typical CMIP6
+model scores **1.043**. Lower is better. Nine 850-hPa cells leave the
+published four-run mask, so the earlier bars were recalculated on the new
+mask. Northern midlatitude 500-hPa temperature still misses its target.
+This is a one-start result, not a measure of long-term climate skill.
+
+The exact run's monthly output files and four other whole-run files match
+the selected science parent byte-for-byte. Its `diagnostics.nc` has the same
+210 variable arrays, variable attributes and dimensions, but ten run-local
+input paths and its creation time differ. The January–June net
+top-of-atmosphere bias against ERA5 is +1.005 W m⁻²; day-31 sea-ice area is
+0.802 million km² below the pinned 31 January NSIDC daily product. The
+native restart pickup comparison, final release figure record, documentation
+CI and publication date remain open. See the draft
+[validation record](docs/validation-v0.1.22.md) and
+[scored climate card](scorecard.png). This section will receive the restart
+verdict and publication date before release.
 
 ## 0.1.21 — 2026-11-18
 
@@ -65,7 +79,8 @@ Its original terminal audit failed on a process-local aerosol-write counter;
 a corrected audit required the exact uninterrupted and resumed counts while
 matching all other tested state and output. See the
 [validation record](docs/validation-v0.1.21.md) and
-[scorecard](scorecard.png) for source pins, receipts and limits. These
+[archived scorecard](docs/scorecard-v0.1.21-partc.pdf) for source pins,
+receipts and limits. These
 observed-start runs do not prove long-term climate skill or equilibrium.
 
 ## 0.1.20 — 2026-11-11
