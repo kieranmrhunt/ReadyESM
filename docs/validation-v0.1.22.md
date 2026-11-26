@@ -68,7 +68,8 @@ on the new mask and are labelled as such. The audited eight-field overall
 error ratio is 1.105999 for v0.1.22, 1.178925 for v0.1.21 on the same mask,
 and 1.043019 for the typical CMIP6 model. This is an improvement of 0.072925
 versus v0.1.21 on one observed start. The 30–60°N 500-hPa temperature
-ratio is 1.36, above the target of 1.10. The 850-hPa rule uses ERA5
+ratio improves from v0.1.21's 1.56 to 1.36 (RMSE 2.888 to 2.516 K), but
+remains above the target of 1.10. The 850-hPa rule uses ERA5
 surface pressure above 875 hPa and shared finite values. It does not exclude
 each CMIP6 model's own below-ground values, so some 850-hPa comparisons may
 be affected.

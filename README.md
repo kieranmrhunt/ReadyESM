@@ -71,7 +71,8 @@ with **1.179** for v0.1.21 on this same mask. The typical model among 55
 CMIP6 models scores **1.043**. Lower is better. The comparison improves by
 0.073 from v0.1.21, but remains above the typical model. Northern
 midlatitude 500-hPa temperature has an error ratio of 1.36 against a target
-of at most 1.10.
+of at most 1.10. This field improved from v0.1.21's 1.56 on the same mask,
+but the target is still unmet.
 
 Adding v0.1.22 removed nine 850-hPa cells from the published four-run mask.
 All historical bars in the figure were therefore recalculated on the new
