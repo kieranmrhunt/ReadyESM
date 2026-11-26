@@ -1,0 +1,37 @@
+{
+  "config_identity_sha256": "9da3a241526864625cfb2290d1087ae67d6799b18e8836997c46cd53781b949b",
+  "diagnostics_process_local_aerosol_writes": {
+    "control": 1417,
+    "resume": 672
+  },
+  "external_inputs_manifest_sha256": "8001ef467fc8d5c3d25c2d05bb1b529cb237fc8307d4db0c4a0d59d66285e0ed",
+  "input_manifest_sha256": "ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec",
+  "jobs": {
+    "compare": "7084958",
+    "control": "7084946",
+    "resume": "7084950"
+  },
+  "netcdf_pairs_compared": 13,
+  "physical_groups_exact": [
+    "atmosphere",
+    "atmosphere_previous",
+    "diffuse",
+    "direct",
+    "land",
+    "ocean",
+    "sea_ice"
+  ],
+  "radiation_restart_state_exact": true,
+  "result_manifest_sha256": {
+    "compare": "e2ccc462bc0ae09757d04e0f750a5121752ce212bb9142cfce30ebdc77b80bc5",
+    "control": "144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a",
+    "resume": "c5726ea70d26c6e60f5f8ac2750e32796ae3498353216cce43eb2a39b82feee3"
+  },
+  "schema": "v022_calendar_restart_terminal_audit_v2",
+  "scope": "production T31/L27 Jan\u2013Feb control versus fresh-process Jan-checkpoint pickup, exact endpoint state, twelve scored/window NetCDF pairs and diagnostics.nc; diagnostics created_at_utc is exempt, ten clone-local data-input paths compare by identical data-relative suffix, and the one process-local aerosol-write counter requires exact int32 values 1417 and 672; rendered figure is outside exact comparison scope",
+  "source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "source_tree": "e7920fdded879644983c9594683cd55a48372384",
+  "status": "PASS",
+  "v2_auditor_sha256": "baf96ff4c0f6391c4b456705c2ef30603f09628cd77f7dabc541698607131720",
+  "v2_failed_audit_job": "7084961"
+}

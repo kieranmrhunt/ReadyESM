@@ -33,6 +33,7 @@ NEW_FILES = {
     "docs/v0.1.22-joint-mask-audit.json",
     "docs/v0.1.22-physical-readout.json",
     "docs/v0.1.22-native-restart-audit.json",
+    "docs/v0.1.22-native-restart-auditor.py",
     "docs/build_release_figure_manifest.py",
     "docs/verify_release_figure_manifest.py",
 }
@@ -82,13 +83,16 @@ def build(repo, science_commit, run_seal, score_seal):
             or development.get("joint_score_result_manifest_sha256") != score_seal
             or development.get("restart_audit_sha256") !=
             sha(repo / "docs/v0.1.22-native-restart-audit.json")
-            or restart.get("schema") != "v022_calendar_restart_terminal_audit_v1"
+            or restart.get("schema") != "v022_calendar_restart_terminal_audit_v2"
             or restart.get("status") != "PASS"
             or restart.get("source_commit") != science_commit
             or restart.get("jobs") != {"control": "7084946", "resume": "7084950",
                                        "compare": "7084958"}
             or restart.get("radiation_restart_state_exact") is not True
-            or restart.get("netcdf_pairs_compared") != 13):
+            or restart.get("netcdf_pairs_compared") != 13
+            or restart.get("diagnostics_process_local_aerosol_writes") !=
+            {"control": 1417, "resume": 672}
+            or restart.get("v2_failed_audit_job") != "7084961"):
         raise ValueError("final figure records do not share the selected source and seals")
     if (readme_figures.get("schema") != "v022_exact_release_readme_figures_v1"
             or readme_figures.get("job") != 7054453

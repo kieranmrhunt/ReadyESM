@@ -40,8 +40,12 @@ the selected science parent byte-for-byte. Its `diagnostics.nc` has the same
 input paths and its creation time differ. The January–June net
 top-of-atmosphere bias against ERA5 is +1.005 W m⁻²; day-31 sea-ice area is
 0.802 million km² below the pinned 31 January NSIDC daily product. The
-native restart pickup comparison, final release figure record, documentation
-CI and publication date remain open. See the draft
+native January–February restart pickup passed its exact physical comparison
+and independent terminal audit under a narrow process-local aerosol-write
+counter exception (int32 1417 in the control and 672 in the resumed process).
+The original auditor failed on this counter and is retained in the record.
+The final release figure record, documentation CI and publication date remain
+open. See the draft
 [validation record](docs/validation-v0.1.22.md) and
 [scored climate card](scorecard.png). This section will receive the restart
 verdict and publication date before release.

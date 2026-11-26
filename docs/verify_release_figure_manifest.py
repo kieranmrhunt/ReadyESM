@@ -33,6 +33,7 @@ REQUIRED = {
     "docs/v0.1.22-joint-mask-audit.json",
     "docs/v0.1.22-physical-readout.json",
     "docs/v0.1.22-native-restart-audit.json",
+    "docs/v0.1.22-native-restart-auditor.py",
     "docs/build_release_figure_manifest.py",
     "docs/verify_release_figure_manifest.py",
 }
@@ -161,13 +162,16 @@ def verify(repo, science_commit, tag_commit, run_seal_sha, score_seal_sha):
             and development.get("restart_audit_sha256") ==
             files["docs/v0.1.22-native-restart-audit.json"],
             "development card data or renderer differs")
-    require(restart.get("schema") == "v022_calendar_restart_terminal_audit_v1"
+    require(restart.get("schema") == "v022_calendar_restart_terminal_audit_v2"
             and restart.get("status") == "PASS"
             and restart.get("source_commit") == science_commit
             and restart.get("jobs") == {"control": "7084946", "resume": "7084950",
                                         "compare": "7084958"}
             and restart.get("radiation_restart_state_exact") is True
-            and restart.get("netcdf_pairs_compared") == 13,
+            and restart.get("netcdf_pairs_compared") == 13
+            and restart.get("diagnostics_process_local_aerosol_writes") ==
+            {"control": 1417, "resume": 672}
+            and restart.get("v2_failed_audit_job") == "7084961",
             "native restart audit differs")
     require(readme_figures.get("schema") == "v022_exact_release_readme_figures_v1"
             and readme_figures.get("job") == 7054453

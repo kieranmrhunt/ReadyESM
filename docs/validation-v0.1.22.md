@@ -1,8 +1,8 @@
 # v0.1.22 validation record — draft
 
-**Release verdict: pending.** This record is staged in an isolated preview
-checkout. It must be completed from terminal, audited runs on the selected
-versioned source before it is included in a release.
+**Release verdict: pending Kieran's decision and final documentation CI.**
+This record is staged in an isolated preview checkout. The named science,
+score and restart runs have passed terminal audits on the selected source.
 
 ## Source and scope
 
@@ -21,7 +21,7 @@ historical ozone, the sampled monthly upper radiative cap and the diagnostic
 cloud threshold selected for v0.1.21. A code change does not qualify a
 release by itself. The following exact-source checks determine this release.
 
-| Gate | Evidence to enter after terminal audit | Current state |
+| Gate | Evidence | Current state |
 | --- | --- | --- |
 | Full CPU suite, prepared inputs | Job `6942844`, exact source/tree, full-suite marker, independent terminal audit and result seal `a821b6006ebbc29f8751094b7d4847ad6f59bbc489e43bd32e3f05d99c58b49d` | Terminal audited PASS |
 | Full CPU suite, asset-free checkout | Job `6942855`, exact source/tree, full-suite marker, independent terminal audit and result seal `3b35622e9ff987430ae75ffcfa409ca5c58ba993101172ad7aed33cfb0193cbf` | Terminal audited PASS |
@@ -31,9 +31,9 @@ release by itself. The following exact-source checks determine this release.
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
 | GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final documentation commit requires a new green CI result |
 | January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal `5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6` | Terminal audited PASS; 181 days and six complete monthly windows |
-| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control terminal audited PASS, 59 days / 5664 steps / 33-file seal `144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a`; pickup also completed `0:0` with matching config identity and strict result seal `c5726ea70d26c6e60f5f8ac2750e32796ae3498353216cce43eb2a39b82feee3`; exact comparator running and terminal audit pending. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
+| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958`; [independent v3 audit](v0.1.22-native-restart-audit.json) SHA-256 `4f359572d6aec517f3c2248b325fbabb65f9ebba47b3aa89a9e3824578bac087` | Terminal audited PASS for this tested pickup; seven exact physical groups, radiation state and 13 NetCDF pairs. Original auditor `7084961` failed on a process-local aerosol-write counter; v3 requires exact int32 values 1417/672. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
 | Part C joint score | Job `7196332`, result seal `3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739`, score JSON `d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc` | Terminal audited PASS; five runs, 55 CMIP6 models; nine 850-hPa cells removed from the published mask, so historical bars are recalculated |
-| Release figures | Three exact-head README images and two climate scorecards rendered and visually checked | Staged in docs preview; development card remains unreleased, final figure manifest and docs CI pending restart gate |
+| Release figures | Three exact-head README images, two climate scorecards and the unreleased development card rendered and visually checked | Staged in docs preview; final qualified card, figure manifest and docs CI pending Kieran's release decision |
 | Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
 
 The prepared and asset-free full suites run `test/runtests.jl` independently.
@@ -50,8 +50,26 @@ completed `0:0`, reached 59 days / 5664 steps, has the same model
 config-identity marker and an A100, and its receipt records
 the control result seal plus the January checkpoint receipt/model digests;
 independent rehash agrees with those values. Its own result seal rehashes.
-The final-state comparison and terminal audit remain open, so this is still no
-restart verdict.
+The comparator `7084958` completed `0:0` and its 33-file result seal is
+`e2ccc462bc0ae09757d04e0f750a5121752ce212bb9142cfce30ebdc77b80bc5`.
+It found exact final physical state across atmosphere, previous atmosphere,
+land, ocean, sea ice, direct and diffuse state, and exact radiation, scored
+and monthly callback states at iteration 5664. The first independent terminal
+auditor, Slurm job `7084961`, failed because it compared
+`diagnostics.nc/cmip_aerosol_validated_writes` as continuous model state.
+That int32 attribute counts validated writes within each process: 1417 in the
+uninterrupted control and 672 in the resumed February process. The failed
+audit remains in the record. The separately versioned
+[v3 auditor](v0.1.22-native-restart-auditor.py)
+requires those exact typed values and otherwise rechecks terminal Slurm,
+source, packet, result seals, config, 12 scored/window NetCDF pairs, every
+value, mask, schema and other attribute of all 210 diagnostic variables,
+ten clone-local input-path suffixes, and all seven exact physical groups.
+Only the wall-clock `created_at_utc` attribute is exempt. Its
+[PASS receipt](v0.1.22-native-restart-audit.json) has SHA-256
+`4f359572d6aec517f3c2248b325fbabb65f9ebba47b3aa89a9e3824578bac087`.
+This qualifies the tested January–February pickup, not arbitrary dates,
+multi-year restarts or climate repeatability.
 
 ## Climate comparison method
 
