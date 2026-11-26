@@ -30,9 +30,10 @@ observations. The frozen score uses March–June monthly fields on one
 common-valid mask. The eight-field overall error ratio is **1.18** for
 v0.1.21, against **1.16** for v0.1.20 and **1.20** for v0.1.19; the typical
 model among 55 CMIP6 models scores **1.04**. Lower is better. The v0.1.21
-increase of 0.0185 is a recorded limit within the single-start month-choice
-spread. The northern midlatitude 500-hPa temperature is colder and less
-accurate than in v0.1.20. Missing locations are excluded for all models;
+increase of 0.0185 is a one-start regression. A separate month-choice check
+measured sensitivity to the months scored, not run-to-run spread. The
+northern midlatitude 500-hPa temperature is colder and less accurate than in
+v0.1.20. Missing locations are excluded for all models;
 the 850-hPa rule uses ERA5 surface pressure above 875 hPa and shared finite
 data; some model values below their own surface may remain. The mask can
 change scores or ranks. One observed start does not show long-term climate
