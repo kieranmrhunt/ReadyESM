@@ -26,6 +26,8 @@ release by itself. The following exact-source checks remain open.
 | Full CPU suite, prepared inputs | Job `6942844`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
 | Full CPU suite, asset-free checkout | Job `6942855`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
 | Production 0.5 m layered snow fixed point | Job `6943485`, 2340/2340 assertions, source/tree receipt and result seal | Submitted, audit pending |
+| CUDA graph-cache regression | MIG job `6967876`, exact-source receipt, unique test marker and result seal | Submitted, audit pending |
+| Deterministic CSR regridding regression | MIG job `6968015`, production-geometry checks, exact-source receipt and result seal | Submitted, audit pending |
 | January–June configuration preflight | Job ID, source/tree and configuration receipt | Pending CPU gates |
 | January–June A100 climate run | Job ID, six windows, 17,376 steps, source/tree and result seal | Pending CPU and preflight gates |
 | January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
@@ -33,10 +35,12 @@ release by itself. The following exact-source checks remain open.
 | Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
 
 The prepared and asset-free full suites run `test/runtests.jl` independently.
-The production snow fixed-point test is a separate gate because that test is
-not in the full-suite dispatch. Barry's native restart packet has passed an
-independent static seal check. Static checks do not establish its runtime
-result.
+The production snow fixed-point test and both GPU regressions are separate
+gates because those tests are not in the full-suite dispatch. The GPU tests
+need no production input downloads and use MIG devices, leaving A100 release
+slots to the climate and restart runs. Barry's native restart packet has
+passed an independent static seal check. Static checks do not establish its
+runtime result.
 
 ## Climate comparison method
 
