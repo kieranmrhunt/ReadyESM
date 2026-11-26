@@ -73,9 +73,11 @@ The release physical readout will report monthly native-grid top-of-atmosphere
 fluxes against the pinned ERA5 January–June target. It will report both
 equal-month and calendar-day-weighted January–June biases, using the latter
 for comparisons with the v0.1.21 release radiation metric. It will also
-report daily sea-ice area and volume and the January area difference against
-NSIDC. No values are
-entered until the exact-source A100 run and its input and result seals pass.
+report daily sea-ice area and volume. Its day 31 model area, at the 1 February
+00 UTC endpoint, will be compared with the pinned 31 January 1993 daily NSIDC
+area. The NSIDC product is a daily value, not an instantaneous observation of
+that endpoint. No values are entered until the exact-source A100 run and its
+input and result seals pass.
 
 The selected source solves ocean and sea-ice surface temperatures with the
 previous coupling step's downward radiation. Its later net-flux assembly uses
