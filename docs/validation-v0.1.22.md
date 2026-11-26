@@ -29,8 +29,8 @@ release by itself. The following exact-source checks determine this release.
 | CUDA graph-cache regression | MIG job `6967876`, 35/35 assertions, exact-source receipt, unique test marker and result seal `ea3c3b395ade4f4807d26f1d9064d3dcbc935aecf6bbb9cf99b0ae36a8057d4e` | Terminal audited PASS |
 | Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
-| January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal | Submitted, terminal audit pending |
-| January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
+| January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal | Running; live effective configuration matches the audited preflight after normalizing 13 run-local paths; terminal audit pending |
+| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected chain queued; first control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot; no restart verdict |
 | Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
 | Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
 | Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
@@ -39,9 +39,10 @@ The prepared and asset-free full suites run `test/runtests.jl` independently.
 The production snow fixed-point test and both GPU regressions are separate
 gates because those tests are not in the full-suite dispatch. The GPU tests
 need no production input downloads and use MIG devices, leaving A100 release
-slots to the climate and restart runs. Barry's native restart packet has
-passed an independent static seal check. Static checks do not establish its
-runtime result.
+slots to the climate and restart runs. The corrected native restart packet
+passed an independent static seal check and Claude's second read. Its
+job-private depot remains first; the existing W3b artifact depot is second.
+Static checks and a queued chain do not establish its runtime result.
 
 ## Climate comparison method
 
