@@ -138,7 +138,7 @@ climate. The [current six-month scorecard](scorecard.png),
 [development scorecard](development_scorecard.png) and
 [version history](readyesm_scorecard_versions.png) have different scopes.
 The current card above shows the v0.1.22 climate comparison. The development
-card shows v0.1.22 as an unreleased review row with one continuous 181-day
+card shows v0.1.22 as a qualified release row with one continuous 181-day
 run; its programme panels retain the reviewed 1 November inventory. The version
 history shows the v0.1.22 result in a separate top panel. Its lower panels
 preserve the older January and July series, which use one start per season
@@ -146,7 +146,7 @@ and a different 31-day method. The paired v0.1.19 evidence and its failed
 checks remain historical. The [version-history figure record](docs/readyesm_scorecard_versions_v022.json)
 gives the new figure hashes, and the [archived v0.1.19 figure](docs/readyesm_scorecard_versions_v019.png)
 preserves its original pixels. The [historical paired score values](scorecard_v4_data.json)
-preserve the older comparison. The [development figure provenance](docs/development_scorecard_v022_preview_provenance.json)
+preserve the older comparison. The [development figure provenance](docs/development_scorecard_v022_provenance.json)
 gives the new card's source hashes and remaining limits.
 
 ## Speed

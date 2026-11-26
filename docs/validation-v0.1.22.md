@@ -1,8 +1,9 @@
-# v0.1.22 validation record — draft
+# v0.1.22 validation record
 
-**Release verdict: pending Kieran's decision and final documentation CI.**
-This record is staged in an isolated preview checkout. The named science,
-score and restart runs have passed terminal audits on the selected source.
+**Qualification: release with disclosed limits.** The named science, score
+and tested restart runs passed terminal audits on the selected source.
+Northern midlatitude 500-hPa temperature misses its declared target. This
+record does not claim multi-start repeatability or long-term climate skill.
 
 ## Source and scope
 
@@ -29,12 +30,12 @@ release by itself. The following exact-source checks determine this release.
 | CUDA graph-cache regression | MIG job `6967876`, 35/35 assertions, exact-source receipt, unique test marker and result seal `ea3c3b395ade4f4807d26f1d9064d3dcbc935aecf6bbb9cf99b0ae36a8057d4e` | Terminal audited PASS |
 | Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
-| GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final documentation commit requires a new green CI result |
+| GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final docs-only CI is checked separately before tagging |
 | January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal `5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6` | Terminal audited PASS; 181 days and six complete monthly windows |
 | January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958`; [independent v3 audit](v0.1.22-native-restart-audit.json) SHA-256 `4f359572d6aec517f3c2248b325fbabb65f9ebba47b3aa89a9e3824578bac087` | Terminal audited PASS for this tested pickup; seven exact physical groups, radiation state and 13 NetCDF pairs. Original auditor `7084961` failed on a process-local aerosol-write counter; v3 requires exact int32 values 1417/672. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
 | Part C joint score | Job `7196332`, result seal `3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739`, score JSON `d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc` | Terminal audited PASS; five runs, 55 CMIP6 models; nine 850-hPa cells removed from the published mask, so historical bars are recalculated |
-| Release figures | Three exact-head README images, two climate scorecards and the unreleased development card rendered and visually checked | Staged in docs preview; final qualified card, figure manifest and docs CI pending Kieran's release decision |
-| Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
+| Release figures | Three exact-head README images and three scorecards, including the qualified development card; [53-file figure manifest](release_figure_manifest.json) | Rendered, visually checked and bound to audited source, score and restart receipts |
+| Release metadata | `CITATION.cff` version 0.1.22 and 26 November 2026 publication date; docs-only descendant check | Prepared in isolated release-ready checkout; final CI and tag are external publication gates |
 
 The prepared and asset-free full suites run `test/runtests.jl` independently.
 The production snow fixed-point test and both GPU regressions are separate

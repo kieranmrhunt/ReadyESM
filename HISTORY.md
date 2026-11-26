@@ -1,14 +1,14 @@
 # Version history
 
-Current version: v0.1.21, 18 November 2026.
-Previous tagged version: [v0.1.20](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.20),
-11 November 2026.
+Current version: v0.1.22, 26 November 2026.
+Previous tagged version: [v0.1.21](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.21),
+18 November 2026.
 
 See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
 
-## 0.1.22 — preview, not released
+## 0.1.22 — 2026-11-26
 
 The selected release source changes the convection humidity target and
 corrects two numerical faults. Betts–Miller convection now relaxes the upper
@@ -31,7 +31,8 @@ steps. On the common mask of five six-month runs, the eight-field error
 ratio is **1.106** for v0.1.22 and **1.179** for v0.1.21; a typical CMIP6
 model scores **1.043**. Lower is better. Nine 850-hPa cells leave the
 published four-run mask, so the earlier bars were recalculated on the new
-mask. Northern midlatitude 500-hPa temperature still misses its target.
+mask. Northern midlatitude 500-hPa temperature improves from ratio 1.56
+to 1.36 but still misses the declared target of at most 1.10.
 This is a one-start result, not a measure of long-term climate skill.
 
 The exact run's monthly output files and four other whole-run files match
@@ -44,11 +45,11 @@ native January–February restart pickup passed its exact physical comparison
 and independent terminal audit under a narrow process-local aerosol-write
 counter exception (int32 1417 in the control and 672 in the resumed process).
 The original auditor failed on this counter and is retained in the record.
-The final release figure record, documentation CI and publication date remain
-open. See the draft
-[validation record](docs/validation-v0.1.22.md) and
-[scored climate card](scorecard.png). This section will receive the restart
-verdict and publication date before release.
+This is a qualified release: the exact-source tests and tested restart pass,
+while the declared temperature target is missed. The one observed start does
+not establish repeatability, equilibrium or long-term climate skill. See the
+[validation record](docs/validation-v0.1.22.md), [scored climate card](scorecard.png)
+and [release figure record](docs/release_figure_manifest.json).
 
 ## 0.1.21 — 2026-11-18
 

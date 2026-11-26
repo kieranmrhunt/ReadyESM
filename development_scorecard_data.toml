@@ -4,10 +4,10 @@ release_source = "HISTORY.md; docs/validation-v0.1.18.md; docs/validation-v0.1.1
 experiment_source = "docs/experiments.md; reviewed programme inventory"
 programme_as_of = "1 November 2026"
 review_source = "v0.1.22 exact-head CPU, snow and GPU regression gates passed; 181-day A100 science run, five-run Part C score and native January–February restart audited"
-release_status = "candidate_preview"
+release_status = "evidence_verified_for_v022"
 candidate_version = "v0.1.22"
 evidence_note = "Stages and gates describe their named scope; long climate drift is unqualified."
-publication_note = "v0.1.22 remains unreleased: 181-day run, five-run score and tested Jan–Feb restart passed audit (aerosol counter 1417/672). Nine 850-hPa cells leave the shared mask; NH-mid T500 misses target; long-term drift unqualified."
+publication_note = "v0.1.22: 181-day run, five-run score and tested Jan–Feb restart pass audit (aerosol counter 1417/672). Nine 850-hPa cells leave the shared mask; NH-mid T500 misses target; long-term drift unqualified."
 candidate_source_commit = "29b5aa20985719461bde114194c431cedba8a800"
 production_run_result_manifest_sha256 = "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6"
 joint_score_result_manifest_sha256 = "3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739"
@@ -300,14 +300,14 @@ source = "HISTORY.md; docs/validation-v0.1.21.md; docs/scorecard-v0.1.21-partc.j
 
 [[release]]
 version = "v0.1.22"
-date = "pending"
+date = "26 Nov"
 change = "Cloud humidity and coupled corrections"
 kind = "model"
 direct_days = 181.0
 direct_label = "181 d · 1 continuous run"
 repeat = "one January–June 1993 run from an observed start; no independent member"
 evidence_scope = "Candidate source 29b5aa20 is a version-only child of selected 99b5ab46. Both full CPU suites and standalone snow, graph-cache and regrid gates passed. Its exact-head A100 run reached 181 days/17,376 steps and passed terminal science audit. Five-run Part C ONR8 is 1.1060 versus v0.1.21 1.1789 on the new shared mask and typical CMIP6 1.0430. The new mask removes nine 850-hPa cells, so historical bars are recalculated. Northern midlatitude T500 remains above target (ratio 1.36 versus ≤1.10). Tested January–February native restart passes exact physical and 13-NetCDF audit under the typed process-local aerosol-write counter exception; its original auditor failed and is retained. Multi-start spread and long-term climate skill remain unqualified."
-status = "unreleased"
+status = "qualified"
 source = "docs/validation-v0.1.22.md; docs/scorecard-v0.1.22-partc.json; docs/v0.1.22-joint-mask-audit.json; docs/v0.1.22-native-restart-audit.json"
 
 [[experiment]]

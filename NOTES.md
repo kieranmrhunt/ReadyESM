@@ -75,7 +75,7 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   third of the bulk stress slowing the air. The two components therefore do
   not exchange equal and opposite surface momentum in the selected setup.
   Which drag is more realistic has not been established (O-089).
-- The selected v0.1.22 source is still under release review. Its one-start
+- The qualified v0.1.22 release has a one-start
   January–June eight-field error ratio is 1.106 on the audited five-run
   mask, improved from v0.1.21's 1.179 on that same mask but above the
   typical CMIP6 model's 1.043. Northern midlatitude 500-hPa temperature
@@ -85,9 +85,11 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   bias is +1.005 W m⁻² and June alone +4.895 W m⁻² against ERA5. Day-31
   sea-ice area is 0.802 million km² below the pinned 31 January NSIDC
   daily area; the model sample is the following 00 UTC endpoint. The native
-  restart comparison remains in progress. None of these one-start checks
+  January–February native restart passed exact physical and 13-NetCDF audit
+  under a process-local aerosol-write counter exception. None of these
+  one-start checks
   establishes repeatability, equilibrium or long-term climate skill. See
-  the [v0.1.22 validation draft](docs/validation-v0.1.22.md).
+  the [v0.1.22 validation record](docs/validation-v0.1.22.md).
 - v0.1.21 meets its declared six-month radiation target but its eight-field
   Part C error ratio is 1.1788, 0.0185 worse than v0.1.20 on a common mask.
   Northern midlatitude 500-hPa air is too cold; the winter model top is

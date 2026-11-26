@@ -1,0 +1,20 @@
+{
+  "as_of": "26 November 2026 exact-head climate, score and restart audit",
+  "data_sha256": "eca3da8c21ec2f59140fcce537486cbce603b6d4ff395ed115b05d6460e45298",
+  "joint_score_json_sha256": "d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc",
+  "joint_score_result_manifest_sha256": "3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739",
+  "model_source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "pdf_sha256": "11edee2a55e387a0b622dc2d4800eb1cfcac07bea0b8c8d1a5283f9884398c3b",
+  "png_sha256": "9c841586bd1fb4875b864b4c989b9187faf0ddc6ec2529de7e4ab4b7068faf48",
+  "prior_release_rows_preserved": 22,
+  "prior_v021_provenance_sha256": "5af46147242e597d9ff1467d493fa98b2c319ba94a1b72e75fc3fd59f9ae04b5",
+  "production_run_result_manifest_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "programme_rows": 20,
+  "release": "v0.1.22",
+  "release_rows": 23,
+  "renderer_sha256": "dbc7c8c0251dde82f3fb6495fd63dbdbb50af7844e07f4ed9e70e9e5c2d3adc3",
+  "restart_audit_sha256": "4f359572d6aec517f3c2248b325fbabb65f9ebba47b3aa89a9e3824578bac087",
+  "schema": "readiesm_v022_development_scorecard_provenance_v1",
+  "scope": "Qualified v0.1.22 release evidence: exact-head 181-day climate, five-run score and tested January\u2013February native restart passed terminal audits. The restart audit requires exact process-local aerosol-write counter values 1417/672 and retains the first failed auditor. Historical bars use the new common mask, with nine 850-hPa cells removed. NH-mid T500 misses the declared target (ratio 1.36 versus at most 1.10). One observed start does not establish repeatability, equilibrium or long-term climate skill.",
+  "status": "qualified"
+}
