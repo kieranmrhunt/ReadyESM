@@ -1,16 +1,16 @@
 {
-  "as_of": "26 November 2026 candidate preview",
+  "as_of": "26 November 2026 exact-head CPU preview",
   "candidate_source_commit": "29b5aa20985719461bde114194c431cedba8a800",
   "candidate_version": "v0.1.22",
-  "data_sha256": "6814c04c1dff23a5e39b51bdc8351c653724c068fb2f6169c60e0a1336225439",
-  "pdf_sha256": "c173b55bbbb6d678842f032ef3571f579b81c003fd85166c32d9bd3c9f2be98e",
-  "png_sha256": "138030046698cf5f23917fb527e70e15642dedc9bdea0d0c2a68a701cda20386",
+  "data_sha256": "36545a4263b619064191248185e3aad665b67ead472339b31ce2983c5cc594eb",
+  "pdf_sha256": "35282a532ca4c3eb791f79640b377e5e80d36caf92d86b8fe8c13d6b298ac838",
+  "png_sha256": "87be4a16a0e1802547273802f39b018f8891025f9f1ac96181c8db31c2393cd5",
   "prior_release_rows_preserved": 22,
   "prior_v021_provenance_sha256": "5af46147242e597d9ff1467d493fa98b2c319ba94a1b72e75fc3fd59f9ae04b5",
   "programme_rows": 20,
   "release_rows": 23,
   "renderer_sha256": "dbc7c8c0251dde82f3fb6495fd63dbdbb50af7844e07f4ed9e70e9e5c2d3adc3",
   "schema": "readiesm_v022_development_scorecard_preview_provenance_v1",
-  "scope": "Candidate row only. Exact-head snow, CUDA graph-cache and regrid checks passed; full CPU suites, A100 climate run and score are pending. The root figure must be regenerated after terminal release evidence before publication.",
+  "scope": "Candidate row only. Both exact-head full CPU suites, snow, CUDA graph-cache and regrid checks passed; six-month A100 climate score and native restart remain pending. The root figure must be regenerated after terminal release evidence before publication.",
   "status": "candidate_preview_unreleased"
 }
