@@ -27,8 +27,9 @@ against ERA5, and clear-sky outgoing longwave bias improved from −7.07 to
 
 The same continuous run scored 1.1788 on the eight-field Part C comparison,
 against 1.1603 for v0.1.20 on the joint mask. Lower is better. The increase
-of 0.0185 is within the observed single-start month-choice spread but remains
-a recorded regression. Northern midlatitude air at 500 hPa is colder and less
+of 0.0185 is a recorded one-start regression. A separate month-choice check
+measured sensitivity to which months were scored, not run-to-run spread.
+Northern midlatitude air at 500 hPa is colder and less
 accurate than in v0.1.20; the winter model top also remains too cold. Factor
 tests showed that the warmer v0.1.20 free troposphere partly relied on
 1993-incorrect fixed CO₂ and analytic ozone. Those inputs were not restored.

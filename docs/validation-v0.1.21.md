@@ -29,14 +29,18 @@ the scored JSON has SHA-256
 `69449672e24f2ae4fb4f23ce75d5baf0be6b147a2c28b08111f2ec5b32ba370a`.
 The eight-field overall normalised error ratios are **1.2005** for v0.1.19,
 **1.1603** for v0.1.20 and **1.1788** for v0.1.21. Lower is better.
-The v0.1.21 increase of **0.0185** against v0.1.20 is a regression, within
-the observed single-start month-choice spread, and was accepted as a
-recorded release limit. The March–June monthly fields are scored equally;
+The v0.1.21 increase of **0.0185** against v0.1.20 is a one-start regression
+and was accepted as a recorded release limit. Changing which months are
+scored changes the score, but this does not measure run-to-run spread. The
+March–June monthly fields are scored equally;
 January–February influence the trajectory but do not enter ONR8 directly.
 The [scorecard](../scorecard.png), [figure record](scorecard-v0.1.21-partc.json)
 and [plot recipe](plot-v0.1.21-scorecard.py) retain this method and the
 regional values. The [version history](../readyesm_scorecard_versions.png)
 keeps the older January/July 31-day method in a separate panel.
+The archived v0.1.21 plot recipe calls the month-choice result a
+"single-start spread". That wording describes a change in the scored-month
+selection. It is not a measure of variation across independent starts.
 
 ## Restart qualification
 

@@ -1,0 +1,80 @@
+# v0.1.22 validation record — draft
+
+**Release verdict: pending.** This record is staged in an isolated preview
+checkout. It must be completed from terminal, audited runs on the selected
+versioned source before it is included in a release.
+
+## Source and scope
+
+The selected source is commit
+`29b5aa20985719461bde114194c431cedba8a800`, tree
+`e7920fdded879644983c9594683cd55a48372384`. Its direct parent is
+`99b5ab4674ddfeb5f89d3e6593b11449e6f9eb36`. The child changes only the
+ReadyESM version in `Project.toml` and its own `Manifest.toml` entry from
+0.1.21 to 0.1.22. The parent includes the upper Betts–Miller relative
+humidity target of 0.60, a small-positive-humidity repair, the sea-ice
+replacement-pressure correction, and the historical restart-test setting.
+The phase-1 downward-radiation timing change and W3b are outside this release.
+
+The production profile retains packaged 1993 greenhouse-gas values, monthly
+historical ozone, the sampled monthly upper radiative cap and the diagnostic
+cloud threshold selected for v0.1.21. A code change does not qualify a
+release by itself. The following exact-source checks remain open.
+
+| Gate | Evidence to enter after terminal audit | Current state |
+| --- | --- | --- |
+| Full CPU suite, prepared inputs | Job `6942844`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
+| Full CPU suite, asset-free checkout | Job `6942855`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
+| Production 0.5 m layered snow fixed point | Job `6943485`, 2340/2340 assertions, source/tree receipt and result seal | Submitted, audit pending |
+| January–June configuration preflight | Job ID, source/tree and configuration receipt | Pending CPU gates |
+| January–June A100 climate run | Job ID, six windows, 17,376 steps, source/tree and result seal | Pending CPU and preflight gates |
+| January–February native restart | Control, pickup, comparison and audit job IDs with sealed physical comparison | Packet sealed; runtime pending |
+| Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
+| Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
+
+The prepared and asset-free full suites run `test/runtests.jl` independently.
+The production snow fixed-point test is a separate gate because that test is
+not in the full-suite dispatch. Barry's native restart packet has passed an
+independent static seal check. Static checks do not establish its runtime
+result.
+
+## Climate comparison method
+
+The release climate run starts on 1 January 1993 and stops on 1 July 1993.
+It saves six complete monthly windows. The Part C comparison scores the
+March–June monthly fields on a single five-run common-valid mask. The four
+historical runs are v0.1.19 published, v0.1.20 reverted, v0.1.21 and the
+v0.1.21 no-cap control. The no-cap run participates in mask selection but is
+not a release bar. The frozen scorer uses 55 complete-case CMIP6 models.
+
+The historical-mask audit must establish whether the new five-run mask is
+identical to the published v0.1.21 mask. If it differs, historical bars are
+recalculated on the new mask and labelled as such. The 850-hPa rule uses ERA5
+surface pressure above 875 hPa and shared finite values. It does not exclude
+each CMIP6 model's own below-ground values, so some 850-hPa comparisons may
+be affected.
+
+The versioned run will also be compared with parent-source job `6814616`.
+That check requires all 23 sealed NetCDF output files and three
+production/forcing configuration files to match by SHA-256. The result is
+pending. Two earlier pre-release runs, `6629465` at source `5ffcd5fd` and
+`6814616` at source `99b5ab4`, passed their own terminal and 33-file seal
+checks. Their 18 January–June monthly NetCDF hashes match. Those runs use
+different development commits and do not replace the exact-source release
+run.
+
+## Physical checks and limits
+
+The release physical readout will report monthly native-grid top-of-atmosphere
+fluxes against the pinned ERA5 January–June target, plus daily sea-ice area
+and volume and the January area difference against NSIDC. No values are
+entered until the exact-source A100 run and its input and result seals pass.
+
+The selected source solves ocean and sea-ice surface temperatures with the
+previous coupling step's downward radiation. Its later net-flux assembly uses
+current-step downward radiation. The phase-1 copy that could remove this lag
+was tested separately and is reserved for further multi-start work. A single
+observed start and four scored months do not establish run-to-run spread,
+long-term climate skill, equilibrium or seasonal robustness. The limits in
+[NOTES.md](../NOTES.md) remain in force unless this release qualifies them
+separately.
