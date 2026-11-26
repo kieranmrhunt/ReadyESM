@@ -24,7 +24,7 @@ release by itself. The following exact-source checks remain open.
 | Gate | Evidence to enter after terminal audit | Current state |
 | --- | --- | --- |
 | Full CPU suite, prepared inputs | Job `6942844`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
-| Full CPU suite, asset-free checkout | Job `6942855`, source/tree receipt, full-suite marker and result seal | Submitted, audit pending |
+| Full CPU suite, asset-free checkout | Job `6942855`, exact source/tree, full-suite marker, independent terminal audit and result seal `3b35622e9ff987430ae75ffcfa409ca5c58ba993101172ad7aed33cfb0193cbf` | Terminal audited PASS |
 | Production 0.5 m layered snow fixed point | Rerun `6987400`, 2340/2340 assertions, source/tree receipt and result seal `2e32b12d3a1836a54ec8e38e240143ccca6553bcc19b3e48d05156413a3c954d` | Terminal audited PASS; original `6943485` timed out during compilation |
 | CUDA graph-cache regression | MIG job `6967876`, 35/35 assertions, exact-source receipt, unique test marker and result seal `ea3c3b395ade4f4807d26f1d9064d3dcbc935aecf6bbb9cf99b0ae36a8057d4e` | Terminal audited PASS |
 | Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
