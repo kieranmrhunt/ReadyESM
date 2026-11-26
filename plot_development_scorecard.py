@@ -46,6 +46,7 @@ PLAIN_RELEASE_CHANGES={
     'Production solar-distance forcing':'Sunlight follows Earth’s distance from the Sun',
     'Weaker wind-divergence smoothing':'Less smoothing of spreading and converging winds',
     'CATKE energy and scored outputs':'Ocean surface mixing energy, and score files',
+    'Cloud humidity and coupled corrections':'Cloud humidity and coupled-system corrections',
 }
 PLAIN_PROGRAMME_LABELS={
     'BS01':'Rising-air plumes', 'BS02':'Ice and water clouds',

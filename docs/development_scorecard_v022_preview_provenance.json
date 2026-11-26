@@ -1,0 +1,16 @@
+{
+  "as_of": "26 November 2026 candidate preview",
+  "candidate_source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "candidate_version": "v0.1.22",
+  "data_sha256": "6814c04c1dff23a5e39b51bdc8351c653724c068fb2f6169c60e0a1336225439",
+  "pdf_sha256": "c173b55bbbb6d678842f032ef3571f579b81c003fd85166c32d9bd3c9f2be98e",
+  "png_sha256": "138030046698cf5f23917fb527e70e15642dedc9bdea0d0c2a68a701cda20386",
+  "prior_release_rows_preserved": 22,
+  "prior_v021_provenance_sha256": "5af46147242e597d9ff1467d493fa98b2c319ba94a1b72e75fc3fd59f9ae04b5",
+  "programme_rows": 20,
+  "release_rows": 23,
+  "renderer_sha256": "dbc7c8c0251dde82f3fb6495fd63dbdbb50af7844e07f4ed9e70e9e5c2d3adc3",
+  "schema": "readiesm_v022_development_scorecard_preview_provenance_v1",
+  "scope": "Candidate row only. Exact-head snow, CUDA graph-cache and regrid checks passed; full CPU suites, A100 climate run and score are pending. The root figure must be regenerated after terminal release evidence before publication.",
+  "status": "candidate_preview_unreleased"
+}
