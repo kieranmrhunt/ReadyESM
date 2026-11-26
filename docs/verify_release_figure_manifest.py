@@ -86,6 +86,8 @@ def verify_development_inventory(inventory, base_inventory, science_commit):
             and inventory.get("experiment") == base_inventory.get("experiment")
             and len(inventory.get("experiment", [])) == 20,
             "development inventory changed historical release or programme rows")
+    require(";" not in metadata.get("publication_note", ""),
+            "development card footer contains a semicolon")
 
 
 def verify_publication_text(repo):
