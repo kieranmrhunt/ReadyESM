@@ -58,6 +58,20 @@ surface pressure above 875 hPa and shared finite values. It does not exclude
 each CMIP6 model's own below-ground values, so some 850-hPa comparisons may
 be affected.
 
+An earlier exploratory, source-bound pressure screen used 54 CMIP6 models
+with available surface pressure. It mapped monthly mean pressure separately
+to native temperature and staggered-wind grids and excluded cells at or below
+87,500 Pa. On its shared v0.1.19–v0.1.21 mask, it removed 248 `t850` and 395
+`u850` common cells. For v0.1.21, the 54-model ONR8 changed from 1.185911 to
+1.184467; for v0.1.20 it changed from 1.167299 to 1.165613. This is audited
+job `150695`, result-seal SHA-256
+`d187dc26056e95f5c4f72849a1ccc20a6c820f1ebeca9db87e2fd300538fa102`.
+It is a sensitivity of earlier versions, **not** a v0.1.22 score. Monthly
+mean surface pressure is only a proxy for whether 850 hPa was above ground
+at every sampled time. A literal pressure-defined score needs aligned
+submonthly pressure, a fixed model cohort and one jointly recomputed mask
+for every version compared.
+
 The versioned run will also be compared with parent-source job `6814616`.
 That check requires all 23 sealed NetCDF output files and three
 production/forcing configuration files to match by SHA-256. The result is
