@@ -70,8 +70,11 @@ run.
 ## Physical checks and limits
 
 The release physical readout will report monthly native-grid top-of-atmosphere
-fluxes against the pinned ERA5 January–June target, plus daily sea-ice area
-and volume and the January area difference against NSIDC. No values are
+fluxes against the pinned ERA5 January–June target. It will report both
+equal-month and calendar-day-weighted January–June biases, using the latter
+for comparisons with the v0.1.21 release radiation metric. It will also
+report daily sea-ice area and volume and the January area difference against
+NSIDC. No values are
 entered until the exact-source A100 run and its input and result seals pass.
 
 The selected source solves ocean and sea-ice surface temperatures with the
