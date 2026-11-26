@@ -32,6 +32,7 @@ REQUIRED = {
     "docs/verify_normalized_identity.py",
     "docs/v0.1.22-joint-mask-audit.json",
     "docs/v0.1.22-physical-readout.json",
+    "docs/v0.1.22-native-restart-audit.json",
     "docs/build_release_figure_manifest.py",
     "docs/verify_release_figure_manifest.py",
 }
@@ -118,6 +119,7 @@ def verify(repo, science_commit, tag_commit, run_seal_sha, score_seal_sha):
     readme_figures = read_json(repo / "docs/readiesm-v0.1.22-figure-manifest.json")
     normalized = read_json(repo / "docs/readiesm-v0.1.22-normalized-science-identity.json")
     physical = read_json(repo / "docs/v0.1.22-physical-readout.json")
+    restart = read_json(repo / "docs/v0.1.22-native-restart-audit.json")
     mask_audit = read_json(repo / "docs/v0.1.22-joint-mask-audit.json")
     archive = read_json(repo / "docs/readyesm_scorecard_versions_v019.json")
     require(card.get("schema") == "readyesm_v022_joint_scorecard_v1",
@@ -155,8 +157,18 @@ def verify(repo, science_commit, tag_commit, run_seal_sha, score_seal_sha):
             require(record.get(f"{suffix}_sha256") == files[name],
                     f"{stem} record does not bind root {suffix}")
     require(development.get("data_sha256") == files["development_scorecard_data.toml"]
-            and development.get("renderer_sha256") == files["plot_development_scorecard.py"],
+            and development.get("renderer_sha256") == files["plot_development_scorecard.py"]
+            and development.get("restart_audit_sha256") ==
+            files["docs/v0.1.22-native-restart-audit.json"],
             "development card data or renderer differs")
+    require(restart.get("schema") == "v022_calendar_restart_terminal_audit_v1"
+            and restart.get("status") == "PASS"
+            and restart.get("source_commit") == science_commit
+            and restart.get("jobs") == {"control": "7084946", "resume": "7084950",
+                                        "compare": "7084958"}
+            and restart.get("radiation_restart_state_exact") is True
+            and restart.get("netcdf_pairs_compared") == 13,
+            "native restart audit differs")
     require(readme_figures.get("schema") == "v022_exact_release_readme_figures_v1"
             and readme_figures.get("job") == 7054453
             and readme_figures.get("source_commit") == science_commit

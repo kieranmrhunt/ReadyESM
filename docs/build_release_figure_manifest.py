@@ -32,6 +32,7 @@ NEW_FILES = {
     "docs/verify_normalized_identity.py",
     "docs/v0.1.22-joint-mask-audit.json",
     "docs/v0.1.22-physical-readout.json",
+    "docs/v0.1.22-native-restart-audit.json",
     "docs/build_release_figure_manifest.py",
     "docs/verify_release_figure_manifest.py",
 }
@@ -62,6 +63,7 @@ def build(repo, science_commit, run_seal, score_seal):
     readme_figures = read_json(repo / "docs/readiesm-v0.1.22-figure-manifest.json")
     normalized = read_json(repo / "docs/readiesm-v0.1.22-normalized-science-identity.json")
     physical = read_json(repo / "docs/v0.1.22-physical-readout.json")
+    restart = read_json(repo / "docs/v0.1.22-native-restart-audit.json")
     candidate = card.get("candidate_run_label")
     if (card.get("schema") != "readyesm_v022_joint_scorecard_v1"
             or versions.get("schema") != "readyesm_v022_version_history_separate_methods_v1"
@@ -77,7 +79,16 @@ def build(repo, science_commit, run_seal, score_seal):
             or versions.get("v022_score_result_manifest_sha256") != score_seal
             or development.get("model_source_commit") != science_commit
             or development.get("production_run_result_manifest_sha256") != run_seal
-            or development.get("joint_score_result_manifest_sha256") != score_seal):
+            or development.get("joint_score_result_manifest_sha256") != score_seal
+            or development.get("restart_audit_sha256") !=
+            sha(repo / "docs/v0.1.22-native-restart-audit.json")
+            or restart.get("schema") != "v022_calendar_restart_terminal_audit_v1"
+            or restart.get("status") != "PASS"
+            or restart.get("source_commit") != science_commit
+            or restart.get("jobs") != {"control": "7084946", "resume": "7084950",
+                                       "compare": "7084958"}
+            or restart.get("radiation_restart_state_exact") is not True
+            or restart.get("netcdf_pairs_compared") != 13):
         raise ValueError("final figure records do not share the selected source and seals")
     if (readme_figures.get("schema") != "v022_exact_release_readme_figures_v1"
             or readme_figures.get("job") != 7054453
