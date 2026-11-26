@@ -31,7 +31,7 @@ release by itself. The following exact-source checks determine this release.
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
 | GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final documentation commit requires a new green CI result |
 | January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal `5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6` | Terminal audited PASS; 181 days and six complete monthly windows |
-| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control terminal audited PASS, 59 days / 5664 steps / 33-file seal `144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a`; pickup running with matching config identity and January checkpoint SHA-256 `1608eff6109b589492b930edeb38c5c3957e4fa15057b8586a5cf7223a870c58`; exact comparison and terminal audit pending. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
+| January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control terminal audited PASS, 59 days / 5664 steps / 33-file seal `144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a`; pickup also completed `0:0` with matching config identity and strict result seal `c5726ea70d26c6e60f5f8ac2750e32796ae3498353216cce43eb2a39b82feee3`; exact comparator running and terminal audit pending. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
 | Part C joint score | Job `7196332`, result seal `3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739`, score JSON `d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc` | Terminal audited PASS; five runs, 55 CMIP6 models; nine 850-hPa cells removed from the published mask, so historical bars are recalculated |
 | Release figures | Three exact-head README images and two climate scorecards rendered and visually checked | Staged in docs preview; development card remains unreleased, final figure manifest and docs CI pending restart gate |
 | Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
@@ -45,11 +45,12 @@ passed an independent static seal check and Claude's second read. Its
 job-private depot remains first; the existing W3b artifact depot is second.
 The corrected control finished `COMPLETED 0:0` and its 33-file result seal
 passed an independent strict rehash. Its 31 January checkpoint receipt binds
-the selected source, configuration and iteration 2976. The resumed job has
-the same model config-identity marker and an A100, and its receipt records
+the selected source, configuration and iteration 2976. The resumed job
+completed `0:0`, reached 59 days / 5664 steps, has the same model
+config-identity marker and an A100, and its receipt records
 the control result seal plus the January checkpoint receipt/model digests;
-independent rehash agrees with those values. The resumed integration,
-final-state comparison and terminal audit remain open, so this is still no
+independent rehash agrees with those values. Its own result seal rehashes.
+The final-state comparison and terminal audit remain open, so this is still no
 restart verdict.
 
 ## Climate comparison method
