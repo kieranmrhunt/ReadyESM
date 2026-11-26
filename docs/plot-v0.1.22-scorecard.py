@@ -61,6 +61,33 @@ def matrix(run):
     return values
 
 
+def validate_historical_basis(audit, allow_changed_mask):
+    if audit["metadata_differences"] or audit["v021_run_identity_differences"]:
+        raise ValueError("historical scorer or v0.1.21 run identity changed")
+    historical = audit["historical_run_differences"]
+    if (audit["missing_historical_runs"]
+            or set(historical) != {*(row[0] for row in HISTORY), NO_CAP}
+            or any(row["identity_fields"] for row in historical.values())):
+        raise ValueError("joint score changed a historical run identity")
+    mask_changed = any(row["added_cells"] or row["removed_cells"]
+                       for row in audit["mask_differences"].values())
+    like_for_like = audit["like_for_like"] is True
+    if like_for_like:
+        if (mask_changed or not audit["v021_normalizers_equal"]
+                or abs(audit["v021_onr8_delta"]) > 1e-12
+                or any(not row["normalizers_equal"]
+                       or abs(row["onr8_delta"]) > 1e-12
+                       or abs(row["onr9_delta"]) > 1e-12
+                       for row in historical.values())):
+            raise ValueError("historical-basis audit detail contradicts like-for-like PASS")
+    elif not allow_changed_mask or not mask_changed:
+        raise ValueError("changed common mask requires explicit --allow-changed-mask and audited changed cells")
+    # A changed common mask may legitimately change the CMIP6 normalizers and
+    # every historical score. The published values remain separate from the
+    # recalculated bars on the new mask.
+    return like_for_like
+
+
 def render(score_path, seal_path, mask_audit_path, mask_auditor_path, candidate_label,
            candidate_commit, candidate_result_sha, expected_score_sha,
            expected_seal_sha, png_path, pdf_path, record_path,
@@ -109,26 +136,7 @@ def render(score_path, seal_path, mask_audit_path, mask_auditor_path, candidate_
     if (sha256(mask_path) != score["common_masks_sha256"]
             or score["common_masks_sha256"] != audit["candidate_masks_sha256"]):
         raise ValueError("joint score does not match audited common masks")
-    if (audit["metadata_differences"] or audit["v021_run_identity_differences"]
-            or not audit["v021_normalizers_equal"]):
-        raise ValueError("historical scorer, run identity or normalizers changed")
-    historical = audit["historical_run_differences"]
-    if (audit["missing_historical_runs"]
-            or set(historical) != {*(row[0] for row in HISTORY), NO_CAP}
-            or any(row["identity_fields"] or not row["normalizers_equal"]
-                   for row in historical.values())):
-        raise ValueError("joint score changed a historical run identity or normalizer")
-    mask_changed = any(row["added_cells"] or row["removed_cells"]
-                       for row in audit["mask_differences"].values())
-    like_for_like = audit["like_for_like"] is True
-    if like_for_like:
-        if (mask_changed or abs(audit["v021_onr8_delta"]) > 1e-12
-                or any(abs(row["onr8_delta"]) > 1e-12
-                       or abs(row["onr9_delta"]) > 1e-12
-                       for row in historical.values())):
-            raise ValueError("historical-basis audit detail contradicts like-for-like PASS")
-    elif not allow_changed_mask or not mask_changed:
-        raise ValueError("changed common mask requires explicit --allow-changed-mask and audited changed cells")
+    like_for_like = validate_historical_basis(audit, allow_changed_mask)
     if candidate_label in {row[0] for row in HISTORY}:
         raise ValueError("candidate label collides with historical run")
     runs = (*HISTORY, (candidate_label, "v0.1.22", "#b4553f", candidate_commit))
