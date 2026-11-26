@@ -8,6 +8,30 @@ See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
 
+## 0.1.22 — preview, not released
+
+The selected release source changes the convection humidity target and
+corrects two numerical faults. Betts–Miller convection now relaxes the upper
+troposphere towards 60% relative humidity. The lower-level target remains
+70%. The humidity repair preserves very small positive humidity instead of
+setting it to zero at the single-precision rounding size. The sea-ice
+pressure law now gives zero pressure and no pressure force when ice is at
+rest. Before this correction, resting ice kept half of its full pressure.
+
+The ocean and sea-ice surface temperatures are solved before the coupler
+copies the new downward radiation from the atmosphere. At each coupling step,
+that solve uses the previous step's downward shortwave and longwave radiation.
+The surface heat fluxes use the current radiation. A change that moves the
+copy before the solve is planned for testing with several starts and is not
+in this release source.
+
+The asset-free full CPU suite has passed on the exact versioned source. The
+prepared-input suite, January–June climate score, native restart and final
+figures remain release gates. See the draft
+[validation record](docs/validation-v0.1.22.md) for the source pin and current
+evidence. This section will be completed with the terminal run results and
+publication date before release.
+
 ## 0.1.21 — 2026-11-18
 
 After publication, six test files were corrected for the released settings,
