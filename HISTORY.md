@@ -27,9 +27,9 @@ in this release source.
 
 Both full CPU suites and the standalone snow and GPU regression tests passed
 on the exact versioned source. Its A100 run reached 181 days and 17,376
-steps. On the common mask of five six-month runs, the eight-field error
-ratio is **1.106** for v0.1.22 and **1.179** for v0.1.21; a typical CMIP6
-model scores **1.043**. Lower is better. Nine 850-hPa cells leave the
+steps. On the common mask of five six-month runs, the overall error ratio
+across eight fields is **1.106** for v0.1.22 and **1.179** for v0.1.21.
+A typical CMIP6 model scores **1.043**. Lower is better. Nine 850-hPa cells leave the
 published four-run mask, so the earlier bars were recalculated on the new
 mask. Northern midlatitude 500-hPa temperature improves from ratio 1.56
 to 1.36 but still misses the declared target of at most 1.10.
@@ -39,11 +39,12 @@ The exact run's monthly output files and four other whole-run files match
 the selected science parent byte-for-byte. Its `diagnostics.nc` has the same
 210 variable arrays, variable attributes and dimensions, but ten run-local
 input paths and its creation time differ. The January–June net
-top-of-atmosphere bias against ERA5 is +1.005 W m⁻²; day-31 sea-ice area is
+top-of-atmosphere bias against ERA5 is +1.005 W m⁻². Day-31 sea-ice area is
 0.802 million km² below the pinned 31 January NSIDC daily product. The
 native January–February restart pickup passed its exact physical comparison
-and independent terminal audit under a narrow process-local aerosol-write
-counter exception (int32 1417 in the control and 672 in the resumed process).
+and independent terminal audit with an exception for a count of validated
+aerosol writes that each process keeps separately. The uninterrupted run
+recorded 1417 writes and the resumed run recorded 672.
 The original auditor failed on this counter and is retained in the record.
 This is a qualified release: the exact-source tests and tested restart pass,
 while the declared temperature target is missed. The one observed start does
@@ -73,16 +74,17 @@ against 1.1603 for v0.1.20 on the joint mask. Lower is better. The increase
 of 0.0185 is a recorded one-start regression. A separate month-choice check
 measured sensitivity to which months were scored, not run-to-run spread.
 Northern midlatitude air at 500 hPa is colder and less
-accurate than in v0.1.20; the winter model top also remains too cold. Factor
+accurate than in v0.1.20. The winter model top also remains too cold. Factor
 tests showed that the warmer v0.1.20 free troposphere partly relied on
 1993-incorrect fixed CO₂ and analytic ozone. Those inputs were not restored.
 
 The monthly runner now resumes a saved simulation without a second state
 update, and the restart identity is stable across checked-out copies. The
 January–February scored calendar restart passed an exact physical comparison.
-Its original terminal audit failed on a process-local aerosol-write counter;
-a corrected audit required the exact uninterrupted and resumed counts while
-matching all other tested state and output. See the
+Its original terminal audit failed on a count of aerosol writes kept
+separately by each process. A corrected audit required the exact
+uninterrupted and resumed counts. It matched all other tested state and
+output. See the
 [validation record](docs/validation-v0.1.21.md) and
 [archived scorecard](docs/scorecard-v0.1.21-partc.pdf) for source pins,
 receipts and limits. These

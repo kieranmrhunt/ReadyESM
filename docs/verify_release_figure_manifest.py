@@ -4,6 +4,7 @@
 import argparse
 import hashlib
 import json
+import re
 import subprocess
 import tomllib
 from pathlib import Path
@@ -87,6 +88,31 @@ def verify_development_inventory(inventory, base_inventory, science_commit):
             "development inventory changed historical release or programme rows")
 
 
+def verify_publication_text(repo):
+    for name in ("README.md", "HISTORY.md", "NOTES.md",
+                 "docs/validation-v0.1.22.md"):
+        require(";" not in (repo / name).read_text(),
+                f"publication text contains a semicolon: {name}")
+    history = (repo / "HISTORY.md").read_text()
+    current = history.split("## 0.1.21", 1)[0]
+    require("Current version: v0.1.22, 26 November 2026." in current
+            and "## 0.1.22 — 2026-11-26" in current
+            and all(token in current for token in ("1.106", "1.179",
+                                                     "1.36", "1.10",
+                                                     "1417", "672"))
+            and "preview" not in current.lower()
+            and "unreleased" not in current.lower(),
+            "current HISTORY release text is incomplete")
+    citation = (repo / "CITATION.cff").read_text()
+    require(re.search(r"^version: 0\.1\.22$", citation, re.M) is not None
+            and re.search(r"^date-released: 2026-11-26$", citation, re.M)
+            is not None, "citation version or date differs")
+    notes = (repo / "NOTES.md").read_text()
+    require("1.36" in notes and "1.10" in notes
+            and "long-term climate skill" in notes,
+            "known-limits text omits a release caveat")
+
+
 def verify(repo, science_commit, tag_commit, run_seal_sha, score_seal_sha):
     repo = repo.resolve(strict=True)
     require(git(repo, "rev-parse", "--show-toplevel") == str(repo),
@@ -95,6 +121,7 @@ def verify(repo, science_commit, tag_commit, run_seal_sha, score_seal_sha):
             "figure checkout is not the expected tag-target commit")
     require(not git(repo, "status", "--porcelain", "--untracked-files=all"),
             "figure checkout has uncommitted or untracked files")
+    verify_publication_text(repo)
     manifest = read_json(repo / "docs/release_figure_manifest.json")
     require(manifest.get("schema") == "readiesm_v022_release_figure_manifest_v1"
             and manifest.get("release") == "v0.1.22", "not a v0.1.22 figure manifest")

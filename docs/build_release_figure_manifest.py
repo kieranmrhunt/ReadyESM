@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 from pathlib import Path
 
 
@@ -53,8 +54,10 @@ def read_json(path):
 
 def build(repo, science_commit, run_seal, score_seal):
     repo = repo.resolve(strict=True)
-    old_path = repo / "docs/release_figure_manifest.json"
-    old = read_json(old_path)
+    old = json.loads(subprocess.run(
+        ["git", "-C", str(repo), "show",
+         f"{science_commit}:docs/release_figure_manifest.json"],
+        check=True, capture_output=True, text=True).stdout)
     if old.get("schema") != "readiesm_v021_release_figure_manifest_v1" or old.get("release") != "v0.1.21":
         raise ValueError("expected the published v0.1.21 manifest as the base")
 

@@ -76,7 +76,7 @@ but the target is still unmet.
 
 Adding v0.1.22 removed nine 850-hPa cells from the published four-run mask.
 All historical bars in the figure were therefore recalculated on the new
-five-run mask; they are not the published v0.1.21 values. The 850-hPa rule
+five-run mask. They are not the published v0.1.21 values. The 850-hPa rule
 uses ERA5 surface pressure above 875 hPa and shared finite data. Some model
 values below their own surface may remain. One observed start cannot show
 run-to-run spread, long-term climate skill or equilibrium. See the
@@ -139,7 +139,7 @@ climate. The [current six-month scorecard](scorecard.png),
 [version history](readyesm_scorecard_versions.png) have different scopes.
 The current card above shows the v0.1.22 climate comparison. The development
 card shows v0.1.22 as a qualified release row with one continuous 181-day
-run; its programme panels retain the reviewed 1 November inventory. The version
+run. Its programme panels retain the reviewed 1 November inventory. The version
 history shows the v0.1.22 result in a separate top panel. Its lower panels
 preserve the older January and July series, which use one start per season
 and a different 31-day method. The paired v0.1.19 evidence and its failed
