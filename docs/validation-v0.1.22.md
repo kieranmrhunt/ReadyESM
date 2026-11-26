@@ -30,10 +30,10 @@ release by itself. The following exact-source checks determine this release.
 | Deterministic CSR regridding regression | MIG job `6968015`, 176/176 assertions including production geometry, exact-source receipt and result seal `88186a9fe87ab47783c6e188dbe250fc31a35e875184f8065d5f144213c0ef3e` | Terminal audited PASS |
 | January–June configuration preflight | Job `6980350`, source/tree and result seal `a2aef382017ce6428c266abb7de0efa389a53deab5657ded40fd3ad4f8ac8a87`; effective-config parity report `c9ab758920a3cb1828bd2f60ece169ac945ec5fe90cd614e9e5843caba564555` | Terminal audited PASS; 13 run-local paths normalized, config byte-identical to sealed parent |
 | GitHub CPU regression on release science head | [Run `45811244357`](https://github.com/kieranmrhunt/ReadyESM/actions/runs/45811244357), branch `release/v0.1.22`, head `29b5aa20985719461bde114194c431cedba8a800` | Completed successfully 26 November 2026 at 14:18 UTC; final documentation commit requires a new green CI result |
-| January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal | Running; live effective configuration matches the audited preflight after normalizing 13 run-local paths; terminal audit pending |
+| January–June A100 climate run | Job `7054453`, six windows, 17,376 steps, source/tree and result seal `5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6` | Terminal audited PASS; 181 days and six complete monthly windows |
 | January–February native restart | Corrected packet manifest `ff9aa8c57e0831caf46ffa7dbcaebef8429825932c37341a38dd8ed92cf8d3ec`; control `7084946`, pickup `7084950`, comparison `7084958` and audit `7084961` | Corrected control terminal audited PASS, 59 days / 5664 steps / 33-file seal `144fc406883399e3fa961265fe2fab44ccbefd06590cc088c0fbdc670b3e069a`; pickup running with matching config identity and January checkpoint SHA-256 `1608eff6109b589492b930edeb38c5c3957e4fa15057b8586a5cf7223a870c58`; exact comparison and terminal audit pending. First control `7070637` failed before simulation because its launcher omitted an available Zstd artifact depot |
-| Part C joint score | Five-run score and result seals, 55-model cohort, common-mask audit | Pending climate run |
-| Release figures | Scorecard source record, historical-card preservation, three root cards and figure manifest | Pending joint score |
+| Part C joint score | Job `7196332`, result seal `3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739`, score JSON `d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc` | Terminal audited PASS; five runs, 55 CMIP6 models; nine 850-hPa cells removed from the published mask, so historical bars are recalculated |
+| Release figures | Three exact-head README images and two climate scorecards rendered and visually checked | Staged in docs preview; development card remains unreleased, final figure manifest and docs CI pending restart gate |
 | Release metadata | `CITATION.cff` version 0.1.22 and actual publication date; docs-only descendant check | Pending publication date |
 
 The prepared and asset-free full suites run `test/runtests.jl` independently.
@@ -61,9 +61,13 @@ historical runs are v0.1.19 published, v0.1.20 reverted, v0.1.21 and the
 v0.1.21 no-cap control. The no-cap run participates in mask selection but is
 not a release bar. The frozen scorer uses 55 complete-case CMIP6 models.
 
-The historical-mask audit must establish whether the new five-run mask is
-identical to the published v0.1.21 mask. If it differs, historical bars are
-recalculated on the new mask and labelled as such. The 850-hPa rule uses ERA5
+The historical-mask audit found that the new five-run mask excludes nine
+additional `t850` and `u850` cells. The historical bars were recalculated
+on the new mask and are labelled as such. The audited eight-field overall
+error ratio is 1.105999 for v0.1.22, 1.178925 for v0.1.21 on the same mask,
+and 1.043019 for the typical CMIP6 model. This is an improvement of 0.072925
+versus v0.1.21 on one observed start. The 30–60°N 500-hPa temperature
+ratio is 1.36, above the target of 1.10. The 850-hPa rule uses ERA5
 surface pressure above 875 hPa and shared finite values. It does not exclude
 each CMIP6 model's own below-ground values, so some 850-hPa comparisons may
 be affected.
@@ -82,10 +86,16 @@ at every sampled time. A literal pressure-defined score needs aligned
 submonthly pressure, a fixed model cohort and one jointly recomputed mask
 for every version compared.
 
-The versioned run will also be compared with parent-source job `6814616`.
-That check requires all 23 sealed NetCDF output files and three
-production/forcing configuration files to match by SHA-256. The result is
-pending. Two earlier pre-release runs, `6629465` at source `5ffcd5fd` and
+The versioned run was also compared with parent-source job `6814616`.
+The strict byte test matches 22 of 23 NetCDF files and all three
+production/forcing configs. Only `diagnostics.nc` differs by file hash.
+An independent normalized audit compared all 210 diagnostic variable arrays
+as raw bytes, their attributes and dimensions. They match. The only changed
+global attributes are ten run-local input paths and `created_at_utc`.
+The [normalized identity report](readiesm-v0.1.22-normalized-science-identity.json)
+records that scientific-data equality and the file-byte exception; it does
+not claim that all 23 files are byte-identical. Two earlier pre-release runs,
+`6629465` at source `5ffcd5fd` and
 `6814616` at source `99b5ab4`, passed their own terminal and 33-file seal
 checks. Their 18 January–June monthly NetCDF hashes match. Those runs use
 different development commits and do not replace the exact-source release
@@ -93,15 +103,18 @@ run.
 
 ## Physical checks and limits
 
-The release physical readout will report monthly native-grid top-of-atmosphere
-fluxes against the pinned ERA5 January–June target. It will report both
-equal-month and calendar-day-weighted January–June biases, using the latter
-for comparisons with the v0.1.21 release radiation metric. It will also
-report daily sea-ice area and volume. Its day 31 model area, at the 1 February
-00 UTC endpoint, will be compared with the pinned 31 January 1993 daily NSIDC
-area. The NSIDC product is a daily value, not an instantaneous observation of
-that endpoint. No values are entered until the exact-source A100 run and its
-input and result seals pass.
+The [exact-source physical readout](v0.1.22-physical-readout.json)
+passed its source and result-seal checks (report SHA-256
+`0f41aff89bae444fe595ea11e27f1d748bf660e3b1bb13edda6dc9965cda9375`).
+Against the pinned ERA5 monthly target, the January–June calendar-day-weighted
+global net top-of-atmosphere bias is **+1.005 W m⁻²** and clear-sky outgoing
+longwave bias is **−3.980 W m⁻²**. The March–June net bias is +1.551 W m⁻²;
+June alone is +4.895 W m⁻². This is a seasonal and one-start diagnostic,
+not equilibrium energy closure. The day-31 model sea-ice area is
+16.099 million km², **0.802 million km² below** the pinned 31 January NSIDC
+daily area of 16.901 million km². The model point is the 1 February 00 UTC
+endpoint; the observation is a daily product, not an instantaneous value at
+that endpoint or a January monthly mean.
 
 The selected source solves ocean and sea-ice surface temperatures with the
 previous coupling step's downward radiation. Its later net-flux assembly uses

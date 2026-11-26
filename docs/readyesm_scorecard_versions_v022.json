@@ -1,0 +1,73 @@
+{
+  "cmip6_model_count": 55,
+  "cmip6_model_year_count": 1650,
+  "comparison_basis": "changed_five_run_common_mask",
+  "historical_published_onr8": {
+    "v0.1.19 published 66742450": 1.2005329938989227,
+    "v0.1.20 reverted 66841309": 1.160312966633957,
+    "v0.1.21 53279": 1.1788174284367607
+  },
+  "historical_recomputed_onr8": {
+    "v0.1.19 published 66742450": 1.2006799228546736,
+    "v0.1.20 reverted 66841309": 1.160462492651705,
+    "v0.1.21 53279": 1.178924504919088
+  },
+  "historical_v017_preserved": true,
+  "historical_v019_image_sha256": "b31036fe64be758d0a401a91a76dc1e8400211ca2cf041800805ba745b8205db",
+  "historical_v019_record_sha256": "f7a3c4f2f1a6e4385315c0462ef402ba57d9c9f1ac4fab7a8207ae2eb35f98d1",
+  "mask_audit_like_for_like": false,
+  "mask_changed_cells": {
+    "cwv": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "olr": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "osr": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "precip": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t200": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t500": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t850": {
+      "added_cells": 0,
+      "removed_cells": 9
+    },
+    "u200": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "u850": {
+      "added_cells": 0,
+      "removed_cells": 9
+    }
+  },
+  "method_note": "The January-June 1993 panel uses one continuous run per ReadyESM version, scoring March-June monthly means on the audited five-run common-valid mask. If this differs from the published v0.1.21 mask, historical bars are recalculated and labelled. The 850-hPa rule uses ERA5 ps > 87500 Pa plus shared finite data, so some model below-surface values may remain. The older January/July history retains v0.1.17 and is a separate 31-day comparison with different initial states. Neither establishes long-term climate skill.",
+  "pdf_sha256": "a4202af51a6d5f197f832a0088fac64562cfd1b6f9619000e7ee40f324ec1339",
+  "png_sha256": "3bc9ea9cab3e42265347a4fca1d6f7972ed03108335f503b1fe37f21a05c1497",
+  "schema": "readyesm_v022_version_history_separate_methods_v1",
+  "six_month_onr8": {
+    "Typical CMIP6 model": 1.0430194418794536,
+    "v0.1.19, six months": 1.2006799228546736,
+    "v0.1.20, six months": 1.160462492651705,
+    "v0.1.21, six months": 1.178924504919088,
+    "v0.1.22, six months": 1.1059993840199522
+  },
+  "v022_mask_audit_sha256": "8eadbbec96bf1f291a94823b73fe70ee43f7dba13e56b5879d2216a430ba4a24",
+  "v022_run_result_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "v022_run_source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "v022_score_result_manifest_sha256": "3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739",
+  "v022_scorecard_record_sha256": "a4decb06429a77681e750c055f731b18e2f13f1816c18de810f54ad6c15459fa"
+}

@@ -1,0 +1,31 @@
+{
+  "caption_limits": [
+    "One observed January 1993 start; 181 model days are not an equilibrium climate.",
+    "The daily atmosphere diagnostic timestamp limitation O-012 remains open.",
+    "850-hPa values are shown only where complete hourly pressure coverage exists.",
+    "Ocean extrema cover all active depths and may move between grid cells.",
+    "All scientific diagnostic variables match the sealed parent; diagnostics.nc differs in run-local paths and creation time."
+  ],
+  "files_sha256": {
+    "normalized_science_identity.json": "d46d33885beec3ec6c19c48c4553b62acbcdf9b28faecb622d0df50ccd8fed33",
+    "readiesm-v0.1.22-january-monthly.json": "a73a1d145ef02f4c8847b4d33338084909b30be41d267b991dcdffcdd1564eef",
+    "readiesm-v0.1.22-january-monthly.png": "d7ceb9d76f5ecb45c17fce4dd79d2fd0a5a62a39cf682725b34592d793e916d1",
+    "readiesm-v0.1.22-six-month-figures.json": "33b352aff9464d613d99613a3c47c9b673c35c5d67905d0e572d163cf2cfc2c8",
+    "readiesm-v0.1.22-six-month-maps.png": "7a87c176f9f8e1c393ca35f807032eb67229597a2de4dbffcd38ccf909acd386",
+    "readiesm-v0.1.22-six-month-timelines.png": "23c783856ede2cf8423b92c2e4f92826e2046e689bb8e51d914543f15481b000"
+  },
+  "january_render_output": "V022_MONTHLY_FIGURE_PASS artifacts/development_wave_20261126/v022_readme_figures_preview_codex_v1/exact_release_figures_7054453/readiesm-v0.1.22-january-monthly.png",
+  "job": 7054453,
+  "normalized_science_identity_output": "V022_NORMALIZED_SCIENCE_IDENTITY_PASS report_sha256=d46d33885beec3ec6c19c48c4553b62acbcdf9b28faecb622d0df50ccd8fed33",
+  "renderer_sha256": {
+    "january": "c48e7dffaf01549314a9dfdef7da6e1add44bbebc880e4f93e36569d49b9c9ec",
+    "normalized_identity_auditor": "392c0aadceccfb04f11093e509b1ebdc999a49618ea15293470e1bdb2af0e0a3",
+    "six_month": "c83bd99853319eff5a7c398b1f4bb8817a4db2fd308915675695225761c2d451"
+  },
+  "schema": "v022_exact_release_readme_figures_v1",
+  "science_audit_output": "PASS full 7054453: source=29b5aa20 result_seal=5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "six_month_render_output": "{\"maps\": 9, \"timeline_panels\": 8, \"days\": 181, \"outputs\": {\"maps\": \"artifacts/development_wave_20261126/v022_readme_figures_preview_codex_v1/exact_release_figures_7054453/readiesm-v0.1.22-six-month-maps.png\", \"timelines\": \"artifacts/development_wave_20261126/v022_readme_figures_preview_codex_v1/exact_release_figures_7054453/readiesm-v0.1.22-six-month-timelines.png\", \"figures\": \"artifacts/development_wave_20261126/v022_readme_figures_preview_codex_v1/exact_release_figures_7054453/readiesm-v0.1.22-six-month-figures.json\"}}",
+  "source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "source_result_manifest_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "source_tree": "e7920fdded879644983c9594683cd55a48372384"
+}

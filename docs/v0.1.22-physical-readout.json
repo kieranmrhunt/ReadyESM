@@ -1,0 +1,120 @@
+{
+  "era5_toa_target_sha256": "72c8e2931292ad286f7559d954adcdd9304c81c6d769290c2751933012bb2168",
+  "helper_sha256": "2b6ec7928d945c494ce6828b318860c8f2f035a9403e7d77d6b51630f28fab91",
+  "month_lengths_days": {
+    "1993-01": 31,
+    "1993-02": 28,
+    "1993-03": 31,
+    "1993-04": 30,
+    "1993-05": 31,
+    "1993-06": 30
+  },
+  "monthly_toa": {
+    "1993-01": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -3.0063801109136534,
+        "clear_outgoing_longwave": 257.7459199274793,
+        "clear_outgoing_shortwave": 57.144670761801656,
+        "incoming_shortwave": 351.64811183019714,
+        "net_down": 8.000258552702292,
+        "net_toa_bias": -0.6397311067645433,
+        "outgoing_longwave": 236.06545102912764,
+        "outgoing_shortwave": 107.5824022483672
+      }
+    },
+    "1993-02": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -3.878025491616711,
+        "clear_outgoing_longwave": 257.38364512979155,
+        "clear_outgoing_shortwave": 55.65900279912208,
+        "incoming_shortwave": 348.7928346761591,
+        "net_down": 7.919649398240836,
+        "net_toa_bias": 0.44684797063777637,
+        "outgoing_longwave": 235.02007422111438,
+        "outgoing_shortwave": 105.85311105680385
+      }
+    },
+    "1993-03": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -3.6797041822982237,
+        "clear_outgoing_longwave": 258.2425770734053,
+        "clear_outgoing_shortwave": 55.282516418412804,
+        "incoming_shortwave": 343.7341935662685,
+        "net_down": 5.120618762093812,
+        "net_toa_bias": -0.5984827479891521,
+        "outgoing_longwave": 235.8366925033756,
+        "outgoing_shortwave": 102.77688230079912
+      }
+    },
+    "1993-04": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -4.122548168457854,
+        "clear_outgoing_longwave": 259.07453210768807,
+        "clear_outgoing_shortwave": 56.09439426473721,
+        "incoming_shortwave": 337.7193370621704,
+        "net_down": 0.8403907727391129,
+        "net_toa_bias": 0.0619217422295435,
+        "outgoing_longwave": 235.8809093870474,
+        "outgoing_shortwave": 100.99803690238386
+      }
+    },
+    "1993-05": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -4.02074853132126,
+        "clear_outgoing_longwave": 260.8452870474761,
+        "clear_outgoing_shortwave": 55.69702835989644,
+        "incoming_shortwave": 332.5563193516683,
+        "net_down": -4.037501738906855,
+        "net_toa_bias": 1.903823510045214,
+        "outgoing_longwave": 237.30584434452507,
+        "outgoing_shortwave": 99.2879767460501
+      }
+    },
+    "1993-06": {
+      "common_cells": 4608,
+      "global_means_w_m2": {
+        "clear_olr_bias": -5.205129120653396,
+        "clear_outgoing_longwave": 262.0327799181569,
+        "clear_outgoing_shortwave": 52.834126061703316,
+        "incoming_shortwave": 329.47970725773996,
+        "net_down": -5.7464070087116,
+        "net_toa_bias": 4.894743523557054,
+        "outgoing_longwave": 238.57181789980237,
+        "outgoing_shortwave": 96.6542963666492
+      }
+    }
+  },
+  "nsidc_target_sha256": "e19b2da4bee88ce113b435ee47112be180dba9cff28bc496a87f95d85f42360c",
+  "schema": "v022_99b5_release_physical_v2",
+  "science_job": "7054453",
+  "science_result_manifest_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "scope": "One sealed January\u2013June 1993 exact-head run; ERA5 monthly global TOA; NSIDC 31 January 1993 daily total sea-ice area",
+  "sea_ice_comparison_note": "Model day 31 is the 1 February 1993 00 UTC endpoint. The pinned NSIDC value is the 31 January 1993 daily product, not an instantaneous observation of that endpoint or a January monthly mean.",
+  "sea_ice_daily_summary": {
+    "day181_area_equivalent_thickness_m": 1.638166277515238,
+    "day181_area_million_km2": 16.318906499072,
+    "day181_volume_thousand_km3": 26.733082312704,
+    "day31_area_error_vs_nsidc_million_km2": -0.8015101381953826,
+    "day31_area_million_km2": 16.099464708096,
+    "day90_area_million_km2": 16.833821278208,
+    "nsidc_january_area_million_km2": 16.900974846291383
+  },
+  "source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "source_tree": "e7920fdded879644983c9594683cd55a48372384",
+  "summary": {
+    "day31_ice_area_abs_error_vs_nsidc_million_km2": 0.8015101381953826,
+    "june_net_toa_bias_w_m2": 4.894743523557054,
+    "march_june_day_weighted_net_toa_bias_w_m2": 1.5505370622732446,
+    "march_june_equal_month_mean_net_toa_bias_w_m2": 1.5655015069606648,
+    "six_month_day_weighted_clear_olr_bias_w_m2": -3.979706353586369,
+    "six_month_day_weighted_net_toa_bias_w_m2": 1.004671825776203,
+    "six_month_equal_month_mean_clear_olr_bias_w_m2": -3.98542260087685,
+    "six_month_equal_month_mean_net_toa_bias_w_m2": 1.0115204819526487
+  },
+  "toa_reduction_note": "Monthly global means are area-weighted. January\u2013June aggregates are reported with both equal-month and calendar-day weights; the day-weighted value is comparable with the v0.1.21 release radiation metric."
+}

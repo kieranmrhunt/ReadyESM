@@ -9,6 +9,45 @@ In the standard setup, the atmosphere has a grid spacing of about 400 km
 about 1 degree and 60 levels. The land has 16 soil layers. ERA5 supplies the
 initial atmosphere and land state. ECCO supplies the ocean and sea ice.
 
+## v0.1.22 run figures
+
+### January monthly conditions
+
+![Six maps of January 1993 monthly air temperature, wind, water vapour, rain and radiation](docs/readiesm-v0.1.22-january-monthly.png)
+
+January 1993 means from the first month of one six-month run started from
+observations. The 850 hPa maps show values only where that pressure level has
+complete valid hourly coverage. Grey areas have no value at that level.
+These maps show the model's early weather and radiation, not a settled
+climate.
+
+### Conditions after six months
+
+![Nine maps of ocean, sea ice, air, land and radiation after 181 model days](docs/readiesm-v0.1.22-six-month-maps.png)
+
+The model state at day 181, on 1 July 1993. The ocean and ice maps use the
+model's native grid. Ice volume per unit area is ice concentration multiplied
+by ice thickness. This is a single simulated day after one observed start.
+
+### Changes through the run
+
+![Eight 181-day timelines of radiation, air temperature, water, ocean and ice stability checks, and land moisture](docs/readiesm-v0.1.22-six-month-timelines.png)
+
+The changes in global air temperature, water vapour and the balance of
+radiation at the top of the atmosphere from January to July include the
+seasonal cycle. The warmest ocean cell, freshest ocean cell and largest ice
+volume in one cell are stability checks. They are not global ocean or ice
+trends. Average surface-soil saturation over land falls from about 55% at
+the initial sample to 40% by day 5, then to 26% by day 181. The first drop
+comes with a slight *increase* in total land water and is a start-up
+adjustment of the soil profile. The later total-water decline is accounted
+for by rainfall and snowfall minus evaporation and runoff. A seasonally
+matched comparison is needed to judge whether that decline is excessive.
+The daily atmosphere output has a known timestamp error (O-012). A single
+six-month run cannot establish a long-term climate trend.
+
+## v0.1.21 historical figure
+
 ![Six January 1993 monthly-mean maps of v0.1.21 atmospheric temperature, wind, water, precipitation and radiation](docs/readiesm-v0.1.21-january-monthly.png)
 
 These are January means from one 181-day run starting from observations on
@@ -21,36 +60,29 @@ means no rain. The 31-day mean is not a long-term climate mean. The
 image hashes. The [plot recipe](docs/plot-v0.1.21-january-monthly.py)
 recreates it from the sealed six-month run.
 
-## v0.1.21 climate comparison
+## v0.1.22 climate comparison
 
-![v0.1.21 climate score compared with v0.1.20, v0.1.19 and 55 CMIP6 models](scorecard.png)
+![v0.1.22 climate score compared with three earlier versions and 55 CMIP6 models](scorecard.png)
 
 One continuous January–June 1993 run per version starts from the same
-observations. The frozen score uses March–June monthly fields on one
-common-valid mask. The eight-field overall error ratio is **1.18** for
-v0.1.21, against **1.16** for v0.1.20 and **1.20** for v0.1.19; the typical
-model among 55 CMIP6 models scores **1.04**. Lower is better. The v0.1.21
-increase of 0.0185 is a one-start regression. A separate month-choice check
-measured sensitivity to the months scored, not run-to-run spread. The
-northern midlatitude 500-hPa temperature is colder and less accurate than in
-v0.1.20. Missing locations are excluded for all models;
-the 850-hPa rule uses ERA5 surface pressure above 875 hPa and shared finite
-data; some model values below their own surface may remain. The mask can
-change scores or ranks. One observed start does not show long-term climate
-skill. See the
-[validation record](docs/validation-v0.1.21.md),
-[scorecard values and hashes](docs/scorecard-v0.1.21-partc.json), and
-[plot recipe](docs/plot-v0.1.21-scorecard.py). The
-[release figure manifest](docs/release_figure_manifest.json) records the
-published image hashes and keeps the historical cards.
+observations. The score uses March–June monthly fields on one common-valid
+mask. The eight-field overall error ratio is **1.106** for v0.1.22, compared
+with **1.179** for v0.1.21 on this same mask. The typical model among 55
+CMIP6 models scores **1.043**. Lower is better. The comparison improves by
+0.073 from v0.1.21, but remains above the typical model. Northern
+midlatitude 500-hPa temperature has an error ratio of 1.36 against a target
+of at most 1.10.
 
-The standard setup now uses 1993 greenhouse-gas values and historical
-monthly ozone, with a monthly upper radiative cap and a 0.4 minimum relative
-humidity for diagnostic clouds. Its January–June global net top-of-atmosphere
-bias improves from +2.30 to +0.55 W m⁻² against ERA5; clear-sky outgoing
-longwave bias improves from −7.07 to −3.17 W m⁻². A qualified calendar
-restart resumes without a second state update. The winter model top remains
-too cold, and multi-year climate behaviour remains unqualified.
+Adding v0.1.22 removed nine 850-hPa cells from the published four-run mask.
+All historical bars in the figure were therefore recalculated on the new
+five-run mask; they are not the published v0.1.21 values. The 850-hPa rule
+uses ERA5 surface pressure above 875 hPa and shared finite data. Some model
+values below their own surface may remain. One observed start cannot show
+run-to-run spread, long-term climate skill or equilibrium. See the
+[validation record](docs/validation-v0.1.22.md),
+[scorecard values and hashes](docs/scorecard-v0.1.22-partc.json),
+[mask comparison](docs/v0.1.22-joint-mask-audit.json), and
+[plot recipe](docs/plot-v0.1.22-scorecard.py).
 
 ## v0.1.19 historical figures
 
@@ -104,16 +136,16 @@ agreement with the observed month, not the skill of the model's own long-term
 climate. The [current six-month scorecard](scorecard.png),
 [development scorecard](development_scorecard.png) and
 [version history](readyesm_scorecard_versions.png) have different scopes.
-The current card above shows the v0.1.21 climate comparison. The development
-card adds the v0.1.21 release row from one continuous 181-day run; its programme
-panels retain the reviewed 1 November inventory. The version
-history shows the v0.1.21 result in a separate top panel. Its lower panels
+The current card above shows the v0.1.22 climate comparison. The development
+card shows v0.1.22 as an unreleased review row with one continuous 181-day
+run; its programme panels retain the reviewed 1 November inventory. The version
+history shows the v0.1.22 result in a separate top panel. Its lower panels
 preserve the older January and July series, which use one start per season
 and a different 31-day method. The paired v0.1.19 evidence and its failed
-checks remain historical. The [version-history figure record](docs/readyesm_scorecard_versions_v021.json)
+checks remain historical. The [version-history figure record](docs/readyesm_scorecard_versions_v022.json)
 gives the new figure hashes, and the [archived v0.1.19 figure](docs/readyesm_scorecard_versions_v019.png)
 preserves its original pixels. The [historical paired score values](scorecard_v4_data.json)
-preserve the older comparison. The [development figure provenance](docs/development_scorecard_v021_provenance.json)
+preserve the older comparison. The [development figure provenance](docs/development_scorecard_v022_preview_provenance.json)
 gives the new card's source hashes and remaining limits.
 
 ## Speed

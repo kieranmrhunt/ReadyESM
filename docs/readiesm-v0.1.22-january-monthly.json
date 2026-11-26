@@ -1,0 +1,59 @@
+{
+  "duration_days": 31,
+  "figure_sha256": "d7ceb9d76f5ecb45c17fce4dd79d2fd0a5a62a39cf682725b34592d793e916d1",
+  "input_sha256": {
+    "monthly.nc": "3533f88e1220c4a512cf92379ae7b4d10e9fb853eb90c2708613fadfc9b0df48",
+    "toa_monthly.nc": "84ecabf11d4bc7a265915516be421c13c50ab89ae403bfe3c775b613d039e914",
+    "wind.nc": "62b73b0f2fe82cc181bac15806d9ec04558c50c4e94b4eacfd7dc6850153fdcf"
+  },
+  "observed_start_count": 1,
+  "panels": {
+    "850-hPa air temperature": {
+      "native_max": 25.721064302570028,
+      "native_min": -27.17427213291225,
+      "native_valid_points": 4052,
+      "units": "\u00b0C"
+    },
+    "850-hPa wind speed": {
+      "native_max": 20.788192202070086,
+      "native_min": 0.008795919084070174,
+      "native_valid_points": 4052,
+      "units": "m s\u207b\u00b9"
+    },
+    "Column water vapour": {
+      "native_max": 52.30656516273264,
+      "native_min": 0.1894730151804482,
+      "native_valid_points": 4608,
+      "units": "kg m\u207b\u00b2"
+    },
+    "Longwave cloud effect": {
+      "native_max": 67.44996741510207,
+      "native_min": -2.070258868637893,
+      "native_valid_points": 4608,
+      "units": "W m\u207b\u00b2; clear \u2212 all"
+    },
+    "Outgoing longwave radiation": {
+      "native_max": 323.38198633091423,
+      "native_min": 157.4266498114473,
+      "native_valid_points": 4608,
+      "units": "W m\u207b\u00b2"
+    },
+    "Precipitation": {
+      "native_max": 16.05784171828848,
+      "native_min": 4.327823095467013e-07,
+      "native_valid_points": 4608,
+      "units": "mm day\u207b\u00b9"
+    }
+  },
+  "pressure_rule": "850 hPa shown only with complete valid hourly coverage; no below-ground extrapolation",
+  "receipt_sha256": "51b2b04e93a1d3e3a1c1cde4dbd1c4c276dc0e17b6f20c83d396dc4864bd95d0",
+  "regrid": "nearest native atmosphere point on 0.5-degree equirectangular display",
+  "run_result_manifest_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "schema": "v022_readme_monthly_figure_v1",
+  "source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+  "source_tree": "e7920fdded879644983c9594683cd55a48372384",
+  "status_sha256": "0e4dbf44599443b21af8de5632eb4bd618018f0044df2bad179245b1cd22e0c8",
+  "verdict_sha256": "79e78c53c9c7732a6c4e0d625bb13d22e183bf9063cf2afe0b37e6a5d1687e56",
+  "window_end": "1993-02-01T00:00:00",
+  "window_start": "1993-01-01T00:00:00"
+}

@@ -1,0 +1,319 @@
+{
+  "area_fraction_of_era5_mask": {
+    "cwv": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "olr": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "osr": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "precip": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t200": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t500": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t850": {
+      "nh_mid": 0.899071831777691,
+      "nh_polar": 0.9131077256524474,
+      "sh_mid": 0.9965519487094625,
+      "sh_polar": 0.757869847206882,
+      "subtropics": 0.9444235574122057,
+      "tropics": 0.9678112412608595
+    },
+    "u200": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "u850": {
+      "nh_mid": 0.899071831777691,
+      "nh_polar": 0.9131077256524474,
+      "sh_mid": 0.9965519487094625,
+      "sh_polar": 0.757869847206882,
+      "subtropics": 0.9444235574122057,
+      "tropics": 0.9678112412608595
+    }
+  },
+  "candidate_run_label": "v0.1.22 final 7054453",
+  "candidate_run_result_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+  "cohort_model_count": 55,
+  "cohort_model_year_count": 1650,
+  "common_masks_sha256": "84208a532c030a2ec87bf2088759a27a6d144aa8b7797e73420de72f8ec024a6",
+  "comparison_basis": "changed_five_run_common_mask",
+  "historical_published_onr8": {
+    "v0.1.19 published 66742450": 1.2005329938989227,
+    "v0.1.20 reverted 66841309": 1.160312966633957,
+    "v0.1.21 53279": 1.1788174284367607
+  },
+  "historical_recomputed_onr8": {
+    "v0.1.19 published 66742450": 1.2006799228546736,
+    "v0.1.20 reverted 66841309": 1.160462492651705,
+    "v0.1.21 53279": 1.178924504919088
+  },
+  "joint_mask_input_runs": [
+    "v0.1.19 published 66742450",
+    "v0.1.20 reverted 66841309",
+    "v0.1.21 53279",
+    "v0.1.21 no cap 2495744",
+    "v0.1.22 final 7054453"
+  ],
+  "mask_audit_like_for_like": false,
+  "mask_audit_sha256": "8eadbbec96bf1f291a94823b73fe70ee43f7dba13e56b5879d2216a430ba4a24",
+  "mask_auditor_sha256": "48dc857e90df71799f550d681fdcc5758d9daec9d9b5bf5c1594dc3744bdddb3",
+  "mask_changed_cells": {
+    "cwv": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "olr": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "osr": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "precip": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t200": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t500": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "t850": {
+      "added_cells": 0,
+      "removed_cells": 9
+    },
+    "u200": {
+      "added_cells": 0,
+      "removed_cells": 0
+    },
+    "u850": {
+      "added_cells": 0,
+      "removed_cells": 9
+    }
+  },
+  "method_note": "One continuous January\u2013June 1993 run per version from the same observed start. March\u2013June monthly means are scored equally on the audited five-run common-valid mask and 55 complete-case CMIP6 models. If that mask differs from the published v0.1.21 mask, the historical bars here are recalculated and the published values remain recorded separately. The 850-hPa rule uses ERA5 ps > 87500 Pa and shared finite data; some model values below their own surface may remain. One start does not establish long-term climate skill.",
+  "nh_mid_t500_candidate_ratio": 1.359552726466489,
+  "nh_mid_t500_target_met": false,
+  "nh_mid_t500_target_ratio": 1.1,
+  "onr8": {
+    "v0.1.19 published 66742450": 1.2006799228546736,
+    "v0.1.20 reverted 66841309": 1.160462492651705,
+    "v0.1.21 53279": 1.178924504919088,
+    "v0.1.22 final 7054453": 1.1059993840199522
+  },
+  "onr9": {
+    "v0.1.19 published 66742450": 1.177075053636803,
+    "v0.1.20 reverted 66841309": 1.1337557721934353,
+    "v0.1.21 53279": 1.164111452092824,
+    "v0.1.22 final 7054453": 1.0928979020889273
+  },
+  "pdf_sha256": "3f72c7c7daa2dc410636c3e7f72bd68224f5c0a8ff9f4a4395a58e84a82ef0e8",
+  "png_sha256": "3350a05735ac9b60cb4ab863bb969775a4321b54ee5fe6fa4fe5fe20964cf05b",
+  "regional_error_ratio": {
+    "v0.1.21 53279": {
+      "cwv": {
+        "nh_mid": 1.2462082030637824,
+        "nh_polar": 1.2997211576713747,
+        "sh_mid": 0.5879017713366158,
+        "sh_polar": 0.7248578293847892,
+        "subtropics": 1.2996680694393055,
+        "tropics": 1.078881356019901
+      },
+      "olr": {
+        "nh_mid": 1.1731533382286194,
+        "nh_polar": 0.9683918475674514,
+        "sh_mid": 0.888321671916509,
+        "sh_polar": 1.2131638828518192,
+        "subtropics": 1.3281689578508518,
+        "tropics": 1.1342556401239254
+      },
+      "osr": {
+        "nh_mid": 0.699821695931635,
+        "nh_polar": 0.7481249228661521,
+        "sh_mid": 0.8680587236303062,
+        "sh_polar": 1.0727000948177838,
+        "subtropics": 1.28992214535381,
+        "tropics": 1.4584760205583414
+      },
+      "precip": {
+        "nh_mid": 0.9761068164343402,
+        "nh_polar": 0.9534026158812184,
+        "sh_mid": 0.8613154268158018,
+        "sh_polar": 1.0497218530797892,
+        "subtropics": 1.259651320743333,
+        "tropics": 0.9495978591413452
+      },
+      "t200": {
+        "nh_mid": 0.9139742199187014,
+        "nh_polar": 1.6503473911534217,
+        "sh_mid": 0.9619529761303545,
+        "sh_polar": 1.3721550214180482,
+        "subtropics": 0.9251884265732572,
+        "tropics": 0.9460901082876333
+      },
+      "t500": {
+        "nh_mid": 1.5605618082079422,
+        "nh_polar": 1.1560699992194527,
+        "sh_mid": 2.3542344266898136,
+        "sh_polar": 1.4581996165406892,
+        "subtropics": 1.0347985008943699,
+        "tropics": 0.6219035274975886
+      },
+      "t850": {
+        "nh_mid": 1.1447048082023283,
+        "nh_polar": 1.0844119933367982,
+        "sh_mid": 0.7442163554174315,
+        "sh_polar": 0.9487018818238525,
+        "subtropics": 1.3759951158552972,
+        "tropics": 1.6917392656661128
+      },
+      "u200": {
+        "nh_mid": 1.2025818794571905,
+        "nh_polar": 1.0368296979286162,
+        "sh_mid": 1.4311821435599688,
+        "sh_polar": 1.2989664589137104,
+        "subtropics": 1.221944927791264,
+        "tropics": 1.1545963848424425
+      },
+      "u850": {
+        "nh_mid": 1.314319138645037,
+        "nh_polar": 1.2378626437011129,
+        "sh_mid": 1.6484893687842277,
+        "sh_polar": 1.8430576495770616,
+        "subtropics": 1.1919402979693379,
+        "tropics": 1.4032952244609904
+      }
+    },
+    "v0.1.22 final 7054453": {
+      "cwv": {
+        "nh_mid": 1.1783065786172429,
+        "nh_polar": 0.9781009880807764,
+        "sh_mid": 0.5098158110332357,
+        "sh_polar": 0.8495758895584042,
+        "subtropics": 1.264543807164197,
+        "tropics": 1.0436070175692769
+      },
+      "olr": {
+        "nh_mid": 0.9994141130502924,
+        "nh_polar": 0.8354942132594638,
+        "sh_mid": 0.8767317331669857,
+        "sh_polar": 1.1266025235067159,
+        "subtropics": 1.1812302452252637,
+        "tropics": 1.2584101038621185
+      },
+      "osr": {
+        "nh_mid": 0.683413433059081,
+        "nh_polar": 0.6719638906331782,
+        "sh_mid": 0.8393587556326387,
+        "sh_polar": 1.0735530511821256,
+        "subtropics": 1.2679357139339424,
+        "tropics": 1.5125100556291615
+      },
+      "precip": {
+        "nh_mid": 1.0110341547079098,
+        "nh_polar": 0.9255999876854021,
+        "sh_mid": 0.8858038155015999,
+        "sh_polar": 1.0353525327598225,
+        "subtropics": 1.1451748221987004,
+        "tropics": 0.9313573584499688
+      },
+      "t200": {
+        "nh_mid": 1.0291533822362906,
+        "nh_polar": 1.8935681507721598,
+        "sh_mid": 1.0513245477254747,
+        "sh_polar": 1.447907138858544,
+        "subtropics": 0.7570359243517341,
+        "tropics": 0.6101947290040786
+      },
+      "t500": {
+        "nh_mid": 1.359552726466489,
+        "nh_polar": 1.475538885748563,
+        "sh_mid": 2.2119160299284006,
+        "sh_polar": 1.5820537022662318,
+        "subtropics": 0.6753375245515036,
+        "tropics": 0.8776669312363974
+      },
+      "t850": {
+        "nh_mid": 0.7167109767214866,
+        "nh_polar": 0.7140031718540127,
+        "sh_mid": 0.6891896864663734,
+        "sh_polar": 0.8139580048368714,
+        "subtropics": 1.0885540141274113,
+        "tropics": 1.5404602367394418
+      },
+      "u200": {
+        "nh_mid": 1.109797058523138,
+        "nh_polar": 0.9366596061975123,
+        "sh_mid": 1.500801131564648,
+        "sh_polar": 0.7862095020509895,
+        "subtropics": 1.0331384841127393,
+        "tropics": 0.9498773464616797
+      },
+      "u850": {
+        "nh_mid": 1.0126505330281745,
+        "nh_polar": 0.9711858844027046,
+        "sh_mid": 1.5298842775438442,
+        "sh_polar": 0.9389476018959818,
+        "subtropics": 1.5365979582406217,
+        "tropics": 1.435614777833891
+      }
+    }
+  },
+  "schema": "readyesm_v022_joint_scorecard_v1",
+  "score_json_sha256": "d3b899f21b59cdadf526e1d833fe7b89642d82b2b6615739f16515ba2751e2bc",
+  "score_result_manifest_sha256": "3f11dfe986ce8f05ff0f270b6a10a7bb4a8aeb6a4c5e3995787053167ab4f739",
+  "score_schema": "readyesm_partc_amended_full_v3",
+  "source_commits": {
+    "v0.1.19 published 66742450": "816fc17d1fa1955002393abdbe80da57ceeae139",
+    "v0.1.20 reverted 66841309": "fba77cd3ffc42f0f9227f9cd2ca24840bb8ad396",
+    "v0.1.21 53279": "396474675f78358401fcea445c4b805e1432a4d0",
+    "v0.1.22 final 7054453": "29b5aa20985719461bde114194c431cedba8a800"
+  },
+  "typical_cmip6_onr8": 1.0430194418794536
+}
