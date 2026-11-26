@@ -102,6 +102,15 @@ long-term climate skill, equilibrium or seasonal robustness. The limits in
 [NOTES.md](../NOTES.md) remain in force unless this release qualifies them
 separately.
 
+The selected default also carries the O-089 sea-ice momentum mismatch: the
+atmosphere uses bulk drag over ice while the ice model receives a different
+coupler stress. In the related v0.1.23 STRESS experiment, the coupler-to-bulk
+stress magnitude ratio over wet columns with ice concentration at least 0.8
+was 0.381 in 60–90° N and 0.343 in 90–60° S during March–June. Those are
+mechanism measurements on a separate experimental source and run, not an
+exact-head v0.1.22 skill result. Neither side's drag has been shown to be
+more realistic.
+
 Two diagnostic-output defects remain open for later work. O-012 affects the
 timestamps recorded for atmospheric diagnostic states in `diagnostics.nc`.
 O-015 writes tripolar staggered ocean and sea-ice velocities as if they were

@@ -69,6 +69,12 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   quickly. A timing correction was tested from one observed start but is not
   in the selected v0.1.22 source. It needs tests from several starts before
   its climate-skill effect can be judged.
+- Over sea ice, the atmosphere uses SpeedyWeather's bulk surface drag while
+  the ice receives a separate stress from the coupler. In a related six-month
+  experiment, the stress received by high-concentration ice was about one
+  third of the bulk stress slowing the air. The two components therefore do
+  not exchange equal and opposite surface momentum in the selected setup.
+  Which drag is more realistic has not been established (O-089).
 - v0.1.21 meets its declared six-month radiation target but its eight-field
   Part C error ratio is 1.1788, 0.0185 worse than v0.1.20 on a common mask.
   Northern midlatitude 500-hPa air is too cold; the winter model top is
