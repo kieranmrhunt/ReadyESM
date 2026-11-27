@@ -13,15 +13,6 @@ initial atmosphere and land state. ECCO supplies the ocean and sea ice.
 
 ![ReadyESM version skill: six-month scores for v0.1.19–v0.1.22 and separate 31-day January and July scores for v0.1.14–v0.1.19](docs/readiesm-v0.1.22-skill-history.svg)
 
-The version history adds v0.1.14–v0.1.18 to the recent comparison.
-Its upper and lower panels use different scoring periods, fields and masks, so
-their bar lengths cannot be compared across panels. Some earlier starts also
-used different initial temperature and humidity. The [figure data and source
-hashes](docs/readiesm-v0.1.22-skill-history.json) are provided alongside it.
-The [detailed v0.1.22 scorecard](scorecard.png) shows regional error ratios.
-The [full historical scorecard](readyesm_scorecard_versions.png) includes
-v0.1.1–v0.1.13 with further field and regional detail.
-
 For the upper panel, each version ran once from the same observed state on
 1 January 1993 for six months. The score compares March to June monthly
 fields with ERA5 and with 55 CMIP6 models. Lower is better. The overall
