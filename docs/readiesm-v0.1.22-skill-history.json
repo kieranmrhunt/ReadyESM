@@ -1,0 +1,45 @@
+{
+  "comparison_note": "Panels use different scoring periods, fields and masks. v0.1.19\u2013v0.1.21 six-month values were recomputed on the v0.1.22 common mask. The 31-day bars are one display member per season. Initial temperature and humidity differ for some releases.",
+  "schema": "readiesm_v022_skill_history_two_methods_v1",
+  "six_month_onr8": {
+    "Typical CMIP6 model": 1.0430194418794536,
+    "v0.1.19": 1.2006799228546736,
+    "v0.1.20": 1.160462492651705,
+    "v0.1.21": 1.178924504919088,
+    "v0.1.22": 1.1059993840199522
+  },
+  "sources_sha256": {
+    "docs/readyesm_scorecard_versions_v014_v016_summary.json": "792c5a0a4a54775e7dd344f198ac9587e6d3046156bd351fce1d3b729da68309",
+    "docs/readyesm_scorecard_versions_v017.json": "bae2a57c8736154df2d773fc500e77c9b71693417b7aa01ec8788ae1e9125ac9",
+    "docs/readyesm_scorecard_versions_v018.json": "257227b407f0928d95ce06b7c414914c313575c16c8cc89370bc60de247f7e94",
+    "docs/readyesm_scorecard_versions_v019.json": "f7a3c4f2f1a6e4385315c0462ef402ba57d9c9f1ac4fab7a8207ae2eb35f98d1",
+    "docs/readyesm_scorecard_versions_v022.json": "2095246a59bf6bad83961bbad2a03421f993b9386a31f74711339734883f2965"
+  },
+  "svg_sha256": "bd10e8e943885785705521452f6af652add5aac8f8725890d66ce11b508c0879",
+  "thirty_one_day_onr9": {
+    "v0.1.14": {
+      "JAN": 1.0024395200717704,
+      "JUL": 1.1113332536769949
+    },
+    "v0.1.15": {
+      "JAN": 0.9106007685161709,
+      "JUL": 1.0339409716520176
+    },
+    "v0.1.16": {
+      "JAN": 0.8781386883260003,
+      "JUL": 1.0296095611047766
+    },
+    "v0.1.17": {
+      "JAN": 0.8776925865015398,
+      "JUL": 1.0343865975738866
+    },
+    "v0.1.18": {
+      "JAN": 0.8670181590043565,
+      "JUL": 1.037682919962492
+    },
+    "v0.1.19": {
+      "JAN": 0.8359671938304934,
+      "JUL": 0.9658689281872204
+    }
+  }
+}

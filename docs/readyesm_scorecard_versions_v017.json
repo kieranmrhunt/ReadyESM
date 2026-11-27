@@ -1,0 +1,50 @@
+{
+  "schema": "readiesm_v017_canonical_history_stage_v1",
+  "release_commit": "71799ef6e4c700ff345a6ad84ee13d4e7f039b72",
+  "array_job_id": 63145618,
+  "frozen_inputs_sha256": "ad89e50ecd53d1224349d29871ec753e22bc8b5dcdb919d50a77329fbb0cb3bf",
+  "plot_renderer_sha256": "53ede0e90895d4702dd9c5543c887f3433a9427db70c2450a3d2b27fc93dc484",
+  "canonical_records_preserved": [
+    "v0_1_1",
+    "v0_1_2",
+    "v0_1_3",
+    "v0_1_4",
+    "v0_1_5",
+    "v0_1_6",
+    "v0_1_7",
+    "v0_1_8",
+    "v0_1_9",
+    "v0_1_10",
+    "v0_1_11",
+    "v0_1_12",
+    "v0_1_13",
+    "v0_1_14",
+    "v0_1_15",
+    "v0_1_16"
+  ],
+  "v017_initial_state": "fifteen_fields_identical_to_canonical_solar_on_reference",
+  "runs": {
+    "JAN": {
+      "job": "/work/scratch-nopw2/kieran/readiesm_recovery/version_history_v017_canonical_v3/jobs/63145618_0_v0.1.17_JAN",
+      "job_result_manifest_sha256": "03ee46671dfd1aeb8cb7dafb47d5e2090ae225f04e7665bfa881fd2f727984bd",
+      "report_sha256": "881b956d74effdb214695dd6eb33336e594d19ba2c1be633c8157ed131e68e16",
+      "reference_sha256": "0600dde961dc00d087bc74781af6f0244268e7c47cd42eee6fa8c859743af310",
+      "score_sha256": "f6c02284a8398e73ae900e6c501beaf4c79edae9e4ca512c627a57261093db38",
+      "history_sha256": "3eccd1759705cd25defcbb4bf03f54309b5552845bacf7373b1a472ed3d97602",
+      "onr9": 0.8776925865015398,
+      "cells_at_or_better_than_cmip6_median": 44
+    },
+    "JUL": {
+      "job": "/work/scratch-nopw2/kieran/readiesm_recovery/version_history_v017_canonical_v3/jobs/63145618_1_v0.1.17_JUL",
+      "job_result_manifest_sha256": "92288ff7ca073f5d55c0f832806d41539247f4404d3c922a9f527cc7d808e96c",
+      "report_sha256": "25d1a4f8878309b23e9a7babd75f6be09b1afe0c0e0420e2400718ca775900a7",
+      "reference_sha256": "3fd06aae1fb3afd502acbc3a24e2ae8b6db3e6d35a620c15cfc362bfa78bd2a5",
+      "score_sha256": "cf73855595803ddaa91de47c275a314aa00e6116aa2f136932c7c9614e685ab7",
+      "history_sha256": "5a5fc1bc25beaadeb1b6e4f7bc04a69c12898b343bc77283521d4e02a3659bc8",
+      "onr9": 1.0343865975738866,
+      "cells_at_or_better_than_cmip6_median": 29
+    }
+  },
+  "figure_sha256": "da25ca52db26fd10eb46933a9572d44203a456dcf3ea29698659761e63f2a00b",
+  "cmip6_rank_caveat": "Observation-initialised monthly runs; persistence and climatology outperform all CMIP6 models."
+}

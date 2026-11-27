@@ -1,0 +1,14 @@
+{
+  "schema": "readiesm_v016_31day_history_extract_v1",
+  "source_files": {
+    "history_JAN.json": "fb7caba71890c925b24aca480bfb410f9c9f99d04671dc5d85885e43345aa423",
+    "history_JUL.json": "a18c43ac5b102f5da4b693ed2439397046885a0542246380c7d1d3705ba7de99"
+  },
+  "source_location": "artifacts/development_wave_20261026/oracle_deputy_v1/scorecard_release_v016/release_staging/66a8040bc061dbb3b7e3925bf63cacc8a2e7fcf3/evidence",
+  "value_path": "aggregate.runs.v0_1_VERSION.onr9",
+  "onr9": {
+    "v0.1.14": {"JAN": 1.0024395200717704, "JUL": 1.1113332536769949},
+    "v0.1.15": {"JAN": 0.9106007685161709, "JUL": 1.0339409716520176},
+    "v0.1.16": {"JAN": 0.8781386883260003, "JUL": 1.0296095611047766}
+  }
+}
