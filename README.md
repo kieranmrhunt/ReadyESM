@@ -11,7 +11,18 @@ initial atmosphere and land state. ECCO supplies the ocean and sea ice.
 
 ## Current version: v0.1.22
 
-![ReadyESM version skill: six-month scores for v0.1.19–v0.1.22 and separate 31-day January and July scores for v0.1.14–v0.1.19](docs/readiesm-v0.1.22-skill-history.svg)
+![ReadyESM version skill: six-month scores for v0.1.19–v0.1.22 and separate 31-day January and July scores for v0.1.1–v0.1.19, excluding v0.1.16](docs/readyesm-skill-history-expanded.png)
+
+The lower panel now shows the archived January and July 31-day scores for
+v0.1.1–v0.1.19, retaining the v0.1.19 bars from the previous figure.
+v0.1.16 is omitted because its standard run stopped at the first step; its
+archived score is a solar-on proxy. The lower panel uses nine fields and a
+59-model CMIP6 cohort, while the upper panel uses eight fields and 55
+models. Scores across panels are not directly comparable. Some earlier runs
+also started with different atmospheric temperature and humidity. See the
+[PDF](docs/readyesm-skill-history-expanded.pdf),
+[numeric record](docs/readyesm-skill-history-expanded.json) and the
+[earlier figure](docs/readiesm-v0.1.22-skill-history.svg).
 
 For the upper panel, each version ran once from the same observed state on
 1 January 1993 for six months. The score compares March to June monthly
