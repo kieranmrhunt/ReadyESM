@@ -8,6 +8,15 @@ See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
 
+## Unreleased v0.1.23 integration
+
+The opt-in K-profile restart record now stores and checks every physical
+parameter of that scheme before restoring a checkpoint. Its record schema
+changes from v1 to v2. **v0.1.22 K-profile checkpoints do not restart into
+v0.1.23.** Continue those checkpoints with the v0.1.22 source and environment,
+or start a new v0.1.23 run. This change affects restart validation; it does
+not change the K-profile tendency or the released production configuration.
+
 ## 0.1.22 — 2026-11-26
 
 The selected release source changes the convection humidity target and
