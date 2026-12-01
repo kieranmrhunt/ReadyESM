@@ -126,7 +126,7 @@ function SpeedyWeather.initialize!(scheme::KProfileBoundaryLayerMixing, model::S
     return nothing
 end
 
-const PBL_K_PROFILE_RESTART_SCHEMA = "readiesm_pbl_k_profile_restart_v1"
+const PBL_K_PROFILE_RESTART_SCHEMA = "readiesm_pbl_k_profile_restart_v2"
 
 """
 Restart record of the K-profile settings, versioned, with exact values (not the rounded provenance suffix). It is
@@ -137,14 +137,22 @@ function _pbl_k_profile_restart_state(simulation)
     scheme = simulation.model.vertical_diffusion
     scheme isa KProfileBoundaryLayerMixing || return (;)
     return (; pbl_k_profile_restart_schema = PBL_K_PROFILE_RESTART_SCHEMA,
+            pbl_critical_richardson = Float64(scheme.critical_richardson),
+            pbl_maximum_sigma = Float64(scheme.maximum_sigma),
+            pbl_surface_wind_slowdown = Float64(scheme.surface_wind_slowdown),
+            pbl_gust_speed = Float64(scheme.gust_speed),
+            pbl_momentum_wind_slowdown = Float64(scheme.momentum_wind_slowdown),
+            pbl_use_boundary_layer_drag = scheme.use_boundary_layer_drag,
+            pbl_drag_ocean = Float64(scheme.drag_ocean), pbl_drag_land = Float64(scheme.drag_land),
             pbl_diffusivity_scale = Float64(scheme.diffusivity_scale), pbl_mix_heat = scheme.mix_heat,
-            pbl_mix_humidity = scheme.mix_humidity, pbl_mix_momentum = scheme.mix_momentum)
+            pbl_mix_humidity = scheme.mix_humidity, pbl_mix_momentum = scheme.mix_momentum,
+            pbl_dissipative_heating = scheme.dissipative_heating)
 end
 
 """
 Refuse a checkpoint whose K-profile record differs from the reconstructed scheme: K-profile on to off, off to on, an
-unknown record version, or any change of the scale or of the heat, humidity or momentum flags. A K-profile
-configuration also refuses a checkpoint without the record. Callers run this before any component state is copied.
+unknown record version, or any change of a scheme parameter. A K-profile configuration also refuses a checkpoint
+without the record. Callers run this before any component state is copied.
 """
 function _validate_pbl_k_profile_restart(simulation, state)
     scheme = simulation.model.vertical_diffusion
@@ -160,7 +168,8 @@ function _validate_pbl_k_profile_restart(simulation, state)
     state.pbl_k_profile_restart_schema == PBL_K_PROFILE_RESTART_SCHEMA || throw(ArgumentError(
         "unknown K-profile restart record $(state.pbl_k_profile_restart_schema)"))
     expected = _pbl_k_profile_restart_state(simulation)
-    for key in (:pbl_diffusivity_scale, :pbl_mix_heat, :pbl_mix_humidity, :pbl_mix_momentum)
+    for key in keys(expected)
+        key === :pbl_k_profile_restart_schema && continue
         hasproperty(state, key) || throw(ArgumentError("K-profile restart record lacks $key"))
         value = getproperty(state, key)
         typeof(value) == typeof(getproperty(expected, key)) && value == getproperty(expected, key) ||

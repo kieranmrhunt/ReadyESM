@@ -286,8 +286,10 @@ prognostic(vars) = map(n -> copy(Array(S.get_step(getproperty(vars.prognostic, n
         only = R.KProfileBoundaryLayerMixing(grid; mix_heat = false, mix_humidity = false, mix_momentum = true)
         scaled = R.KProfileBoundaryLayerMixing(grid; diffusivity_scale = 0.3f0)
         record(x) = R._pbl_k_profile_restart_state(sim(x))
-        @test record(momentum) == (; pbl_k_profile_restart_schema = R.PBL_K_PROFILE_RESTART_SCHEMA,
-            pbl_diffusivity_scale = 1.0, pbl_mix_heat = true, pbl_mix_humidity = true, pbl_mix_momentum = true)
+        @test record(momentum).pbl_k_profile_restart_schema == R.PBL_K_PROFILE_RESTART_SCHEMA
+        @test record(momentum).pbl_mix_momentum === true
+        @test record(momentum).pbl_dissipative_heating === false
+        @test length(keys(record(momentum))) == length(fieldnames(typeof(momentum))) + 1
         @test record(scaled).pbl_diffusivity_scale === Float64(0.3f0)      # exact value, not the rounded suffix
         for x in (scalar, momentum, only, scaled)
             @test R._validate_pbl_k_profile_restart(sim(x), record(x)) === nothing    # same mode
@@ -303,6 +305,15 @@ prognostic(vars) = map(n -> copy(Array(S.get_step(getproperty(vars.prognostic, n
             Base.structdiff(record(momentum), NamedTuple{(:pbl_mix_momentum,)}))
         @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(scaled),
             merge(record(scaled), (; pbl_diffusivity_scale = 0.3)))         # 0.3 differs from Float64(0.3f0)
+        for key in keys(record(momentum))
+            key === :pbl_k_profile_restart_schema && continue
+            @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(momentum),
+                Base.structdiff(record(momentum), NamedTuple{(key,)}))
+        end
+        @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(momentum),
+            merge(record(momentum), (; pbl_critical_richardson = 0.2)))
+        @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(momentum),
+            merge(record(momentum), (; pbl_dissipative_heating = true)))
     end
 
     @testset "coupled run, and save, restore and continue, momentum only" begin
