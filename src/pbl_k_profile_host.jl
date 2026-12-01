@@ -159,8 +159,10 @@ function _validate_pbl_k_profile_restart(simulation, state)
     active = scheme isa KProfileBoundaryLayerMixing
     saved = hasproperty(state, :pbl_k_profile_restart_schema)
     if !active
-        saved && throw(ArgumentError(
-            "checkpoint was written with the K-profile vertical diffusion, but the configuration does not use it"))
+        for key in propertynames(state)
+            startswith(String(key), "pbl_") && throw(ArgumentError(
+                "checkpoint has K-profile field $key, but the configuration does not use it"))
+        end
         return nothing
     end
     saved || throw(ArgumentError(
@@ -168,6 +170,12 @@ function _validate_pbl_k_profile_restart(simulation, state)
     state.pbl_k_profile_restart_schema == PBL_K_PROFILE_RESTART_SCHEMA || throw(ArgumentError(
         "unknown K-profile restart record $(state.pbl_k_profile_restart_schema)"))
     expected = _pbl_k_profile_restart_state(simulation)
+    # The restart state has many unrelated top-level fields. Refuse unknown
+    # PBL fields even under an explicit dynamic source-identity override.
+    for key in propertynames(state)
+        startswith(String(key), "pbl_") && !(key in keys(expected)) && throw(ArgumentError(
+            "unknown K-profile restart field $key"))
+    end
     for key in keys(expected)
         key === :pbl_k_profile_restart_schema && continue
         hasproperty(state, key) || throw(ArgumentError("K-profile restart record lacks $key"))

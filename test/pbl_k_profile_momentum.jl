@@ -281,6 +281,9 @@ prognostic(vars) = map(n -> copy(Array(S.get_step(getproperty(vars.prognostic, n
         @test !(zero_operator isa R.KProfileBoundaryLayerMixing)
         @test R._pbl_k_profile_restart_state(sim(zero_operator)) == (;)     # production checkpoints do not change
         @test R._validate_pbl_k_profile_restart(sim(zero_operator), (;)) === nothing
+        @test R._validate_pbl_k_profile_restart(sim(zero_operator), (; unrelated_checkpoint_field = 1)) === nothing
+        @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(zero_operator),
+            (; pbl_nonlocal_heat = true))
         scalar = R.KProfileBoundaryLayerMixing(grid)
         momentum = R.KProfileBoundaryLayerMixing(grid; mix_momentum = true)
         only = R.KProfileBoundaryLayerMixing(grid; mix_heat = false, mix_humidity = false, mix_momentum = true)
@@ -294,6 +297,12 @@ prognostic(vars) = map(n -> copy(Array(S.get_step(getproperty(vars.prognostic, n
         for x in (scalar, momentum, only, scaled)
             @test R._validate_pbl_k_profile_restart(sim(x), record(x)) === nothing    # same mode
         end
+        @test R._validate_pbl_k_profile_restart(sim(momentum),
+            merge(record(momentum), (; unrelated_checkpoint_field = 1))) === nothing
+        @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(momentum),
+            merge(record(momentum), (; pbl_nonlocal_heat = true)))
+        @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(momentum),
+            merge(record(momentum), (; pbl_future_option = false)))
         for (target, source) in ((scalar, momentum), (momentum, scalar), (momentum, only), (scalar, scaled))
             @test_throws ArgumentError R._validate_pbl_k_profile_restart(sim(target), record(source))
         end
