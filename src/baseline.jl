@@ -323,7 +323,7 @@ function _rrtmgp_atmosphere_model(config::ExperimentConfig; coupled_ocean = fals
     )
     # Diagnostics and any embedded land model inspect this mask during model
     # construction, before SpeedyWeather's later initialize! pass.
-    land_sea_mask = EarthLandSeaMask(spectral_grid)
+    land_sea_mask = _run_local_land_sea_mask(spectral_grid)
     SpeedyWeather.load_mask!(land_sea_mask)
     model = if config.land_model == :terrarium
         land_mask = land_sea_mask.mask .> 0
@@ -557,4 +557,17 @@ function run_rrtmgp!(config::ExperimentConfig; steps::Union{Nothing, Int} = noth
         SpeedyWeather.run!(simulation; steps)
     end
     return simulation, collect_diagnostics(simulation, config)
+end
+
+# T63 run-local hook (claude/t63-speckfree-land-mask, NOT a release change). If READYESM_LAND_SEA_MASK_FILE is set, the
+# land-sea mask is read from that local file (same 0.1-degree format as the SpeedyWeather asset) instead of the asset.
+# The T63 six-month comparison uses a copy with three isolated land pixels removed (Easter Island, Tristan da Cunha),
+# which have no seasonal-source land within the 12-degree remap search. SpeedyWeather's initialize! reloads the mask
+# from the same path, so both loads agree. Unset: the release behaviour, bit for bit.
+function _run_local_land_sea_mask(spectral_grid)
+    file = strip(get(ENV, "READYESM_LAND_SEA_MASK_FILE", ""))
+    isempty(file) && return EarthLandSeaMask(spectral_grid)
+    isabspath(file) && isfile(file) ||
+        throw(ArgumentError("READYESM_LAND_SEA_MASK_FILE must be an existing absolute path"))
+    return EarthLandSeaMask(spectral_grid; path = String(file), from_assets = false)
 end
