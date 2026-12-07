@@ -61,14 +61,14 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
 
 ## Main known limitations
 
-- At each coupling step, the ocean and sea-ice surface temperatures are
-  solved before the new downward shortwave and longwave radiation from the
-  atmosphere is copied to the surface. The solve therefore uses radiation
-  from the previous coupling step, while the later surface heat fluxes use
-  current-step radiation. The effect may be largest when radiation changes
-  quickly. A timing correction was tested from one observed start but is not
-  in the selected v0.1.22 source. It needs tests from several starts before
-  its climate-skill effect can be judged.
+- In four paired January 1993 starts, correcting the timing of downward
+  radiation in the surface temperature solve cooled the northern polar
+  atmosphere at 500 hPa in every pair. The March–June mean change was
+  −0.41 K, with the largest cooling in March (−0.90 K). The regional
+  mean squared error against ERA5 increased by 1.81 K². These runs
+  isolate the timing change from v0.1.22 with local boundary-layer heat
+  mixing off. The cause of the cooling and its persistence in other
+  years remain open.
 - Over sea ice, the atmosphere uses SpeedyWeather's bulk surface drag while
   the ice receives a separate stress from the coupler. In a related six-month
   experiment, the stress received by high-concentration ice was about one

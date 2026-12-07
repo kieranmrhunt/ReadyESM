@@ -10,6 +10,13 @@ for test results and earlier work.
 
 ## Unreleased v0.1.23 integration
 
+The ocean and sea-ice surface temperature solve now uses the latest
+downward shortwave and longwave radiation supplied by the atmosphere.
+Previously the coupler copied those fields after the solve, leaving it
+one coupling step behind. The radiation calculation frequency is unchanged.
+Four paired starts showed little change in overall skill and a colder
+Arctic mid-troposphere. See [known limitations](NOTES.md#main-known-limitations).
+
 The opt-in K-profile restart record now stores and checks every physical
 parameter of that scheme before restoring a checkpoint. Its record schema
 changes from v1 to v2. **v0.1.22 K-profile checkpoints do not restart into
