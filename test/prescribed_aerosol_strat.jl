@@ -189,7 +189,9 @@ end
         @test_throws ArgumentError R.validate(with_forcing(on; aerosol_cmip_year = 1993); check_input_files = false)
         @test_throws ArgumentError R.validate(slab(; aerosol_cmip_stratospheric_path = STRAT);
                                               check_input_files = false)
-        late = R.ExperimentConfig(; merge(fields(on), (; start_date = DateTime(1995, 1, 1)))...)
+        # The last supported instant moves when the prepared file is extended.
+        last_mid = R.StratosphericAerosol(HAVE_PRIVATE_INPUTS ? STRAT : syn).month_mid[end]
+        late = R.ExperimentConfig(; merge(fields(on), (; start_date = last_mid + Hour(1)))...)
         @test R.validate(late; check_input_files = false) === late
         if HAVE_PRIVATE_INPUTS
             @test_throws ArgumentError R._validate_cmip_aerosol_options(late, true, true)
@@ -236,14 +238,19 @@ end
         # A configuration outside the file's months is refused by validation (the configured-span contract), and the
         # public builder refuses it with the same validation error before building anything (it validates first), so
         # no radiation is applied. A refusal only at the first step would not satisfy this test (Paul, Codex).
-        late = R.ExperimentConfig(; merge(fields(on), (; start_date = DateTime(1995, 1, 1)))...)
+        # A half-day run may end exactly at the final midpoint. Delay it by
+        # one hour: the start still has data, but the end no longer does.
+        edge = st.month_mid[end] - Hour(12)
+        covered = R.ExperimentConfig(; merge(fields(on), (; start_date = edge))...)
+        @test R.validate(covered) === covered
+        late = R.ExperimentConfig(; merge(fields(on), (; start_date = edge + Hour(1)))...)
         span_error(f) = try
             f()
             nothing
         catch err
             err
         end
-        expected = "the run 1995-01-01T00:00:00 to"
+        expected = "the run $(late.start_date) to $(st.month_mid[end] + Hour(1))"
         for refused in (span_error(() -> R.validate(late)), span_error(() -> R.build_rrtmgp(late)))
             @test refused isa ArgumentError && occursin(expected, refused.msg) &&
                   occursin("is outside the stratospheric aerosol months", refused.msg)
