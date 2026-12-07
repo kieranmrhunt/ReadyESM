@@ -239,10 +239,14 @@ tb_production = with(production; tb_options...)
         @test_throws r"prognostic cloud condensate" R.validate(with_forcing(tb_production; cloudy...);
                                                                 check_input_files = false)
     end
-    for scheme in (:diagnostic, :none)
-        config = with_forcing(tb_production; cloud_scheme = scheme)
-        @test R.validate(config; check_input_files = false) === config
-    end
+    diagnostic = with_forcing(tb_production; cloud_scheme = :diagnostic)
+    @test R.validate(diagnostic; check_input_files = false) === diagnostic
+    # The all-sky RH threshold must return to its inactive default when clouds are off.
+    no_cloud = with_forcing(tb_production; cloud_scheme = :none,
+                            cloud_relative_humidity_min = R.ForcingConfig().cloud_relative_humidity_min)
+    @test R.validate(no_cloud; check_input_files = false) === no_cloud
+    stale = with_forcing(no_cloud; cloud_relative_humidity_min = 0.4)
+    @test_throws r"cloud_relative_humidity_min is active only" R.validate(stale; check_input_files = false)
     # Liquid saturation only (D01, D02), no moist-mass coupling, and no Betts-Miller or C08/C07 setting.
     @test_throws ArgumentError R.validate(with(tb_production; atmosphere_saturation_law = :mixed_phase);
                                           check_input_files = false)
