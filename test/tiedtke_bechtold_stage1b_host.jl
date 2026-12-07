@@ -243,8 +243,9 @@ end
 @testset "Tiedtke-Bechtold stage 1B host integration" begin
 
 production = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production.yml"); check_input_files = false)
-tb_production = with(production; atmosphere_convection = TB1B, atmosphere_saturation_law = :liquid,
-                     atmosphere_convection_timescale_seconds = 14400)
+tb_options = (; atmosphere_convection = TB1B, atmosphere_saturation_law = :liquid,
+    atmosphere_convection_timescale_seconds = 14400, atmosphere_convection_upper_relative_humidity = 0.5)
+tb_production = with(production; tb_options...)
 
 @testset "Configuration: name, shared stage 1a refusals, factory, provenance" begin
     @test R.validate(tb_production; check_input_files = false) === tb_production
@@ -378,8 +379,7 @@ end
         base = with(analytic_coupled_test_config(production; output_dir = output("base"));
             atmosphere_timestep_at_t31_minutes = 3.75, duration_days = 4 * 900 / 86_400,
             start_date = DateTime(1993, 1, 1))
-        tb_config = with(base; atmosphere_convection = TB1B, atmosphere_saturation_law = :liquid,
-                         atmosphere_convection_timescale_seconds = 14400, output_dir = output("reference"))
+        tb_config = with(base; tb_options..., output_dir = output("reference"))
         @test R.validate(tb_config; check_input_files = false) === tb_config
         reference = R.build_dynamic_esm(tb_config)
         atmosphere = reference.model.atmosphere

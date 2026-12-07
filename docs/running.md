@@ -171,6 +171,20 @@ ERA5 credentials nor a GPU:
 julia --project=. --startup-file=no test/runtests.jl
 ```
 
+The extended CPU tests check the layered snow and sea-ice freezing solution,
+then run both Tiedtke–Bechtold convection schemes through the coupled model
+and restart checks. These tests also use synthetic inputs:
+
+```bash
+julia --project=. --startup-file=no test/extended_cpu.jl
+```
+
+When switching a production configuration to Tiedtke–Bechtold, set
+`atmosphere_saturation_law: liquid` and remove the Betts–Miller overrides
+`atmosphere_convection_timescale_seconds` and
+`atmosphere_convection_upper_relative_humidity`. The configuration reader
+rejects non-default values for settings unused by the selected scheme.
+
 The Fourier graph-cache and conservative regridding tests need a CUDA GPU,
 with no input downloads:
 

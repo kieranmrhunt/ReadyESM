@@ -190,8 +190,10 @@ production = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production.yml");
 # Production selects Betts-Miller; keep an explicit TB opt-in fixture.
 bm_production = with(production; atmosphere_convection = :betts_miller_sigma_rh_v1,
     atmosphere_saturation_law = :mixed_phase, atmosphere_convection_timescale_seconds = 7200)
-tb_production = with(production; atmosphere_convection = TB,
-    atmosphere_saturation_law = :liquid, atmosphere_convection_timescale_seconds = 14400)
+# Reset the two Betts-Miller settings overridden by production. TB reads neither.
+tb_options = (; atmosphere_convection = TB, atmosphere_saturation_law = :liquid,
+    atmosphere_convection_timescale_seconds = 14400, atmosphere_convection_upper_relative_humidity = 0.5)
+tb_production = with(production; tb_options...)
 
 @testset "Configuration: name, refusals, prognostic-cloud selector, factory" begin
     @test R.validate(tb_production; check_input_files = false) === tb_production
@@ -210,7 +212,13 @@ tb_production = with(production; atmosphere_convection = TB,
         end
         path = joinpath(dir, "tb.yml")
         write(path, join(lines, "\n") * "\n")
-        @test R.load_config(path; check_input_files = false).atmosphere_convection == TB
+        @test_throws r"atmosphere_convection_upper_relative_humidity is a Betts-Miller" R.load_config(
+            path; check_input_files = false)
+        filter!(line -> !startswith(line, "atmosphere_convection_upper_relative_humidity:"), lines)
+        write(path, join(lines, "\n") * "\n")
+        parsed = R.load_config(path; check_input_files = false)
+        @test parsed.atmosphere_convection == TB
+        @test parsed.atmosphere_convection_upper_relative_humidity == tb_options.atmosphere_convection_upper_relative_humidity
     end
     # Every other unknown value is still rejected. (tiedtke_bechtold_eqcape_stage1b was in this list until stage 1B
     # PART B made it a valid name; test/tiedtke_bechtold_stage1b_host.jl tests it.)
@@ -606,8 +614,7 @@ end
             atmosphere_timestep_at_t31_minutes = 3.75, duration_days = 4 * 900 / 86_400,
             start_date = DateTime(1993, 1, 1))
         output(name) = mkpath(joinpath(dir, name))
-        tb_config = with(base; atmosphere_convection = TB, atmosphere_saturation_law = :liquid,
-                         atmosphere_convection_timescale_seconds = 14400, output_dir = output("reference"))
+        tb_config = with(base; tb_options..., output_dir = output("reference"))
         @test R.validate(tb_config; check_input_files = false) === tb_config
         reference = R.build_dynamic_esm(tb_config)
         atmosphere = reference.model.atmosphere
