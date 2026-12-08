@@ -107,4 +107,20 @@ using ReadyESM, Test, Dates, SHA
         @test_skip isfile(aerosol_path)
     end
 end
+
+@testset "Six-month scoring uses the production physics and forcing" begin
+    # Check both the effective settings and the full input, including nested
+    # forcing. Only the run length and analysis window differ between profiles.
+    paths = joinpath.(ReadyESM.PROJECT_ROOT, "config", ("production.yml", "production_six_month.yml"))
+    production, scoring = ReadyESM.YAML.load_file.(paths)
+    @test scoring == merge(production, Dict("duration_days" => 181, "analysis_start_day" => 0))
+
+    config = load_config(last(paths); check_input_files = false)
+    @test (config.duration_days, config.analysis_start_day) == (181, 0)
+    @test config.atmosphere_vertical_diffusion == :holtslag_boville_k_profile_v1
+    @test config.atmosphere_pbl_mix_momentum
+    @test !config.atmosphere_pbl_mix_heat
+    @test !config.atmosphere_pbl_mix_humidity
+    @test config.forcing.cloud_liquid_water_path_gm2 == 75
+end
 println("PRODUCTION_CONFIG_TEST_PASS")

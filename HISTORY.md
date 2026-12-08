@@ -17,6 +17,14 @@ one coupling step behind. The radiation calculation frequency is unchanged.
 Four paired starts showed little change in overall skill and a colder
 Arctic mid-troposphere. See [known limitations](NOTES.md#main-known-limitations).
 
+Both production configurations retain a liquid cloud water path of
+75 g/m². The boundary-layer scheme mixes momentum by default. Heat mixing
+remains opt-in: it reduced the northern polar temperature error in four
+paired starts but increased global net downward radiation by 2.23 W/m²
+on average relative to the timing-corrected control. A regression test
+checks that the six-month scoring run uses the same physics and forcing
+as the two-year production run.
+
 The opt-in K-profile restart record now stores and checks every physical
 parameter of that scheme before restoring a checkpoint. Its record schema
 changes from v1 to v2. **v0.1.22 K-profile checkpoints do not restart into
