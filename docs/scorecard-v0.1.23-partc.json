@@ -1,0 +1,4466 @@
+{
+  "area_fraction_of_era5_mask": {
+    "cwv": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "olr": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "osr": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "precip": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t200": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t500": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "t850": {
+      "nh_mid": 0.8984562021416058,
+      "nh_polar": 0.9131077256524474,
+      "sh_mid": 0.9965519487094625,
+      "sh_polar": 0.7506948213785701,
+      "subtropics": 0.9444235574122057,
+      "tropics": 0.9678112412608595
+    },
+    "u200": {
+      "nh_mid": 1.0,
+      "nh_polar": 1.0,
+      "sh_mid": 1.0,
+      "sh_polar": 1.0,
+      "subtropics": 1.0,
+      "tropics": 1.0
+    },
+    "u850": {
+      "nh_mid": 0.8984562021416058,
+      "nh_polar": 0.9131077256524474,
+      "sh_mid": 0.9965519487094625,
+      "sh_polar": 0.7506948213785701,
+      "subtropics": 0.9444235574122057,
+      "tropics": 0.9678112412608595
+    }
+  },
+  "cell_counts": {
+    "cwv": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "olr": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "osr": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "precip": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "t200": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "t500": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "t850": {
+      "nh_mid": {
+        "era5_valid_cells": 1548,
+        "retained_common_cells": 1394
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1645,
+        "retained_common_cells": 1534
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1723,
+        "retained_common_cells": 1718
+      },
+      "sh_polar": {
+        "era5_valid_cells": 876,
+        "retained_common_cells": 588
+      },
+      "subtropics": {
+        "era5_valid_cells": 1113,
+        "retained_common_cells": 1051
+      },
+      "tropics": {
+        "era5_valid_cells": 2270,
+        "retained_common_cells": 2197
+      }
+    },
+    "u200": {
+      "nh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "sh_polar": {
+        "era5_valid_cells": 1728,
+        "retained_common_cells": 1728
+      },
+      "subtropics": {
+        "era5_valid_cells": 1152,
+        "retained_common_cells": 1152
+      },
+      "tropics": {
+        "era5_valid_cells": 2304,
+        "retained_common_cells": 2304
+      }
+    },
+    "u850": {
+      "nh_mid": {
+        "era5_valid_cells": 1548,
+        "retained_common_cells": 1394
+      },
+      "nh_polar": {
+        "era5_valid_cells": 1645,
+        "retained_common_cells": 1534
+      },
+      "sh_mid": {
+        "era5_valid_cells": 1723,
+        "retained_common_cells": 1718
+      },
+      "sh_polar": {
+        "era5_valid_cells": 876,
+        "retained_common_cells": 588
+      },
+      "subtropics": {
+        "era5_valid_cells": 1113,
+        "retained_common_cells": 1051
+      },
+      "tropics": {
+        "era5_valid_cells": 2270,
+        "retained_common_cells": 2197
+      }
+    }
+  },
+  "cohort": [
+    "ACCESS-CM2",
+    "ACCESS-ESM1-5",
+    "AWI-CM-1-1-MR",
+    "AWI-ESM-1-1-LR",
+    "BCC-CSM2-MR",
+    "BCC-ESM1",
+    "CAMS-CSM1-0",
+    "CAS-ESM2-0",
+    "CESM2",
+    "CESM2-FV2",
+    "CESM2-WACCM",
+    "CESM2-WACCM-FV2",
+    "CIESM",
+    "CMCC-CM2-HR4",
+    "CMCC-CM2-SR5",
+    "CMCC-ESM2",
+    "CNRM-CM6-1",
+    "CNRM-CM6-1-HR",
+    "CNRM-ESM2-1",
+    "CanESM5",
+    "E3SM-1-0",
+    "EC-Earth3",
+    "EC-Earth3-AerChem",
+    "EC-Earth3-CC",
+    "EC-Earth3-Veg-LR",
+    "FGOALS-g3",
+    "FIO-ESM-2-0",
+    "GFDL-CM4",
+    "GFDL-ESM4",
+    "GISS-E2-1-G",
+    "GISS-E2-1-G-CC",
+    "GISS-E2-1-H",
+    "GISS-E2-2-H",
+    "HadGEM3-GC31-LL",
+    "HadGEM3-GC31-MM",
+    "IITM-ESM",
+    "INM-CM4-8",
+    "INM-CM5-0",
+    "IPSL-CM6A-LR",
+    "IPSL-CM6A-LR-INCA",
+    "KACE-1-0-G",
+    "MIROC-ES2L",
+    "MIROC6",
+    "MPI-ESM-1-2-HAM",
+    "MPI-ESM1-2-HR",
+    "MPI-ESM1-2-LR",
+    "MRI-ESM2-0",
+    "NESM3",
+    "NorCPM1",
+    "NorESM2-LM",
+    "NorESM2-MM",
+    "SAM0-UNICON",
+    "TaiESM1",
+    "UKESM1-0-LL",
+    "UKESM1-1-LL"
+  ],
+  "cohort_size": 55,
+  "common_masks_sha256": "b1746933b4c0b3e48750e62bc304cdf9f580eb96a5a21a4410abb9d4dfe42aad",
+  "cwv_missing": [
+    "CNRM-CM6-1-HR",
+    "FIO-ESM-2-0",
+    "IITM-ESM",
+    "MIROC-ES2L"
+  ],
+  "excluded": {
+    "E3SM-1-1": {
+      "t850": "ta 1985-03 has no finite value or one outside [150.0, 350.0]",
+      "u850": "ua 1985-03 has no finite value or one outside [-200.0, 200.0]"
+    },
+    "E3SM-1-1-ECA": {
+      "t850": "ta 1985-03 has no finite value or one outside [150.0, 350.0]"
+    },
+    "FGOALS-f3-L": {
+      "olr": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "osr": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "precip": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "t200": "time 1980-01 is not inside bounds of exactly that calendar month",
+      "t500": "time 1980-01 is not inside bounds of exactly that calendar month",
+      "t850": "time 1980-01 is not inside bounds of exactly that calendar month",
+      "u200": "time 1980-01 is not inside bounds of exactly that calendar month",
+      "u850": "time 1980-01 is not inside bounds of exactly that calendar month"
+    },
+    "KIOST-ESM": {
+      "olr": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "osr": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "precip": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "t200": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "t500": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "t850": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "u200": "time 1850-01 is not inside bounds of exactly that calendar month",
+      "u850": "time 1850-01 is not inside bounds of exactly that calendar month"
+    }
+  },
+  "extract_array_job": 66302226,
+  "extract_inventory_sha256": "ea0fe2bc635ab3e698d4b46787794074d24a5be396a20a363804b393091d5387",
+  "extract_sha256": "c8cffdc4ac1e5fec72ee763adb81f37b20508aed068107659662f2c10549229f",
+  "history_note": "All six runs determine the common cells. The experimental v0.1.21 run without the radiation cap is excluded from the five release bars.",
+  "job": "14038040",
+  "label": "Part C, protocol v5 as amended by Kieran 9 Nov 2026: common-valid mask, source-valid cohort",
+  "mask_caveat": "The common mask drops cells invalid in any model-year or run (mostly 850 hPa near high orography), which flatters every model, ReadyESM included.",
+  "original_score_sha256": "ddb14b3d11edb6f7babb6dd719067983fe0008166deae01866e80abc07974aeb",
+  "per_field_cohort_note": "Per-field rows use the complete-case headline cohort (source-valid in all ONR8 fields). The separate field-specific 850 hPa diagnostic keeps every t850/u850-valid model.",
+  "reader_v4b_sha256": "6b325bb94fd9186d0c9bb3b2bf8196cc2bb632ed83263a4d5048e2c491be68eb",
+  "readyesm_reader_sha256": "7eb2f42296b22607d92cba97094a363488fb33c966c790998392326ae4505a37",
+  "result_sha256": "582445f0a256f4874148799d9ba7e80bb43a56ef5eafd5fbd771ae4754ff95a3",
+  "runs": {
+    "v0.1.19 published 66742450": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.2727272727272727,
+      "job": "66742450",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "a3801371122f2991828eaeff842e1b17252067360ab937d211669bd8fec50d1b",
+          "toa_monthly.nc": "69637324ad52307ec320410ef29ab2dcef8150aef2cda25203186e52893c87e0",
+          "wind.nc": "2e7713925916ddd5b4d04486fb7208d08b6bd415e7316743376517451bf2c129"
+        },
+        "1993-04": {
+          "monthly.nc": "b3db3b03306223c161576478520386fdd339c89aa4057ac6c94c54e27ae4030e",
+          "toa_monthly.nc": "8d1882b62e37a5a5b566a1c45a5842fff539b97c5aeba297f6180a091d9ef893",
+          "wind.nc": "5ddbd6264b61e7a67baafa519294eb60e4988a875e39c63c7ed1dd8b5c02e895"
+        },
+        "1993-05": {
+          "monthly.nc": "8bcc577d2474e6dae238da688aac3aee186f5ef9a9ad83c22f38627492a38661",
+          "toa_monthly.nc": "16b81d88bc626e03d2bdf16066b83e028ced72869ae554fbfde8e3204c84dd24",
+          "wind.nc": "dbeb0026525f7f6b288c1fcc34422c2c15ad0bae4afce64596ce5bb55093ba2c"
+        },
+        "1993-06": {
+          "monthly.nc": "94b9921bb415126b7262fa00bbb81136ff4b1b3820a1cd4e981060bfcd7e9911",
+          "toa_monthly.nc": "dbce2e977a35609e18c4d53f85b45ac3e7488dd8a40e6ec2a971d111206fc1cb",
+          "wind.nc": "f49d830687485bcddcd38de2fb800600b0dc33b1d4db59b4ed9a6d610c92fb36"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.200685656125442,
+      "onr9": 1.177080149877486,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.8114156956346406
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.0767425903147818
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.188476650981327
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.9462891531935534
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 4.563037431107359
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.732286020714119
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 10.159476639307565
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.676893515641728
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.977810283917862
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.218646926815505
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.427594423091316
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 22.24643759144271
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 15.136454468384999
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 15.22949808548305
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.514879029679456
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.83467983637182
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 17.598729060402572
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 25.05759086170493
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7902249174085012
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.3430460152564027
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7416265281814103
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.5250851569298209
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.4013763568259021
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.4852276012240875
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.9393859566960523
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 9.38832281052225
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.7673329643286726
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.0242596879989625
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.70058146356778
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3351427647710805
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.1762552925695324
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.9392902718184686
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3651041768446914
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.2824917160566764
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9599067834599592
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3907512067363674
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3407852266357627
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.88774982317903
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9459448440838059
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.0945068352172598
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.8947719795884572
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.4706491686303842
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.0087679509887835
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.8789617952762883
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.143047389014524
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.7674262868417467
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.787751274772925
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.466272851018684
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.1184692418659212
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.5516211715695563
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.647601519381898
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3388924449857598
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7828170421230995
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3259749657334408
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "8af95663236cf0f2c4e5905ea6e4118bece5ee85a2ee789bdcf911e746ec8cf1",
+      "run_config_sha256": "c577fc7b6b36c9ffa963c231e8f1f17859fc19cf49a6a6d01f6443a6c5b718c7",
+      "source_commit": "816fc17d1fa1955002393abdbe80da57ceeae139",
+      "source_tree": "60ac129102ac7a3aaa3f8a138a13673aa22c7626",
+      "verdict": "V019_PARTC_SIX_MONTH_PASS",
+      "windows_sha256": "dad30f6d39dd2afd08023c17ebe89d6ca2c61a0ed7b48765bcb6d2c96888ee03"
+    },
+    "v0.1.20 reverted 66841309": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.3242424242424242,
+      "job": "66841309",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "b9943c8033108560743574c4b8880aa128d416bf41a4b1ea0bedca56f1606619",
+          "toa_monthly.nc": "ddf5ec3fdbf029c3e408d2373a112c75bce9789cd25b86fd0752830ff9df0d57",
+          "wind.nc": "00870d98d3a9db07d209f3f35c0cca6421bf68a46423b55b7deb8bfdcaa4e3d1"
+        },
+        "1993-04": {
+          "monthly.nc": "f339c16893b0fce86eee4ccc5c4ff64b24ff6bf99ace19c01f66172bcdcd2349",
+          "toa_monthly.nc": "4d551980bd250ed5f2c2913569396236c0a1d27ac53e1d83efa7637f5dc9623c",
+          "wind.nc": "674c5410d7e9a7794b004ad4344b7d8cde76b55e2478d6aaa0e197523b0f1414"
+        },
+        "1993-05": {
+          "monthly.nc": "5af1affea590695b3695f50d3a4a152099cb358d9c4edbc5f0657eaff3271db0",
+          "toa_monthly.nc": "0dabae0c74e61b4108dfc884481111713dc4ba7363752e6124c07a7112d1888a",
+          "wind.nc": "a882887c112f6b1c258285560ffb908f1a2647ad01fc41ce5580740ec544edfa"
+        },
+        "1993-06": {
+          "monthly.nc": "431353e15313bd7f57f53cc8450e057d1dbfb1a4e657f3c36f258edd315f263c",
+          "toa_monthly.nc": "2765dd1e1ec95159316cb08150ad631e7d02bcb9b52a28847bc39b3445da23b4",
+          "wind.nc": "6d2c41c50ef337bd330644b7b46c3845a6beed98c6d0425a8a2c8acca693f0e1"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.160484132799233,
+      "onr9": 1.1337750078801268,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.8767235468182506
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.9962942398969457
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.1273077765807749
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.6029724372145886
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 4.235665287795324
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.439715671144841
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.334047960794203
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.283585042589776
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.096209850414032
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.767681617232163
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.04570209868978
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 22.135974843552624
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.297870838647466
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.633284458369754
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.073352344095427
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.584778627467005
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 18.402499133119417
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 26.924890834598827
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7751856518534692
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.3826497116805614
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.6910369161950296
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.46356848514552385
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.371453993702203
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.434151425977296
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.616636534511822
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.815356928452744
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.9166272202783388
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.295849846827048
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.5567454801079403
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.2312787261479836
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.930314158721284
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.060026245595021
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.686901020810708
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.364375284663196
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7933977382519346
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3107913399128337
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.2057846849714702
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.708286333366206
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.8026250373106658
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.647044475620362
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.6546395632935456
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.4649217676930824
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.92344204461646
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.820765149842088
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.216763630015309
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.0016841300375283
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.29290702925486
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.969971025657158
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.014070432118445
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.1579205836230784
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3259519879893436
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.596743684232689
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.123139769850966
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.2993769478628505
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "5be8e9032614f7a2785bac0fd04785ad93750402b2ee2e90a757f22dc40cd118",
+      "run_config_sha256": "f4e1ffd25b43bfc4a1db7d7abfe9567345db787058a339bad2c3d5870d215607",
+      "source_commit": "fba77cd3ffc42f0f9227f9cd2ca24840bb8ad396",
+      "source_tree": "b735b45610c67e24e0d99cf9d31b4e2f894f4d2c",
+      "verdict": "V020R_PARTC_SIX_MONTH_PASS",
+      "windows_sha256": "b982a717724698fb100bcede5952312a086bf4cfce004f06b82cb512f9661521"
+    },
+    "v0.1.21 53279": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.29757575757575755,
+      "job": "53279",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "f9278bd4b66843930df32f6e2ffa43a2d5d4c0d457aeae8534c60fd8e8b40578",
+          "toa_monthly.nc": "2c2ba044e38103cc9bb08935171e1c95b1839fda4374462bde723f300707ab7f",
+          "wind.nc": "a4484b3b1cf03ff6adc12a0ed624c838a0d79a9758257f128e40d34107037f5b"
+        },
+        "1993-04": {
+          "monthly.nc": "d05dc452ae5c5db356e55708bb28320c39950b1820ce04f3e0035ed9f39e39fc",
+          "toa_monthly.nc": "3932bf4f6ef483fa0e49a5ddaaaba528bbeb72dfc814acf0601ae4cbdccb40e2",
+          "wind.nc": "a505c2d350086cf2f27191a1446cc58d1bf93a1d17c250b58fc5056a3641ec6d"
+        },
+        "1993-05": {
+          "monthly.nc": "e4463daf050e29f905b03ee5d99cfe5dadf4f90f5e24919deaedb9f275e3e66e",
+          "toa_monthly.nc": "6687380467303413b19d872792723412a91c51aae0e488db34786b4e424d036e",
+          "wind.nc": "e97b3af1d2b1abca85d08f394f47801b25fac28a73454384cfdf5336570a4d5e"
+        },
+        "1993-06": {
+          "monthly.nc": "0803a659548f8474f3350850dd18bc9e85bd083db12dee354971ee16f0f6246e",
+          "toa_monthly.nc": "363f22a85cc6eec46e42f3136bc659ec1ebceaf93b5bc59188ec2911feee7610",
+          "wind.nc": "6553c9fcfad434e500f0b0c1f224e345b0ad4652947d19face3b4856adef1d5a"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.1790532433813428,
+      "onr9": 1.1642258862814947,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 2.3188632474647406
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.3534864872986707
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.2191679522436332
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.5189857648301678
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 4.9420284434876915
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.911445598903844
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 9.34774599754771
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.398289313217636
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.090862014060964
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.3642693444131995
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.285940236637208
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 20.35875002805817
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.730649416437451
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.503273448281826
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.676041307812871
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.130451357831312
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 17.615989584425606
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 24.822758131790952
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7830756543267314
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.3857928039951396
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.6571745400955747
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.4504476495474281
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.535928113565792
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.483081814832476
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.007316098636383
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 9.860619654439185
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.767964336725842
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.487675490232329
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3120100929810277
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9503322280654387
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.888195692951004
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.8947916624918977
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.0119110109651173
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.075607522023014
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.2249531970561878
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.5354587647030311
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.1075056104181003
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.0835683986013787
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9176338784439826
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.502126428345429
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.069014969407089
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.8878652362758863
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.517530699693196
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.7732368152750357
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.3172563891319955
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.835839635783331
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.7614157080500785
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.083330312627672
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3342346165634753
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7556579031575636
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.967428318332561
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.510794103771652
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.8022586711151434
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.463934756279776
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "f0ba2b6a6257bfff746488371df2933162a0351ae43cb666e2c32d56fdcccfe0",
+      "run_config_sha256": "51089e40b7091fa0c96574ba8e8b43d961609d1d3764f8e5b0f6fdc85efc438b",
+      "source_commit": "396474675f78358401fcea445c4b805e1432a4d0",
+      "source_tree": "689ba1602964aafb10aeff773cc47f90443c3966",
+      "verdict": "V021_PARTC_SIX_MONTH_PASS",
+      "windows_sha256": "927ec658fae83821a96f9d4bee0cfd7daf236978d175f96b0c25af5f5c933ce1"
+    },
+    "v0.1.21 no cap 2495744": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.2703030303030303,
+      "job": "2495744",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "cf091a7f0f33bf955fd6ce375044350a7bf9118d59be209634cf10d37dd1b0ee",
+          "toa_monthly.nc": "dbb8ba18f687395c0ad0c0783364d7c25fb46f1db6b8486666a256752f0ddf8e",
+          "wind.nc": "7b452bdbe235984eebdc4201e3873c8c490e550af5d0e69b2eab2986dc7d9d61"
+        },
+        "1993-04": {
+          "monthly.nc": "214dc3104f29ebc8172f4e7de5135bd371a8c676a67da2ba231366c830fc1290",
+          "toa_monthly.nc": "cc2f06cd2b4f6521821f515812481e16100d5aeda234c91800046e4e3f5c6230",
+          "wind.nc": "d70ac2d5e9387d1ef751c5f080ea4003c1737a0a2ee226464700457b805850d1"
+        },
+        "1993-05": {
+          "monthly.nc": "0ba24f64fef91700d6420a040c1313177527fa1516787462d2b2401be51381fc",
+          "toa_monthly.nc": "0cd44a4bb63eb3066222600dd18f668d79669cbc75f539e72070296ca09c7e59",
+          "wind.nc": "2bab1aee93eb301bf482b5057efb1b3bf3c1451a7400596b24368e9837db4439"
+        },
+        "1993-06": {
+          "monthly.nc": "1f000e14c9e09756d03091e9de48ec748971a991a3f4c7b8f96c8bb75224585a",
+          "toa_monthly.nc": "52e1f734841802a00f3571fd4df98a69d38f1a09033df54d817114d4f21589a1",
+          "wind.nc": "d5e5aaf94ec43551ce2a8f2dec047b02847e319c89ec52c22135d91b93a6298d"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.203732034863491,
+      "onr9": 1.1837249431128385,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 2.1577457052511972
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.9603608031989079
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.448899473551197
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.6912436945484254
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 4.711826379579519
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.789204892895269
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.84624738380169
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.675376574368564
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.512975414056622
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.6289214410145485
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 12.542861192874929
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 20.79534557162622
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.084336144976634
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 14.268261218571336
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.873945991053933
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.077427294333403
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 17.572829535164445
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 25.059444385810394
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.8739403455572746
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.4442596951464029
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7729513829990294
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.48178449738686563
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.61135672694237
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.5095672961573396
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.2595356103707034
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 9.934806109489708
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.004935692501461
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.53322098078178
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3398560673366156
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.5262585007675344
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.7476368061376353
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.9523231291175813
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.4225358733369835
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.5635700348537287
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9717561683376358
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.8572048194958615
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.6683397569015883
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7794133821495828
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.270288833514155
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.9622317699233698
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.679052142125419
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7335159798781488
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.24019018147827
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.5280069384562553
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.9654741783707514
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.732296081670437
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.461962849797612
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.600293034414375
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.2188333251180583
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.0271008696318038
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.8914314338513387
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.5439645342271175
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.1618168286578467
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.504736989948183
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "78126ba368375c16c3a0ed61c2061f92b379e005d1a8e9a2e7bfb32118b97190",
+      "run_config_sha256": "24e4707cc214fe607cb2c188848df5a588ed2e42dab9be144764559437ca9396",
+      "source_commit": "396474675f78358401fcea445c4b805e1432a4d0",
+      "source_tree": "689ba1602964aafb10aeff773cc47f90443c3966",
+      "verdict": "V021_NOCAP_SIX_MONTH_PASS",
+      "windows_sha256": "8837c026dab9615424626e7b9ae95db379ab249fc7ab06e992e723e86c2ffd3c"
+    },
+    "v0.1.22 final 7054453": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.4224242424242424,
+      "job": "7054453",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "107cab9ab0c797f994a5c81b78348b44de0ce5ba158cf0dddc5299c8f9120359",
+          "toa_monthly.nc": "b2bc407a1b449e7ecbfbd33ccf3ef3142f8f8aaa17a02d93d109bdc1a025218d",
+          "wind.nc": "617962cb574647ffaa12aa06d522282d561a0ad9acb2acc5eae19920134eb046"
+        },
+        "1993-04": {
+          "monthly.nc": "dfebbeead7e73466a17fe4a84c27e5a271e50907c8b9f39675fcc970de14ad5b",
+          "toa_monthly.nc": "1893f338a3a26eb2de28ec77eb0f006fddcdbba2d5563c9371e4b883c971c1e3",
+          "wind.nc": "b3fc52b2cc8e0aa57fd1d0f06a4830a5ccd52847f540020d6efb32b43076fda5"
+        },
+        "1993-05": {
+          "monthly.nc": "f367718e6cb37a4aa3a6bba9bdaa2bcd6560b649ad9a0f4e32b8f215d1250852",
+          "toa_monthly.nc": "9432b7e724527a68e290d7b702a08f4be07f86a1d9d8ac901ddb47ec4144a62b",
+          "wind.nc": "69b244d07c5caa32f337ec93837d71a0c067c475d288246df13bb1a147d3e12d"
+        },
+        "1993-06": {
+          "monthly.nc": "c3d39450f6c7ca4f3427c1b885feb06945dd8836f628236215f0aee8a7964542",
+          "toa_monthly.nc": "dbfa061c263898e3a1c0837bd60293fa0c86fe57e6103d3256477e1c5eb919e8",
+          "wind.nc": "073b9caa692d5087c84de8dfe837caddbdb281123d0fd7b1abd5c97dde16a5cc"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.1060116389487231,
+      "onr9": 1.092908795358946,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 2.192516316843409
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.018561914428367
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.0572363082793546
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.6082817553311939
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 4.808467338693454
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.718169172701201
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.963382936168213
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.657452965990183
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.0244415035740975
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.910167624540234
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 11.816082849252613
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 22.587198009888198
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.40871583486156
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.026803085088419
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.455316411363427
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.13373568193111
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 17.315729023518003
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 25.742398746063245
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.811095895361803
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.37454251611945094
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.6758589210682526
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.4442816099010846
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3963437146437816
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.4353851450009425
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.3862985048315486
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 11.313833332674523
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.0251258914283983
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.956251839476332
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.0735529595603424
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.6129307465414628
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.516179947675029
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.4183992148283724
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.829834688654553
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.2519019532169247
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7994376287522481
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7556709843913271
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3189498681985676
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.371871995622725
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.8497848782441816
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.2860313316177692
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.6368041748737137
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7190481936710467
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.091827380264962
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.50530912499653
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.624555497604302
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.321671625392598
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.716688711738899
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.182015786586671
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7982603021343573
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.3774308337544214
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.7539285450797326
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.7778188558849903
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.323394048321895
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.5206820960232834
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+      "run_config_sha256": "0e5472e490ef7f09377bebbf1dad9360dd459610e2cea3758f638f5e5dc19b16",
+      "source_commit": "29b5aa20985719461bde114194c431cedba8a800",
+      "source_tree": "e7920fdded879644983c9594683cd55a48372384",
+      "verdict": "V022_FINAL_SOURCE_SIX_MONTH_PASS",
+      "windows_sha256": "07d184ab527878691cd972da986a6cf36360ba4431bfa383dc7b74071fa68b6e"
+    },
+    "v0.1.23 candidate 1d8ee89": {
+      "cohort_median_of_model_medians_onr8": 1.0430431437806162,
+      "fraction_model_years_worse_onr8": 0.336969696969697,
+      "job": "13215995",
+      "month_sha256": {
+        "1993-03": {
+          "monthly.nc": "1fdb2520c1ec97f8a8ccaa5cb3d3e4f53075c80d48d2f3a61143806b0fc795d4",
+          "toa_monthly.nc": "9db1401b110f9ea45581acd2724f33495fd6fd48382703e565e17e70740769ea",
+          "wind.nc": "dc85421b80e340b0d1e0a86b730f9442def0f8124ac453fa5178a457f01b032e"
+        },
+        "1993-04": {
+          "monthly.nc": "4ae1dd81c2fed6315b4ba228a7a15bc7b16a0535b0efa1650c5482175cd1e71a",
+          "toa_monthly.nc": "502ec317b7563dc20d378aaddade82b3e674dcccac690b20e2764e7070136061",
+          "wind.nc": "c8941ee6087c061b75f2f420fb7d664a43d502f861c01c6cdc5193e11bbf414c"
+        },
+        "1993-05": {
+          "monthly.nc": "8eee32739572fed09aa1c2a135a2ee44e1169df72d2511bbfe920483b86ebfdd",
+          "toa_monthly.nc": "12aacc3ddb66e0e6704037d6770402bef134ef281f7afe699d5c593170e90f62",
+          "wind.nc": "701b28d4b7bf43f525f0f66db1af26f574ca75134d68e9d179d9205fd4f7fded"
+        },
+        "1993-06": {
+          "monthly.nc": "0abc918bd069bfb611402abf13e2d5999cf2ecde3204a430009b1a11151b3970",
+          "toa_monthly.nc": "7ecee01100cb15dce5d62e7a4d730fb977ccc5f23a2ec2018259509a51f8a672",
+          "wind.nc": "7fdcb31fc5bd0e5b79fa3d7a89eda34bbfd1327d24881f96f85ac0ea7f1ca0aa"
+        }
+      },
+      "normalizers": {
+        "cwv": {
+          "nh_mid": 1.860735021454564,
+          "nh_polar": 1.0413668188056766,
+          "sh_mid": 2.0737613181055927,
+          "sh_polar": 0.7159828366214216,
+          "subtropics": 3.8025312460124914,
+          "tropics": 5.479236030838225
+        },
+        "olr": {
+          "nh_mid": 7.968051313447363,
+          "nh_polar": 5.574488598574895,
+          "sh_mid": 5.730876747696234,
+          "sh_polar": 5.2460095741166715,
+          "subtropics": 10.003200389606732,
+          "tropics": 17.948996070968477
+        },
+        "osr": {
+          "nh_mid": 19.62021111414469,
+          "nh_polar": 19.38616533816054,
+          "sh_mid": 7.69077151819063,
+          "sh_polar": 3.8505183114884862,
+          "subtropics": 13.656630090332897,
+          "tropics": 17.01965461337388
+        },
+        "precip": {
+          "nh_mid": 0.8022438130155263,
+          "nh_polar": 0.404648359013108,
+          "sh_mid": 0.7629893992785944,
+          "sh_polar": 0.4291114338773222,
+          "subtropics": 1.2193279904310546,
+          "tropics": 2.6148772250579344
+        },
+        "t200": {
+          "nh_mid": 3.290373002975823,
+          "nh_polar": 5.974875173128026,
+          "sh_mid": 2.8774424586329825,
+          "sh_polar": 6.18565348502735,
+          "subtropics": 1.418100416409761,
+          "tropics": 1.004483843283684
+        },
+        "t500": {
+          "nh_mid": 1.850740981715834,
+          "nh_polar": 1.6389938877154582,
+          "sh_mid": 1.2793590038524898,
+          "sh_polar": 1.4234042434786889,
+          "subtropics": 1.1837601194797522,
+          "tropics": 0.8609997226701811
+        },
+        "t850": {
+          "nh_mid": 1.8373488935144888,
+          "nh_polar": 1.9213808141222404,
+          "sh_mid": 1.2330203062109286,
+          "sh_polar": 1.5767149312465314,
+          "subtropics": 1.5036499371009913,
+          "tropics": 1.1159315590706882
+        },
+        "u200": {
+          "nh_mid": 4.588070711811859,
+          "nh_polar": 2.6747274126266083,
+          "sh_mid": 4.414012861716013,
+          "sh_polar": 2.9529935969179197,
+          "subtropics": 5.533322782616503,
+          "tropics": 4.402690307506332
+        },
+        "u850": {
+          "nh_mid": 1.775836290483074,
+          "nh_polar": 1.4182978314203611,
+          "sh_mid": 1.8000894482692722,
+          "sh_polar": 1.9000536424981065,
+          "subtropics": 1.5120377037218904,
+          "tropics": 1.755820666478916
+        }
+      },
+      "onr8": 1.1534804063899435,
+      "onr9": 1.1387805283701016,
+      "per_field": {
+        "cwv": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.860735021454564,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5289288573056619,
+              1.878801482244279,
+              2.536950126207315
+            ],
+            "models": 51,
+            "readyesm_rmse": 2.429705850938408
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.0413668188056766,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7115758503774843,
+              1.0390813043015277,
+              1.6413454489322634
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.8359427202776127
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.0737613181055927,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2469929781953923,
+              2.0616617384642484,
+              3.455576858413481
+            ],
+            "models": 51,
+            "readyesm_rmse": 1.1661789657136181
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.7159828366214216,
+            "cmip6_pooled_p10_p50_p90": [
+              0.4784061040121469,
+              0.770054954005782,
+              1.604076353380398
+            ],
+            "models": 51,
+            "readyesm_rmse": 0.574839831806151
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 3.8025312460124914,
+            "cmip6_pooled_p10_p50_p90": [
+              3.001665263298037,
+              3.7778222967322965,
+              5.345725423627885
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.066039133842259
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 5.479236030838225,
+            "cmip6_pooled_p10_p50_p90": [
+              4.151356639958274,
+              5.518341370658801,
+              7.545178919794752
+            ],
+            "models": 51,
+            "readyesm_rmse": 5.7874931322313925
+          }
+        },
+        "olr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 7.968051313447363,
+            "cmip6_pooled_p10_p50_p90": [
+              6.359444014991232,
+              8.053727930138162,
+              11.943535488474451
+            ],
+            "models": 55,
+            "readyesm_rmse": 9.114159207012612
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.574488598574895,
+            "cmip6_pooled_p10_p50_p90": [
+              3.5621125257303237,
+              5.447330073169226,
+              9.663679510146546
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.070988691315315
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 5.730876747696234,
+            "cmip6_pooled_p10_p50_p90": [
+              4.442889069168657,
+              5.664648979306875,
+              8.681353370109393
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.8474686543352306
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 5.2460095741166715,
+            "cmip6_pooled_p10_p50_p90": [
+              3.8497470363547937,
+              5.240529825888843,
+              7.430271131448409
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.153381007302791
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 10.003200389606732,
+            "cmip6_pooled_p10_p50_p90": [
+              8.161376469057892,
+              10.263935933839559,
+              15.847980371711778
+            ],
+            "models": 55,
+            "readyesm_rmse": 12.700762683506968
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.948996070968477,
+            "cmip6_pooled_p10_p50_p90": [
+              14.417842451714307,
+              17.718301353955674,
+              22.42581684655097
+            ],
+            "models": 55,
+            "readyesm_rmse": 22.31085199882077
+          }
+        },
+        "osr": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 19.62021111414469,
+            "cmip6_pooled_p10_p50_p90": [
+              14.510434010306449,
+              19.16482724997551,
+              24.188653688905514
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.795250880037763
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 19.38616533816054,
+            "cmip6_pooled_p10_p50_p90": [
+              14.848593787691337,
+              18.880078460612427,
+              27.3681314229303
+            ],
+            "models": 55,
+            "readyesm_rmse": 13.77090892946445
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 7.69077151819063,
+            "cmip6_pooled_p10_p50_p90": [
+              5.680254582510826,
+              7.666154525349507,
+              10.254228419537935
+            ],
+            "models": 55,
+            "readyesm_rmse": 6.785236004305993
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 3.8505183114884862,
+            "cmip6_pooled_p10_p50_p90": [
+              3.1479151654103776,
+              3.861914854356741,
+              5.7578300258403186
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.964995447489213
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 13.656630090332897,
+            "cmip6_pooled_p10_p50_p90": [
+              10.95637332276416,
+              13.59492366295654,
+              16.963542921999238
+            ],
+            "models": 55,
+            "readyesm_rmse": 17.824488873360558
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 17.01965461337388,
+            "cmip6_pooled_p10_p50_p90": [
+              13.943400707312145,
+              17.129440918111168,
+              23.178158495021698
+            ],
+            "models": 55,
+            "readyesm_rmse": 25.334958231727356
+          }
+        },
+        "precip": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 0.8022438130155263,
+            "cmip6_pooled_p10_p50_p90": [
+              0.6899959704729293,
+              0.8160071982255946,
+              0.9718104977107156
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.857492991624316
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 0.404648359013108,
+            "cmip6_pooled_p10_p50_p90": [
+              0.34505158182152845,
+              0.4174610653702967,
+              0.5392628078978035
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.4149774386085548
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 0.7629893992785944,
+            "cmip6_pooled_p10_p50_p90": [
+              0.660125171971368,
+              0.7607265283014505,
+              0.8897830687875603
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7911571752290846
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 0.4291114338773222,
+            "cmip6_pooled_p10_p50_p90": [
+              0.3497477058489495,
+              0.4449417712741936,
+              0.6400600911852502
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.5060168055367805
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.2193279904310546,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0690584775140186,
+              1.223876018235511,
+              1.5374090791001933
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.5473496788463261
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 2.6148772250579344,
+            "cmip6_pooled_p10_p50_p90": [
+              2.106545426409011,
+              2.6227746287913485,
+              3.204668955143507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.4254082614301042
+          }
+        },
+        "t200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 3.290373002975823,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9675842900987992,
+              3.2878386404495483,
+              5.277017411587012
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.375406366687974
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 5.974875173128026,
+            "cmip6_pooled_p10_p50_p90": [
+              2.5064723032890295,
+              5.839027591774682,
+              9.304271515577252
+            ],
+            "models": 55,
+            "readyesm_rmse": 11.42566513695498
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 2.8774424586329825,
+            "cmip6_pooled_p10_p50_p90": [
+              1.5350861826138849,
+              2.875164567207947,
+              4.910177719090549
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.074292588579161
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 6.18565348502735,
+            "cmip6_pooled_p10_p50_p90": [
+              2.378551866664771,
+              6.367625507917531,
+              9.233362011469643
+            ],
+            "models": 55,
+            "readyesm_rmse": 8.973383433197036
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.418100416409761,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8656762514413721,
+              1.4817172969051335,
+              3.3064237532148653
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.0476746464484352
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.004483843283684,
+            "cmip6_pooled_p10_p50_p90": [
+              0.48880172356151175,
+              1.1597617498785366,
+              3.5093753930972413
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.5273823501715325
+          }
+        },
+        "t500": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.850740981715834,
+            "cmip6_pooled_p10_p50_p90": [
+              1.106298590867122,
+              1.8340320275371464,
+              3.3690918395501486
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.6857268246344397
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.6389938877154582,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0016812775143875,
+              1.6341817742771574,
+              2.9342992905051957
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.760096007674489
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2793590038524898,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8549893158142335,
+              1.3322649823182926,
+              2.573221295321424
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.9126064520607104
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.4234042434786889,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8965845565840259,
+              1.4476603938735824,
+              2.473178010806634
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.3425344144031963
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.1837601194797522,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7954359458070285,
+              1.2409037068507554,
+              2.8851437776512046
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.9401304096000908
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 0.8609997226701811,
+            "cmip6_pooled_p10_p50_p90": [
+              0.45040612256900225,
+              0.9121362477687331,
+              2.3214476398102644
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.8683623750354869
+          }
+        },
+        "t850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.8373488935144888,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3186443724387205,
+              1.8089284101106704,
+              2.6449151451187105
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.274192801167099
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.9213808141222404,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3072791795932361,
+              1.9402801507930953,
+              3.195612328520369
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.85844235160017
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.2330203062109286,
+            "cmip6_pooled_p10_p50_p90": [
+              0.8764488674283231,
+              1.2495728162854034,
+              1.9015045229243464
+            ],
+            "models": 55,
+            "readyesm_rmse": 0.7953971857372344
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.5767149312465314,
+            "cmip6_pooled_p10_p50_p90": [
+              0.9786836005280531,
+              1.6550561889146003,
+              3.92428911167722
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.5235741657565922
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5036499371009913,
+            "cmip6_pooled_p10_p50_p90": [
+              1.093766970619926,
+              1.5753880344192033,
+              2.4193644881149012
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.5471107156189796
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.1159315590706882,
+            "cmip6_pooled_p10_p50_p90": [
+              0.7615172355254366,
+              1.1441362788142209,
+              2.1630651741747613
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.5949758410285382
+          }
+        },
+        "u200": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 4.588070711811859,
+            "cmip6_pooled_p10_p50_p90": [
+              3.6197398823237465,
+              4.719934003249359,
+              6.1262278880676995
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.546235040523667
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 2.6747274126266083,
+            "cmip6_pooled_p10_p50_p90": [
+              1.9760804448644964,
+              2.6625388022746996,
+              3.6962429134842787
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.25255933512358
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 4.414012861716013,
+            "cmip6_pooled_p10_p50_p90": [
+              3.378098941933798,
+              4.401594154077433,
+              5.564467888396577
+            ],
+            "models": 55,
+            "readyesm_rmse": 7.250959105504716
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 2.9529935969179197,
+            "cmip6_pooled_p10_p50_p90": [
+              2.0337814664615577,
+              2.9650469896824605,
+              4.534811727303173
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.820439949494866
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 5.533322782616503,
+            "cmip6_pooled_p10_p50_p90": [
+              4.337101864711493,
+              5.613300878006363,
+              7.989574330356899
+            ],
+            "models": 55,
+            "readyesm_rmse": 5.927306467671631
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 4.402690307506332,
+            "cmip6_pooled_p10_p50_p90": [
+              3.446213624405681,
+              4.397645887286343,
+              5.962021124452893
+            ],
+            "models": 55,
+            "readyesm_rmse": 4.675656635024558
+          }
+        },
+        "u850": {
+          "nh_mid": {
+            "cmip6_median_of_model_medians": 1.775836290483074,
+            "cmip6_pooled_p10_p50_p90": [
+              1.3644004224424446,
+              1.776694136366328,
+              2.4119204961573355
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.6888374985602328
+          },
+          "nh_polar": {
+            "cmip6_median_of_model_medians": 1.4182978314203611,
+            "cmip6_pooled_p10_p50_p90": [
+              1.0440473548715,
+              1.438649999913975,
+              2.0495915281373813
+            ],
+            "models": 55,
+            "readyesm_rmse": 1.1746242424781712
+          },
+          "sh_mid": {
+            "cmip6_median_of_model_medians": 1.8000894482692722,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4103529129812347,
+              1.8868380015413537,
+              2.5819467855771796
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.960544790353288
+          },
+          "sh_polar": {
+            "cmip6_median_of_model_medians": 1.9000536424981065,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4008088136144154,
+              2.0611373066574155,
+              3.2896581790396104
+            ],
+            "models": 55,
+            "readyesm_rmse": 3.4997450878658802
+          },
+          "subtropics": {
+            "cmip6_median_of_model_medians": 1.5120377037218904,
+            "cmip6_pooled_p10_p50_p90": [
+              1.2231865037494103,
+              1.540274012120639,
+              1.9825362410447507
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.1856308930434234
+          },
+          "tropics": {
+            "cmip6_median_of_model_medians": 1.755820666478916,
+            "cmip6_pooled_p10_p50_p90": [
+              1.4597765934959837,
+              1.8197762900710064,
+              2.4419398672858916
+            ],
+            "models": 55,
+            "readyesm_rmse": 2.6061030005344517
+          }
+        }
+      },
+      "pooled_model_years": 1650,
+      "regrid": {
+        "method": "bilinear",
+        "ring_spacing_deg": 3.710952000000006
+      },
+      "result_sha256": "c3cf855740a73c35f256b80c4fb42a4eda68a52c2b420a93ae128b56ac7cb9d9",
+      "run_config_sha256": "ca8cb776f885c9b26579361e7635493f99aaea1e8dc9ec37518683004a5be734",
+      "source_commit": "1d8ee890814b115c1720445bdc9f0a167cb762c7",
+      "source_tree": "9fb092376f61da2944e319e2f1a3498d9b182668",
+      "verdict": "V023_JANUARY_SIX_MONTH_PASS",
+      "windows_sha256": "54355cd0553608094f581e8a411b5ab2589aec95eaf850d07d9eedee59e266f0"
+    }
+  },
+  "schema": "readyesm_partc_amended_full_v3",
+  "scorer_sha256": "1f00a3398be7a305d6d59c6c0616b05084c4bfc41303422b87e30030b078f8ae"
+}

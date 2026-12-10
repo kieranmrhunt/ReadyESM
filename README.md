@@ -9,44 +9,53 @@ In the standard setup, the atmosphere has a grid spacing of about 400 km
 about 1 degree and 60 levels. The land has 16 soil layers. ERA5 supplies the
 initial atmosphere and land state. ECCO supplies the ocean and sea ice.
 
-## Current version: v0.1.22
+## Current version: v0.1.23
 
-![ReadyESM version skill: six-month scores for v0.1.19–v0.1.22 and separate 31-day January and July scores for v0.1.1–v0.1.19, excluding v0.1.16](docs/readyesm-skill-history-expanded.png)
+The ocean and sea ice now use the latest downward radiation from the
+atmosphere to calculate surface temperature. The previous calculation used
+radiation from one coupling step earlier. The production settings and the
+frequency of radiation calculations stay the same.
 
-The lower panel now shows the archived January and July 31-day scores for
-v0.1.1–v0.1.19, retaining the v0.1.19 bars from the previous figure.
-v0.1.16 is omitted because its standard run stopped at the first step; its
-archived score is a solar-on proxy. The lower panel uses nine fields and a
-59-model CMIP6 cohort, while the upper panel uses eight fields and 55
-models. Scores across panels are not directly comparable. Some earlier runs
-also started with different atmospheric temperature and humidity. See the
-[PDF](docs/readyesm-skill-history-expanded.pdf),
-[numeric record](docs/readyesm-skill-history-expanded.json) and the
-[earlier figure](docs/readiesm-v0.1.22-skill-history.svg).
+**Restart warning.** v0.1.23 cannot read v0.1.22 checkpoints that use
+the K-profile boundary-layer scheme. This includes the standard configuration.
+Continue those runs with v0.1.22 or start a new run with v0.1.23.
 
-For the upper panel, each version ran once from the same observed state on
-1 January 1993 for six months. The score compares March to June monthly
-fields with ERA5 and with 55 CMIP6 models. Lower is better. The overall
-error ratio is 1.106 for v0.1.22 and 1.179 for v0.1.21. The typical CMIP6
-model scores 1.043.
+![Climate error ratios for five six-month runs and separate 31-day January and July runs from v0.1.1 to v0.1.19](docs/readyesm-skill-history-expanded.png)
 
-The error ratio for northern midlatitude temperature at 500 hPa is 1.36. The
-target for this release was 1.10 or less, so the target is not met. The
-ratio was 1.56 in v0.1.21. One run from one start cannot show the long-term
-climate of the model or the spread between runs.
+Lower error ratios are better. Compare versions within each panel. The
+upper panel shows one six-month run per version from 1 January 1993.
+It compares eight fields for March to June with ERA5 and 55 CMIP6 models.
+The typical CMIP6 model scores 1.043. The lower panel uses nine fields and
+59 models. Some initial temperatures and humidities differ between versions.
+The [v0.1.16 runs](docs/validation-v0.1.16.md) used v0.1.15 code with the
+seasonal Earth–Sun distance correction enabled.
 
-![Nine maps of ocean, sea ice, air, land and radiation after 181 model days](docs/readiesm-v0.1.22-six-month-maps.png)
+[PDF](docs/readyesm-skill-history-expanded.pdf) ·
+[Scores and sources](docs/readyesm-skill-history-expanded.json) ·
+[Plotting script](docs/plot-readyesm-skill-history-expanded.py)
 
-The model state on 1 July 1993, at the end of the same run. Ice volume per
-unit area is ice concentration multiplied by ice thickness.
+On the unperturbed January start, the overall error ratio rose from 1.1061
+in v0.1.22 to 1.1537 in v0.1.23. This comparison includes 32 more cells at
+850 hPa than the history chart. In the three other pairs, the ratio fell once and
+rose twice.
 
-Two more figures show the same run: the
-[daily timelines](docs/readiesm-v0.1.22-six-month-timelines.png) and the
-[January maps](docs/readiesm-v0.1.22-january-monthly.png). The timelines
-include the normal change from January to July. See
-[version history](HISTORY.md), [known limitations](NOTES.md) and the
-[validation record](docs/validation-v0.1.22.md) for the tests, score values
-and source hashes. Figures for earlier versions are in `docs/`.
+Four paired runs from the same date give mean ratios of 1.127 and 1.136.
+The mean increase of 0.009 is smaller than its standard error of 0.017.
+These runs show no clear change in overall skill. They used the development
+code for the timing correction. The release code repeated the unperturbed
+run and gave the same model fields.
+
+In all four pairs, the correction made the northern polar atmosphere at
+500 hPa colder and increased its error. See
+[known limitations](NOTES.md#main-known-limitations) and the
+[validation record](docs/validation-v0.1.23.md).
+
+![Nine maps of the ocean, sea ice, air, land and radiation on 1 July 1993](docs/readiesm-v0.1.23-six-month-maps.png)
+
+The maps show the end of the 181-day run with the release code. Ice volume
+per unit area is ice concentration multiplied by ice thickness. See the
+[daily timelines](docs/readiesm-v0.1.23-six-month-timelines.png) and
+[version history](HISTORY.md).
 
 ## Speed
 
@@ -110,7 +119,7 @@ day and the timelines:
 
 ```bash
 python scripts/plot_readme.py artifacts/my_run/diagnostics.nc \
-    artifacts/my_run/summary --version v0.1.22 --expected-days 31
+    artifacts/my_run/summary --version v0.1.23 --expected-days 31
 ```
 
 The [configuration guide](docs/configuration.md) lists the main settings.

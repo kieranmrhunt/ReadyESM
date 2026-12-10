@@ -1,0 +1,314 @@
+{
+  "candidate_alone": {
+    "mask_sha256": "bc219b43891ac5c2874e425e9b527bd75f69f66170b9ddeaadf20c4dcb5f8cc4",
+    "retained": {
+      "cwv": 10368,
+      "olr": 10368,
+      "osr": 10368,
+      "precip": 10368,
+      "t200": 10368,
+      "t500": 10368,
+      "t850": 8535,
+      "u200": 10368,
+      "u850": 8535
+    },
+    "runs": {
+      "v0.1.23 candidate 1d8ee89": {
+        "cohort_median_of_model_medians_onr8": 1.0426215201703157,
+        "fraction_model_years_worse_onr8": 0.33636363636363636,
+        "onr8": 1.153566354185281,
+        "onr9": 1.1388569264104016,
+        "pooled_model_years": 1650
+      }
+    },
+    "score_sha256": "8159fd1c9262839aa9a3b4517eb363cb0fa562e6d9c8209789fe2b9ae4eeac35"
+  },
+  "checks": {
+    "clean": {
+      "entries": 10,
+      "job": "12995681"
+    },
+    "history": {
+      "entries": 14,
+      "job": "12997721"
+    },
+    "ice": {
+      "entries": 15,
+      "job": "12995684"
+    },
+    "mig": {
+      "entries": 10,
+      "job": "13017207"
+    },
+    "preflight": {
+      "entries": 9,
+      "job": "12996410"
+    },
+    "prepared": {
+      "entries": 13,
+      "job": "12995682"
+    },
+    "timing": {
+      "entries": 21,
+      "job": "12995589"
+    }
+  },
+  "continuous_comparison": {
+    "automatic_harm_flags": [],
+    "cells": {
+      "cwv": 10368,
+      "olr": 10368,
+      "osr": 10368,
+      "precip": 10368,
+      "t200": 10368,
+      "t500": 10368,
+      "t850": 8488,
+      "u200": 10368,
+      "u850": 8488
+    },
+    "control_commit": "29b5aa20985719461bde114194c431cedba8a800",
+    "corrected_commit": "f8265669534cbb28e80c5952ab57db7641edb2ca",
+    "mask_sha256": "89b0feeede72bb30760dbd1c2553222e6075cfcb002403341f9d3b4ccbbd07ea",
+    "pairs": [
+      {
+        "control": {
+          "onr8": 1.10603146932147,
+          "onr9": 1.092926422356943,
+          "t500_nh_polar_rmse_K": 2.4183992148283724
+        },
+        "control_job": "7054453",
+        "corrected": {
+          "onr8": 1.1534222109243417,
+          "onr9": 1.1387287990673445,
+          "t500_nh_polar_rmse_K": 2.760096007674489
+        },
+        "corrected_job": "6687459",
+        "member": 0,
+        "seed": null,
+        "temperature_perturbation_rms_K": 0
+      },
+      {
+        "control": {
+          "onr8": 1.1539570534215375,
+          "onr9": 1.1362426519635376,
+          "t500_nh_polar_rmse_K": 2.1797569801008114
+        },
+        "control_job": "7074391",
+        "corrected": {
+          "onr8": 1.1194955292106301,
+          "onr9": 1.1028323020803381,
+          "t500_nh_polar_rmse_K": 2.8570987547790794
+        },
+        "corrected_job": "7413822",
+        "member": 1,
+        "seed": 20261127,
+        "temperature_perturbation_rms_K": 0.004967340583415592
+      },
+      {
+        "control": {
+          "onr8": 1.118200444532654,
+          "onr9": 1.0987379993351292,
+          "t500_nh_polar_rmse_K": 2.0528436925661486
+        },
+        "control_job": "7227606",
+        "corrected": {
+          "onr8": 1.1405125303961103,
+          "onr9": 1.1188659666236724,
+          "t500_nh_polar_rmse_K": 2.2645693786341825
+        },
+        "corrected_job": "7482933",
+        "member": 2,
+        "seed": 20261128,
+        "temperature_perturbation_rms_K": 0.004878598110015225
+      },
+      {
+        "control": {
+          "onr8": 1.131375804466451,
+          "onr9": 1.1138674337198475,
+          "t500_nh_polar_rmse_K": 2.2774143440548746
+        },
+        "control_job": "7230295",
+        "corrected": {
+          "onr8": 1.1322658093501476,
+          "onr9": 1.1114705665795421,
+          "t500_nh_polar_rmse_K": 2.5195885589255753
+        },
+        "corrected_job": "7488757",
+        "member": 3,
+        "seed": 20261129,
+        "temperature_perturbation_rms_K": 0.00490835450476101
+      }
+    ],
+    "review": {
+      "day31_ice_abs_error_million_km2": {
+        "paired_mean_four": -0.0360914616320005,
+        "phase1_minus_control": {
+          "member0": -0.26034883788799945,
+          "member1": -0.05788034662399966,
+          "member2": 0.1631059968000006,
+          "member3": 0.010757341183996516
+        },
+        "review_only": true,
+        "single_pair_review_pairs": [],
+        "single_pair_review_threshold": null
+      },
+      "onr9": {
+        "paired_mean_four": 0.00753078174385996,
+        "phase1_minus_control": {
+          "member0": 0.04580237671040144,
+          "member1": -0.033410349883199464,
+          "member2": 0.02012796728854327,
+          "member3": -0.002396867140305403
+        },
+        "review_only": false,
+        "single_pair_review_pairs": [
+          "member0"
+        ],
+        "single_pair_review_threshold": 0.043316229606594536
+      },
+      "u200_sh_polar": {
+        "paired_mean_four": -0.04941664557523667,
+        "phase1_minus_control": {
+          "member0": 0.5075420162327996,
+          "member1": -0.20388978542251424,
+          "member2": -0.44417374250477404,
+          "member3": -0.057145070606458015
+        },
+        "review_only": false,
+        "single_pair_review_pairs": [
+          "member0"
+        ],
+        "single_pair_review_threshold": 0.464915788772602
+      }
+    },
+    "score_job": "7551442",
+    "statistics": {
+      "onr8": {
+        "control_mean": 1.1273911929355283,
+        "corrected_mean": 1.1364240199703075,
+        "mean_difference": 0.009032827034779312,
+        "paired_standard_error": 0.017334292764919802
+      },
+      "onr9": {
+        "control_mean": 1.1104436268438644,
+        "corrected_mean": 1.1179744085877243,
+        "mean_difference": 0.00753078174385996,
+        "paired_standard_error": 0.01682789979023342
+      },
+      "t500_nh_polar_rmse_K": {
+        "control_mean": 2.2321035578875517,
+        "corrected_mean": 2.6003381750033316,
+        "mean_difference": 0.36823461711577976,
+        "paired_standard_error": 0.10670745111644721
+      }
+    }
+  },
+  "day31": {
+    "north_m2": {
+      "absolute_delta": 221855688885.27734,
+      "candidate": 13950320510388.225,
+      "control": 13728464821502.947,
+      "delta": 221855688885.27734,
+      "floor": 686423241075.1475,
+      "relative_delta": 0.016160269321430894,
+      "within_floor": true
+    },
+    "south_m2": {
+      "absolute_delta": 38490632007.30029,
+      "candidate": 2409491175069.1514,
+      "control": 2371000543061.851,
+      "delta": 38490632007.30029,
+      "floor": 118550027153.09256,
+      "relative_delta": 0.01623391952394682,
+      "within_floor": true
+    },
+    "stock_top_C": {
+      "absolute_delta": 0.010631561279296875,
+      "candidate": 18.525754928588867,
+      "control": 18.51512336730957,
+      "delta": 0.010631561279296875,
+      "floor": 0.25,
+      "relative_delta": 3.645126011829662e-05,
+      "within_floor": true
+    }
+  },
+  "direct_comparison": {
+    "mask_sha256": "95c0df79235f1c75c9f486a6ff5a13fc8c00b70bb5b776543b475ee0f389e014",
+    "retained": {
+      "cwv": 10368,
+      "olr": 10368,
+      "osr": 10368,
+      "precip": 10368,
+      "t200": 10368,
+      "t500": 10368,
+      "t850": 8514,
+      "u200": 10368,
+      "u850": 8514
+    },
+    "runs": {
+      "v0.1.22 29b5aa2 7054453": {
+        "cohort_median_of_model_medians_onr8": 1.0428514949688243,
+        "fraction_model_years_worse_onr8": 0.4218181818181818,
+        "onr8": 1.1060847558358797,
+        "onr9": 1.0929737881475297,
+        "pooled_model_years": 1650
+      },
+      "v0.1.23 candidate 1d8ee89": {
+        "cohort_median_of_model_medians_onr8": 1.0428514949688243,
+        "fraction_model_years_worse_onr8": 0.33636363636363636,
+        "onr8": 1.1536955315379394,
+        "onr9": 1.1389717507238755,
+        "pooled_model_years": 1650
+      }
+    },
+    "score_sha256": "5fb71b968e16283f03c0bc67007e1b3f4bb64f98ec67feb817ee0b6f051b3b52"
+  },
+  "global_bias_vs_1993_era5_W_m2": {
+    "control_bias": 1.0046718257762266,
+    "experiment_bias": 0.9798484931911953
+  },
+  "matched_hemisphere_days": [
+    31,
+    59,
+    181
+  ],
+  "max_abs_top_ocean_change_K": 0.1400928497314453,
+  "repeated_member_zero": {
+    "byte_different": [
+      "diagnostics.nc"
+    ],
+    "byte_equal_count": 22,
+    "new_commit": "1d8ee890814b115c1720445bdc9f0a167cb762c7",
+    "new_job": "13215995",
+    "new_tree": "9fb092376f61da2944e319e2f1a3498d9b182668",
+    "old_commit": "f8265669534cbb28e80c5952ab57db7641edb2ca",
+    "old_job": "6687459",
+    "scientific_equal_count": 23
+  },
+  "result_manifest_sha256": {
+    "12995589": "3e99b87e237e3448976781da4381cab9de1f799b423416f1866d5b0046878f25",
+    "12995681": "bf3e6d3405130c80db045eb81784f6647e8fca4e72f0ea0b4d28853bb866b5f6",
+    "12995682": "2e4e23ec09075b0a448ce9ad3caf6c529af85e283bd8f28e11e76537297fc56a",
+    "12995684": "c857a5708c9df561282db0eb83af1df8191abee6281c758111a3a1d6f9dc1f98",
+    "12996410": "634eb25d2ac6d3a31235a8a75dae1d6930f7ccfe0c524e1ebdd843ba1d3a9b6f",
+    "12997721": "f9e7a64f09bd4d30910f33cbe306b97e5538002a13984816ff5b2bc22e89796a",
+    "13017207": "ac4b4ccd82febaa5699bd049b3505082dadd5c57d6ac9a5072c5204617c18fdc",
+    "13193214": "7ab7eb6cb686919a4bca04d42468413159cca554aaef4aa238d84666ce48f348",
+    "13215995": "c3cf855740a73c35f256b80c4fb42a4eda68a52c2b420a93ae128b56ac7cb9d9",
+    "13455716": "d8cbfc7de26b891ece0269886f98ef16625a4445c2949c33a4cd8d9f6487566d",
+    "13473078": "722a7a1a960e73649305dc5e98941e9b9f3889bf9fd124a0db353eeb58617f11",
+    "14038040": "582445f0a256f4874148799d9ba7e80bb43a56ef5eafd5fbd771ae4754ff95a3",
+    "6687459": "f39d457a1cfb5716e06cfebe59026d3008d2ed8953eaf6893f729920bca78b49",
+    "7054453": "5e23f0353c6edef3deca8b302ed07bc008856b4f11822a5b0d120f8c679887f6",
+    "7074391": "2d7a9dc956e8003b58c502bb1cd69ba2782b52546e09e082213d7ab13eaba855",
+    "7227606": "b7a650eed5e64496d04720bb082a6ec88144cde65361d5111291ac7f08b7b9c5",
+    "7230295": "32984c5915d76d33fa746d6f151bdd52b5b0f53679bd64a601b98637205d5f05",
+    "7413822": "e30a2efdbee5623f1ac639dd9ff1dca8a8f4683b454c1ef56b3da9df9262efe1",
+    "7482933": "9e5d6fe5d60d4d25664ca39ce23488c6ac82496d7aead276e921d56920bd78bc",
+    "7488757": "9300f8917e8fded8ed02d99cec676ea1cdfc91ba00ee5d936cdc5b5559960d10",
+    "7551442": "4ed68a29df3d6062d83b3df3d8eeceb8116f653a59348e3d78d6974a5dea9367"
+  },
+  "schema": "readyesm_v023_release_evidence_v1",
+  "science_commit": "1d8ee890814b115c1720445bdc9f0a167cb762c7",
+  "science_tree": "9fb092376f61da2944e319e2f1a3498d9b182668"
+}

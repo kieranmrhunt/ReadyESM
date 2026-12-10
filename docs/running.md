@@ -98,7 +98,7 @@ run, copy the file and set `analysis_start_day` below `duration_days`.
 Also set a separate `name` and `output_dir`.
 
 The runner writes NetCDF diagnostics, checks the simulated fields, then plots
-the results. The [README](../README.md#configuration) lists common
+the results. The [configuration guide](configuration.md) lists common
 switches. The complete standard settings are in
 [`config/production.yml`](../config/production.yml).
 
@@ -161,6 +161,13 @@ to compare. To deliberately accept an older or mismatched checkpoint, pass
 `Oceananigans.run!(simulation; pickup=path)` call in
 `with_dynamic_restart_identity_override() do ... end`. Use this only when you
 intend to accept the mismatch.
+
+An identity override does not convert a checkpoint to a new format.
+v0.1.23 checks additional parameters in the K-profile record. This
+includes the standard configuration, which uses K-profile momentum
+mixing. To continue a v0.1.22 run that used this scheme, use its
+original source and environment. See the
+[v0.1.23 restart checks](validation-v0.1.23.md#source-and-tests).
 
 ## Tests
 

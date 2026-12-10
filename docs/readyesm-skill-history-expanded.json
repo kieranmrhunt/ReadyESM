@@ -7,6 +7,7 @@
     "v0.1.13": 1.1323925100525405,
     "v0.1.14": 1.0024395200717704,
     "v0.1.15": 0.9106007685161709,
+    "v0.1.16": 0.8781386883260003,
     "v0.1.17": 0.8776925865015398,
     "v0.1.18": 0.8670181590043565,
     "v0.1.19": 0.8359671938304934,
@@ -27,6 +28,7 @@
     "v0.1.13": 1.3119631367660065,
     "v0.1.14": 1.1113332536769949,
     "v0.1.15": 1.0339409716520176,
+    "v0.1.16": 1.0296095611047766,
     "v0.1.17": 1.0343865975738866,
     "v0.1.18": 1.037682919962492,
     "v0.1.19": 0.9658689281872204,
@@ -39,21 +41,48 @@
     "v0.1.8": 1.3981140143013733,
     "v0.1.9": 1.3310507339536848
   },
-  "pdf_sha256": "b7698d14e58a8509fe022ea196b4e56d407c6909b3d46b52e78ccdab8ced1aeb",
-  "png_sha256": "88b8a49542cfbe7619b48e5f67bdfbd905974701b30f0a1df91690ab36918e29",
-  "recent_onr8": {
-    "v0.1.19": 1.2006799228546736,
-    "v0.1.20": 1.160462492651705,
-    "v0.1.21": 1.178924504919088,
-    "v0.1.22": 1.1059993840199522
+  "methods": {
+    "comparison": "Lower is better. Do not compare across panels. These observed starts do not establish long-term climate skill.",
+    "early": "One 31-day run per season and version, January and July 1993. Nine fields. Six regional RMSEs per field divided by their respective CMIP6 medians, area weighted, then averaged across fields. 59-model cohort. ERA5 and GPCP v2.3.",
+    "recent": "One run per version from 1 January 1993. March–June means, eight fields and 55 CMIP6 models. All bars use the same six-run mask with 8,482 cells at 850 hPa. See validation-v0.1.23.md."
   },
-  "schema": "readyesm_skill_history_v024_v2",
+  "pdf_sha256": "2d850b356c35cd39dbb5ee6cd396b7fc61aed6dbd09e376ba9a2a6d1736ad1d0",
+  "png_sha256": "380107913008a5f9dea41c0f3df56989b03c3ff6ac6591722317f878e635a5fb",
+  "recent_onr8": {
+    "v0.1.19": 1.200685656125442,
+    "v0.1.20": 1.160484132799233,
+    "v0.1.21": 1.1790532433813428,
+    "v0.1.22": 1.1060116389487231,
+    "v0.1.23": 1.1534804063899435
+  },
+  "release_notes": {
+    "v0.1.0": "Production startup failed at a Terrarium method ambiguity fixed in v0.1.1.",
+    "v0.1.11–v0.1.12": "Both versions used the same production settings and gave the same scores.",
+    "v0.1.13": "v0.1.12 code with the v0.1.13 production settings.",
+    "v0.1.16": {
+      "basis": "v0.1.15 code with the solar-distance correction enabled. The runtime source and dependencies match the qualified physics. Each season shows one member, separate from the three-pair means.",
+      "qualified_source": "cc588b2958acd5caf39f8d53beef800889e6cf2e",
+      "scored_source": "a2f2ac4d4d6cf8fadd17d43808acf54d87c7f91d",
+      "scores": "readyesm_scorecard_versions_v014_v016_summary.json",
+      "tag_commit": "66a8040bc061dbb3b7e3925bf63cacc8a2e7fcf3",
+      "validation": "validation-v0.1.16.md"
+    },
+    "v0.1.17–v0.1.18": "Canonical single-member histories. See readyesm_scorecard_versions_v017.json and readyesm_scorecard_versions_v018.json.",
+    "v0.1.19": "January and July show one paired member. Initial temperature and humidity differ from v0.1.18. Released with failed energy and January sea-ice checks.",
+    "v0.1.1–v0.1.9": "July uses a reconstructed seasonal ECCO start. The default was January only."
+  },
+  "schema": "readyesm_skill_history_v4",
   "sources_sha256": {
     "JAN": "5dd2b97dc2bcf8e9960f972ea829c268038a93740b9d5622dcfe137ee886f5de",
+    "JAN_v019": "9ab35d6a32abb50f7f800e34557b64389b47d177219ee193c606b1e8c7e8028a",
     "JUL": "bb40cd787872160710087ebfbbab414ae971ef7d5b17d68d8cd8e81afbec07fb",
+    "JUL_v019": "7fd05ba027cc34cecc30c3d346a3605235aba9ba02c36bb63a3a2e569bfe61a3",
     "MAIN": "77fab1490ff633bd3dcea4cbb5a055eddac8c29c26ef76bdcc974e38e5151de7",
-    "NEW": "2095246a59bf6bad83961bbad2a03421f993b9386a31f74711339734883f2965"
+    "NEW": "2095246a59bf6bad83961bbad2a03421f993b9386a31f74711339734883f2965",
+    "scorecard-v0.1.23-partc.json": "9a5f896c5623337513c3d8385c8dc307ec9dd45e4e3d6a364b6e3ba4641b5741",
+    "v016_guard": "89fb8f20cb6fc7b94e2a4994d01dac7664f24d9c97693a4d7fa1745a395ce65f",
+    "v016_stage": "a848d05a085fd571336a9ddaf7ef7a2ead1b31fee65548a8b09dbad672126f38",
+    "v023_common_masks": "b1746933b4c0b3e48750e62bc304cdf9f580eb96a5a21a4410abb9d4dfe42aad"
   },
-  "typical_cmip6_onr8": 1.0430194418794536,
-  "v0.1.16_omission": "standard run stopped at first step; archived solar-on proxy excluded"
+  "typical_cmip6_onr8": 1.0430431437806162
 }

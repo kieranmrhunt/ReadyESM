@@ -75,6 +75,13 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   third of the bulk stress slowing the air. The two components therefore do
   not exchange equal and opposite surface momentum in the selected setup.
   Which drag is more realistic has not been established (O-089).
+- All four v0.1.23 comparison pairs start on 1 January 1993. The mean
+  northern polar temperature error at 500 hPa, measured as root mean
+  square error, rose from 2.23 K to 2.60 K. In the unperturbed pair,
+  the nine-field ratio and southern polar wind error at 200 hPa exceeded
+  the limits for review. The day-31 sea-ice area error also required
+  review. See the [v0.1.23 validation record](docs/validation-v0.1.23.md).
+  No July start was tested for this release.
 - One January–June run of v0.1.22 has an overall error ratio of 1.106 across
   eight fields on the audited five-run mask. The ratio for v0.1.21 on the
   same mask is 1.179. The typical CMIP6 model scores 1.043. The northern

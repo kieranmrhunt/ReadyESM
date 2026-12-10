@@ -1,14 +1,14 @@
 # Version history
 
-Current version: v0.1.22, 26 November 2026.
-Previous tagged version: [v0.1.21](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.21),
-18 November 2026.
+Current version: v0.1.23, 10 December 2026.
+Previous tagged version: [v0.1.22](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.22),
+26 November 2026.
 
 See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
 
-## Unreleased v0.1.23 integration
+## 0.1.23 — 2026-12-10
 
 The ocean and sea-ice surface temperature solve now uses the latest
 downward shortwave and longwave radiation supplied by the atmosphere.
@@ -25,12 +25,29 @@ on average relative to the timing-corrected control. A regression test
 checks that the six-month scoring run uses the same physics and forcing
 as the two-year production run.
 
-The opt-in K-profile restart record now stores and checks every physical
+The K-profile restart record now stores and checks every physical
 parameter of that scheme before restoring a checkpoint. Its record schema
 changes from v1 to v2. **v0.1.22 K-profile checkpoints do not restart into
 v0.1.23.** Continue those checkpoints with the v0.1.22 source and environment,
-or start a new v0.1.23 run. This change affects restart validation; it does
-not change the K-profile tendency or the released production configuration.
+or start a new v0.1.23 run. The standard configuration uses K-profile
+momentum mixing. The change to restart checks leaves the K-profile tendency
+and the production settings unchanged.
+
+The timing test, the full CPU suite, the restart and history checks, the
+sea-ice check and the GPU device check passed on the release source.
+The A100 run reached 181 days and 17,376 steps. In a separate 59-day test,
+a fresh process read the January checkpoint. The physical state at the end
+of February and the checked output values matched the continuous run.
+
+On one January 1993 start, the overall error ratio rose from 1.1061 in
+v0.1.22 to 1.1537 in v0.1.23. Lower is better. Four matched pairs give
+means of 1.127 and 1.136. The mean paired difference is +0.009, with a
+standard error of 0.017. The four pairs used the earlier development code.
+The release code repeated the first corrected run and gave the same model
+fields. For this pair, the January–June global mean bias in net downward
+radiation at the top of the atmosphere changed from +1.005 to +0.980 W/m².
+See the [validation record](docs/validation-v0.1.23.md) for the comparison
+with ERA5, the three items reviewed and the limits of these tests.
 
 ## 0.1.22 — 2026-11-26
 
