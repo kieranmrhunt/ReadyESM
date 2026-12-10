@@ -67,6 +67,10 @@ Base.@kwdef struct ExperimentConfig
     analysis_start_day::Float64 = 0.0
     start_date::DateTime = DateTime(2000, 1, 1)
     atmosphere_timestep_at_t31_minutes::Float64 = 40.0
+    # Optional land-sea mask file in the 0.1-degree format of the SpeedyWeather asset, with its SHA-256.
+    # Empty keeps the SpeedyWeather asset. See data/land_sea_mask_speckfree_v1/README.md.
+    atmosphere_land_sea_mask_path::String = ""
+    atmosphere_land_sea_mask_sha256::String = ""
     atmosphere_hyperdiffusion_hours::Float64 = 4.0
     atmosphere_divergence_hyperdiffusion_hours::Float64 = 1.0
     # The metric-v2 operator is numerically stable but failed its matched
@@ -432,6 +436,12 @@ function load_config(path::AbstractString; check_input_files::Bool = true)
         ),
         atmosphere_timestep_at_t31_minutes = Float64(
             _mapping_value(raw, "atmosphere_timestep_at_t31_minutes", 40.0),
+        ),
+        atmosphere_land_sea_mask_path = _resolve_optional_path(
+            _mapping_value(raw, "atmosphere_land_sea_mask_path", ""),
+        ),
+        atmosphere_land_sea_mask_sha256 = String(
+            _mapping_value(raw, "atmosphere_land_sea_mask_sha256", ""),
         ),
         atmosphere_hyperdiffusion_hours = Float64(
             _mapping_value(raw, "atmosphere_hyperdiffusion_hours", 4.0),
@@ -820,6 +830,18 @@ function validate(config::ExperimentConfig; check_input_files::Bool = true)
     )
     config.atmosphere_timestep_at_t31_minutes > 0 ||
         throw(ArgumentError("atmosphere_timestep_at_t31_minutes must be positive"))
+    if isempty(config.atmosphere_land_sea_mask_path)
+        isempty(config.atmosphere_land_sea_mask_sha256) || throw(ArgumentError(
+            "atmosphere_land_sea_mask_sha256 requires atmosphere_land_sea_mask_path",
+        ))
+    else
+        occursin(r"^[0-9a-f]{64}$", config.atmosphere_land_sea_mask_sha256) || throw(
+            ArgumentError("atmosphere_land_sea_mask_path requires a lowercase SHA-256"),
+        )
+        !check_input_files || isfile(config.atmosphere_land_sea_mask_path) || throw(
+            ArgumentError("land-sea mask file not found: $(config.atmosphere_land_sea_mask_path)"),
+        )
+    end
     config.atmosphere_hyperdiffusion_hours > 0 || throw(
         ArgumentError("atmosphere_hyperdiffusion_hours must be positive"),
     )

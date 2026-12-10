@@ -323,7 +323,7 @@ function _rrtmgp_atmosphere_model(config::ExperimentConfig; coupled_ocean = fals
     )
     # Diagnostics and any embedded land model inspect this mask during model
     # construction, before SpeedyWeather's later initialize! pass.
-    land_sea_mask = _prepare_land_mask(_run_local_land_sea_mask(spectral_grid))
+    land_sea_mask = _prepare_land_mask(_configured_land_sea_mask(spectral_grid, config))
     model = if config.land_model == :terrarium
         land_mask = land_sea_mask.mask .> 0
         soil_spacing = Terrarium.ExponentialSpacing(
@@ -558,14 +558,16 @@ function run_rrtmgp!(config::ExperimentConfig; steps::Union{Nothing, Int} = noth
     return simulation, collect_diagnostics(simulation, config)
 end
 
-# T63 run-local hook (claude/t63-speckfree-land-mask, NOT a release change). If READYESM_LAND_SEA_MASK_FILE is set, the
-# land-sea mask is read from that local file (same 0.1-degree format as the SpeedyWeather asset) instead of the asset.
-# The T63 six-month comparison uses a copy with three isolated land pixels removed (Easter Island, Tristan da Cunha),
-# which have no seasonal-source land within the 12-degree remap search.
-function _run_local_land_sea_mask(spectral_grid)
-    file = strip(get(ENV, "READYESM_LAND_SEA_MASK_FILE", ""))
-    isempty(file) && return EarthLandSeaMask(spectral_grid)
-    isabspath(file) && isfile(file) ||
-        throw(ArgumentError("READYESM_LAND_SEA_MASK_FILE must be an existing absolute path"))
-    return EarthLandSeaMask(spectral_grid; path = String(file), from_assets = false)
+# The land-sea mask comes from the SpeedyWeather asset unless the configuration names a file in the same
+# 0.1-degree format. The T63 configurations name a copy without three isolated land pixels, which have no
+# seasonal-source land within the 12-degree remap search (data/land_sea_mask_speckfree_v1/README.md).
+function _configured_land_sea_mask(spectral_grid, config::ExperimentConfig)
+    path = config.atmosphere_land_sea_mask_path
+    isempty(path) && return EarthLandSeaMask(spectral_grid)
+    isfile(path) || throw(ArgumentError("land-sea mask file not found: $path"))
+    digest = bytes2hex(open(SHA.sha256, path))
+    digest == config.atmosphere_land_sea_mask_sha256 || throw(ArgumentError(
+        "land-sea mask SHA-256 is $digest, configuration expects $(config.atmosphere_land_sea_mask_sha256)",
+    ))
+    return EarthLandSeaMask(spectral_grid; path, from_assets = false)
 end

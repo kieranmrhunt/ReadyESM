@@ -123,4 +123,56 @@ end
     @test !config.atmosphere_pbl_mix_humidity
     @test config.forcing.cloud_liquid_water_path_gm2 == 75
 end
+
+@testset "T63 profiles change only grid, radiation interval and land mask" begin
+    # The T63 profiles keep every T31 setting except the name, the truncation,
+    # hourly radiation at the halved time step, and the named land-sea mask.
+    mask_sha256 = "8b8b54b0f7be7db2789c872f5b04dbd3447cdaca1d87687ca0853d8149eb2a5f"
+    mask_relative = "data/land_sea_mask_speckfree_v1/land-sea_mask_t63_speckfree.nc"
+    for (t31_name, t63_name) in (("production.yml", "production_t63.yml"),
+                                 ("production_six_month.yml", "production_t63_six_month.yml"))
+        t31, t63 = ReadyESM.YAML.load_file.(joinpath.(ReadyESM.PROJECT_ROOT, "config", (t31_name, t63_name)))
+        expected = merge(t31, Dict(
+            "name" => "production_t63",
+            "truncation" => 63,
+            "atmosphere_land_sea_mask_path" => mask_relative,
+            "atmosphere_land_sea_mask_sha256" => mask_sha256,
+            "forcing" => merge(t31["forcing"], Dict("radiation_every_n_steps" => 8)),
+        ))
+        @test t63 == expected
+
+        config = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", t63_name);
+            check_input_files = false)
+        @test (config.truncation, config.nlayers) == (63, 27)
+        @test config.atmosphere_timestep_at_t31_minutes == 15
+        @test config.forcing.radiation_every_n_steps == 8
+        @test config.atmosphere_land_sea_mask_path == joinpath(ReadyESM.PROJECT_ROOT, mask_relative)
+        @test bytes2hex(open(sha256, config.atmosphere_land_sea_mask_path)) == mask_sha256
+    end
+    sums = read(joinpath(ReadyESM.PROJECT_ROOT, "data", "land_sea_mask_speckfree_v1", "SHA256SUMS"), String)
+    @test occursin("$mask_sha256  land-sea_mask_t63_speckfree.nc", sums)
+end
+
+@testset "Land-sea mask file settings are checked" begin
+    # Other production inputs are absent from public checkouts, so these checks
+    # skip input files and test the missing mask through the loader itself.
+    base = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", "production_t63.yml");
+        check_input_files = false)
+    fields(x) = (; (n => getfield(x, n) for n in fieldnames(typeof(x)))...)
+    with(config; kwargs...) = ExperimentConfig(; merge(fields(config), (; kwargs...))...)
+    valid(config) = ReadyESM.validate(config; check_input_files = false)
+    @test isempty(ExperimentConfig().atmosphere_land_sea_mask_path)
+    @test isempty(ExperimentConfig().atmosphere_land_sea_mask_sha256)
+    @test valid(base) === base
+    @test_throws ArgumentError valid(with(base; atmosphere_land_sea_mask_sha256 = ""))
+    @test_throws ArgumentError valid(with(base; atmosphere_land_sea_mask_sha256 = uppercase(base.atmosphere_land_sea_mask_sha256)))
+    @test_throws ArgumentError valid(with(base; atmosphere_land_sea_mask_path = ""))
+    sg = ReadyESM.SpeedyWeather.SpectralGrid(; NF = Float32, trunc = 31, nlayers = 8)
+    missing_file = with(base; atmosphere_land_sea_mask_path = base.atmosphere_land_sea_mask_path * ".missing")
+    @test_throws ArgumentError ReadyESM._configured_land_sea_mask(sg, missing_file)
+    wrong = with(base; atmosphere_land_sea_mask_sha256 = repeat("0", 64))
+    @test_throws ArgumentError ReadyESM._configured_land_sea_mask(sg, wrong)
+    @test ReadyESM._configured_land_sea_mask(sg, base) isa ReadyESM.SpeedyWeather.EarthLandSeaMask
+    @test ReadyESM._configured_land_sea_mask(sg, ExperimentConfig()) isa ReadyESM.SpeedyWeather.EarthLandSeaMask
+end
 println("PRODUCTION_CONFIG_TEST_PASS")
