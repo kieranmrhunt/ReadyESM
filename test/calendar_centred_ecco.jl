@@ -50,6 +50,13 @@ using ReadyESM, Test
             other,
             qualified,
         )
+        # The T63 production profile must not escape the check through a
+        # redirected ECCO directory.
+        @test requires_calendar_centred_ecco_verification(
+            "production_t63",
+            other,
+            qualified,
+        )
     end
 
     function write_test_bundle(directory, manifest_path)

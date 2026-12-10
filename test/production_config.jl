@@ -126,7 +126,8 @@ end
 
 @testset "T63 profiles change only grid, radiation interval and land mask" begin
     # The T63 profiles keep every T31 setting except the name, the truncation,
-    # hourly radiation at the halved time step, and the named land-sea mask.
+    # hourly radiation at the halved time step, the named land-sea mask and
+    # their own output folder, so T63 files never overwrite T31 files.
     mask_sha256 = "8b8b54b0f7be7db2789c872f5b04dbd3447cdaca1d87687ca0853d8149eb2a5f"
     mask_relative = "data/land_sea_mask_speckfree_v1/land-sea_mask_t63_speckfree.nc"
     for (t31_name, t63_name) in (("production.yml", "production_t63.yml"),
@@ -138,7 +139,9 @@ end
             "atmosphere_land_sea_mask_path" => mask_relative,
             "atmosphere_land_sea_mask_sha256" => mask_sha256,
             "forcing" => merge(t31["forcing"], Dict("radiation_every_n_steps" => 8)),
+            "output_dir" => "artifacts/production_t63",
         ))
+        @test t31["output_dir"] == "artifacts/production"
         @test t63 == expected
 
         config = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", t63_name);

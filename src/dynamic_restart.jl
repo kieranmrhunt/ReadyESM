@@ -26,6 +26,7 @@ const _DYNAMIC_RESTART_UNSET_OMITTED_FIELDS = (:sea_ice_lead_closing_thickness_s
 # This names the asset; it does not verify its bytes. Checkpoint workflows must
 # independently seal external/untracked inputs in both source and pickup runs.
 const _DYNAMIC_RESTART_EXPERIMENT_PATH_FIELDS = (
+    :atmosphere_land_sea_mask_path,
     :ecco_initial_conditions_directory, :era5_pressure_levels_path,
     :era5_single_levels_path, :era5_land_state_path,
     :terrarium_albedo_cycle_path, :terrarium_vegetation_cycle_path,

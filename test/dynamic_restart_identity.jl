@@ -57,6 +57,23 @@
               forcing = ReadyESM.ForcingConfig(ozone_path = "data/other_ozone.nc"),
           ))
 
+    @testset "portable land-sea mask identity" begin
+        # YAML resolves project inputs to absolute paths; a fresh checkout
+        # must identify the same asset while still binding its content hash.
+        mask_key(path, digest) = ReadyESM._dynamic_config_identity_hash(
+            ReadyESM.ExperimentConfig(;
+                atmosphere_land_sea_mask_path = path,
+                atmosphere_land_sea_mask_sha256 = digest,
+            ),
+        )
+        relative_mask = joinpath("data", "mask_fixture.nc")
+        digest = repeat("a", 64)
+        key = mask_key(joinpath(project, relative_mask), digest)
+        @test key == mask_key(relative_mask, digest)
+        @test key != mask_key(joinpath(dirname(project), "outside", relative_mask), digest)
+        @test key != mask_key(joinpath(project, relative_mask), repeat("b", 64))
+    end
+
     # `repr(DateTime)` changes with the caller's Dates import. The identity
     # must be stable across fresh Julia processes with both import contexts.
     julia = Base.julia_cmd()

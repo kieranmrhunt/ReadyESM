@@ -65,7 +65,7 @@ terrarium_vegetation_cycle_sha256: b80d7e01a4390340794030f1f924e5583d813fb163a1f
 terrarium_soil_layers: 16
 terrarium_max_layer_thickness_m: 5
 terrarium_timestep_seconds: 60
-output_dir: artifacts/production
+output_dir: artifacts/production_t63
 scored_outputs: true
 
 forcing:

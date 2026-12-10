@@ -3,8 +3,8 @@
 The T63 six-month run 507 stopped in the seasonal albedo remap: the T63 land column at (251.25 E, 27.05 S), Easter
 Island, has no source land within the remap's 12-degree search (src/seasonal_vegetation/remap.jl, distance
 hypot(|dlon| periodic, |dlat|) in degrees, source lsm > 1e-6). This script copies SpeedyWeather's 0.1-degree
-land-sea mask asset and sets lsm = 0 at every land pixel whose nearest source land, in BOTH seasonal sources
-(albedo and vegetation cycles), is farther than MARGIN_DEG = 10.5 degrees by that same metric. 10.5 = 12 minus a
+land-sea mask asset and sets lsm = 0 at every land pixel whose nearest source land, in EITHER seasonal source
+(albedo or vegetation cycle), is farther than MARGIN_DEG = 10.5 degrees by that same metric. 10.5 = 12 minus a
 T63 cell half-diagonal (about 1.33 degrees in this metric), rounded down, so every T63 cell that keeps land has its
 centre within 12 degrees of source land. Nothing else changes.
 usage: python3 -I filter_land_specks.py MASK_IN ALBEDO_CYCLE VEGETATION_CYCLE MASK_OUT
