@@ -80,7 +80,7 @@ forcing:
   upper_radiative_cap_path: data/upper_radiative_cap/era5_1993_sampled_monthly_upper_cap.csv
   cloud_scheme: diagnostic
   cloud_relative_humidity_min: 0.4
-  cloud_liquid_water_path_gm2: 75.0
+  cloud_liquid_water_path_gm2: 67.5
   cloud_ice_water_path_gm2: 25.0
   aerosol_species: sulfate
   aerosol_optical_depth_550nm: 0.0

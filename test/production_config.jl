@@ -124,10 +124,12 @@ end
     @test config.forcing.cloud_liquid_water_path_gm2 == 75
 end
 
-@testset "T63 profiles change only grid, radiation interval and land mask" begin
+@testset "T63 profiles change only grid, radiation interval, land mask and liquid path" begin
     # The T63 profiles keep every T31 setting except the name, the truncation,
-    # hourly radiation at the halved time step, the named land-sea mask and
-    # their own output folder, so T63 files never overwrite T31 files.
+    # hourly radiation at the halved time step, the named land-sea mask, the
+    # cloud liquid water path and their own output folder, so T63 files never
+    # overwrite T31 files. The liquid path 67.5 g/m2 comes from the frozen T63
+    # selection rule applied to the six-month T63 run at 75 g/m2.
     mask_sha256 = "8b8b54b0f7be7db2789c872f5b04dbd3447cdaca1d87687ca0853d8149eb2a5f"
     mask_relative = "data/land_sea_mask_speckfree_v1/land-sea_mask_t63_speckfree.nc"
     for (t31_name, t63_name) in (("production.yml", "production_t63.yml"),
@@ -138,7 +140,8 @@ end
             "truncation" => 63,
             "atmosphere_land_sea_mask_path" => mask_relative,
             "atmosphere_land_sea_mask_sha256" => mask_sha256,
-            "forcing" => merge(t31["forcing"], Dict("radiation_every_n_steps" => 8)),
+            "forcing" => merge(t31["forcing"], Dict("radiation_every_n_steps" => 8,
+                "cloud_liquid_water_path_gm2" => 67.5)),
             "output_dir" => "artifacts/production_t63",
         ))
         @test t31["output_dir"] == "artifacts/production"
@@ -149,6 +152,7 @@ end
         @test (config.truncation, config.nlayers) == (63, 27)
         @test config.atmosphere_timestep_at_t31_minutes == 15
         @test config.forcing.radiation_every_n_steps == 8
+        @test config.forcing.cloud_liquid_water_path_gm2 == 67.5
         @test config.atmosphere_land_sea_mask_path == joinpath(ReadyESM.PROJECT_ROOT, mask_relative)
         @test bytes2hex(open(sha256, config.atmosphere_land_sea_mask_path)) == mask_sha256
     end
