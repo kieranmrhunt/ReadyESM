@@ -4,9 +4,12 @@
 function analytic_coupled_test_config(released; output_dir=tempdir())
     # Small analytic tests retain an explicit no-aerosol, 1365 W/m² control.
     # The production PA2 and piControl settings have separate data-backed tests.
+    # Production calls radiation hourly. These tests mostly use 900 s steps, so
+    # they keep hourly radiation with every fourth step.
     forcing_fields = (; (n => getfield(released.forcing, n)
         for n in fieldnames(typeof(released.forcing)))...)
     forcing = R.ForcingConfig(; merge(forcing_fields, (;
+        radiation_every_n_steps=4,
         aerosol_scheme=:none, aerosol_cmip_background_path="",
         aerosol_cmip_plumes_path="", aerosol_cmip_stratospheric_path="",
         solar_constant_w_m2=R.DEFAULT_SOLAR_CONSTANT_W_M2,

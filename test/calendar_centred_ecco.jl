@@ -50,10 +50,10 @@ using ReadyESM, Test
             other,
             qualified,
         )
-        # The T63 production profile must not escape the check through a
+        # The T31 production profile must not escape the check through a
         # redirected ECCO directory.
         @test requires_calendar_centred_ecco_verification(
-            "production_t63",
+            "production_t31",
             other,
             qualified,
         )

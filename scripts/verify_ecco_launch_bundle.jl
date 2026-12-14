@@ -36,7 +36,7 @@ function requires_calendar_centred_ecco_verification(
     directory,
     expected_directory,
 )
-    config_name in ("production", "production_t63") && return true
+    config_name in ("production", "production_t31") && return true
     isdir(directory) && isdir(expected_directory) || return false
     return realpath(directory) == realpath(expected_directory)
 end

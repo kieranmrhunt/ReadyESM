@@ -6,7 +6,7 @@ using ReadyESM, Test, Dates, SHA
     @test config.device == :gpu
     @test config.duration_days == 730
     @test config.analysis_start_day == 365
-    @test (config.truncation, config.nlayers) == (31, 27)
+    @test (config.truncation, config.nlayers) == (63, 27)
     @test config.ocean_grid == :tripolar_1degree
     @test (config.ocean_nlongitude, config.ocean_nlatitude, config.ocean_nlayers) == (360, 180, 60)
     @test config.ocean_dynamics
@@ -66,7 +66,7 @@ using ReadyESM, Test, Dates, SHA
         "fc687e57baba2df2e83182453827f08e1543131b5296602c298c72998b021d15"
     @test bytes2hex(open(SHA.sha256, config.forcing.upper_radiative_cap_path)) ==
         "5f07536991bd4a6a59536f7e5d86b58af803813c043d154d7a7d0d9184f5ca28"
-    @test config.forcing.cloud_liquid_water_path_gm2 == 75
+    @test config.forcing.cloud_liquid_water_path_gm2 == 67.5
     @test config.forcing.cloud_ice_water_path_gm2 == 25
     @test config.forcing.cloud_relative_humidity_min == 0.4
     @test config.forcing.aerosol_optical_depth_550nm == 0
@@ -121,30 +121,36 @@ end
     @test config.atmosphere_pbl_mix_momentum
     @test !config.atmosphere_pbl_mix_heat
     @test !config.atmosphere_pbl_mix_humidity
-    @test config.forcing.cloud_liquid_water_path_gm2 == 75
+    @test config.forcing.cloud_liquid_water_path_gm2 == 67.5
 end
 
-@testset "T63 profiles change only grid, radiation interval, land mask and liquid path" begin
-    # The T63 profiles keep every T31 setting except the name, the truncation,
-    # hourly radiation at the halved time step, the named land-sea mask, the
-    # cloud liquid water path and their own output folder, so T63 files never
-    # overwrite T31 files. The liquid path 67.5 g/m2 comes from the frozen T63
-    # selection rule applied to the six-month T63 run at 75 g/m2.
+@testset "T31 profiles differ from T63 production only in grid, radiation interval, land mask and liquid path" begin
+    # Production runs at T63. The T31 profiles keep every T63 setting except
+    # the name, the truncation, the radiation interval (hourly at each grid's
+    # time step), the named T63 land-sea mask, the cloud liquid water path and
+    # their own output folder, so T31 files never overwrite T63 files. The
+    # liquid path 67.5 g/m2 comes from the frozen T63 selection rule and the
+    # four-member six-month T63 test.
     mask_sha256 = "8b8b54b0f7be7db2789c872f5b04dbd3447cdaca1d87687ca0853d8149eb2a5f"
     mask_relative = "data/land_sea_mask_speckfree_v1/land-sea_mask_t63_speckfree.nc"
-    for (t31_name, t63_name) in (("production.yml", "production_t63.yml"),
-                                 ("production_six_month.yml", "production_t63_six_month.yml"))
+    for (t31_name, t63_name) in (("production_t31.yml", "production.yml"),
+                                 ("production_t31_six_month.yml", "production_six_month.yml"))
         t31, t63 = ReadyESM.YAML.load_file.(joinpath.(ReadyESM.PROJECT_ROOT, "config", (t31_name, t63_name)))
         expected = merge(t31, Dict(
-            "name" => "production_t63",
+            "name" => "production",
             "truncation" => 63,
             "atmosphere_land_sea_mask_path" => mask_relative,
             "atmosphere_land_sea_mask_sha256" => mask_sha256,
             "forcing" => merge(t31["forcing"], Dict("radiation_every_n_steps" => 8,
                 "cloud_liquid_water_path_gm2" => 67.5)),
-            "output_dir" => "artifacts/production_t63",
+            "output_dir" => "artifacts/production",
         ))
-        @test t31["output_dir"] == "artifacts/production"
+        @test t31["name"] == "production_t31"
+        @test t31["output_dir"] == "artifacts/production_t31"
+        @test t31["truncation"] == 31
+        @test t31["forcing"]["radiation_every_n_steps"] == 4
+        @test t31["forcing"]["cloud_liquid_water_path_gm2"] == 75
+        @test !haskey(t31, "atmosphere_land_sea_mask_path")
         @test t63 == expected
 
         config = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", t63_name);
@@ -163,7 +169,7 @@ end
 @testset "Land-sea mask file settings are checked" begin
     # Other production inputs are absent from public checkouts, so these checks
     # skip input files and test the missing mask through the loader itself.
-    base = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", "production_t63.yml");
+    base = load_config(joinpath(ReadyESM.PROJECT_ROOT, "config", "production.yml");
         check_input_files = false)
     fields(x) = (; (n => getfield(x, n) for n in fieldnames(typeof(x)))...)
     with(config; kwargs...) = ExperimentConfig(; merge(fields(config), (; kwargs...))...)

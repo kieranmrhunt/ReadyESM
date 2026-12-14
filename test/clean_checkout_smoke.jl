@@ -11,7 +11,7 @@ get(ENV, "READYESM_TEST_DEVICE", "cpu") == "cpu" ||
         check_input_files=false,
     )
     @test config.device == :gpu
-    @test (config.truncation, config.nlayers) == (31, 27)
+    @test (config.truncation, config.nlayers) == (63, 27)
     @test config.duration_days == 730
     @test config.forcing.radiation == :rrtmgp_all_sky
     @test config.forcing.cloud_relative_humidity_min == 0.4

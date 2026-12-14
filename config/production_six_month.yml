@@ -1,11 +1,13 @@
 name: production
 device: gpu
-truncation: 31
+truncation: 63
 nlayers: 27
 duration_days: 181
 analysis_start_day: 0
 start_date: "1993-01-01T00:00:00"
 atmosphere_timestep_at_t31_minutes: 15
+atmosphere_land_sea_mask_path: data/land_sea_mask_speckfree_v1/land-sea_mask_t63_speckfree.nc
+atmosphere_land_sea_mask_sha256: 8b8b54b0f7be7db2789c872f5b04dbd3447cdaca1d87687ca0853d8149eb2a5f
 atmosphere_hyperdiffusion_hours: 4
 atmosphere_divergence_hyperdiffusion_hours: 4
 atmosphere_vertical_advection: centered_full_temperature
@@ -68,7 +70,7 @@ scored_outputs: true
 
 forcing:
   radiation: rrtmgp_all_sky
-  radiation_every_n_steps: 4
+  radiation_every_n_steps: 8
   solar_distance_correction: true
   co2_ppm: 420.0 # inactive with the year-1993 gas schedule; retained to match the screened base
   well_mixed_gas_path: data/forcing_1993/wmghg_cmip6_ssp245_1850-2100.nc
@@ -78,7 +80,7 @@ forcing:
   upper_radiative_cap_path: data/upper_radiative_cap/era5_1993_sampled_monthly_upper_cap.csv
   cloud_scheme: diagnostic
   cloud_relative_humidity_min: 0.4
-  cloud_liquid_water_path_gm2: 75.0
+  cloud_liquid_water_path_gm2: 67.5
   cloud_ice_water_path_gm2: 25.0
   aerosol_species: sulfate
   aerosol_optical_depth_550nm: 0.0
