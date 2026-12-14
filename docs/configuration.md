@@ -22,6 +22,7 @@ Edit the existing entries in the YAML file. Forcing options sit under
 | `atmosphere_convection_transition_top_sigma`, `atmosphere_convection_transition_bottom_sigma` | `0.3`, `0.7` | Bounds of the linear transition in pressure fraction. |
 | `atmosphere_convection_timescale_seconds` | `7200` | Betts–Miller adjustment time. |
 | `atmosphere_saturation_law` | `mixed_phase` | Use the mixed liquid/ice saturation law. |
+| `atmosphere_large_scale_condensation_time_scale_seconds` | `2700` | Time over which large-scale condensation removes humidity above its threshold. It is 6 time steps at T63. Unset uses 3 time steps at every grid, which is also 2700 s at T31. The T31 profile leaves it unset. |
 | `sea_ice_dynamics` | `true` | Set to `false` to disable ice motion. |
 | `sea_ice_lead_closing_thickness_m` | `0.5` | New ice closes open-water leads at an effective 0.5 m thickness in the standard setup. Values from 0.05 to 2 m are available. |
 | `sea_ice_lead_closing_thickness_south_m` | unset | Optionally give the Southern Hemisphere a different lead-closing thickness. Unset applies 0.5 m globally. A value of 0 selects the older consolidation rule in the south. The two explicit values must differ. |

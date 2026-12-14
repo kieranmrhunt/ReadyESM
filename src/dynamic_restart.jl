@@ -18,7 +18,9 @@ const _DYNAMIC_RESTART_RUN_CONTROL_FIELDS = (
 )
 # Optional fields left out of the identity while unset. Once set they are bound
 # like any physical field. The v2 config hash has a distinct schema prefix.
-const _DYNAMIC_RESTART_UNSET_OMITTED_FIELDS = (:sea_ice_lead_closing_thickness_south_m,)
+const _DYNAMIC_RESTART_UNSET_OMITTED_FIELDS = (
+    :sea_ice_lead_closing_thickness_south_m, :atmosphere_large_scale_condensation_time_scale_seconds,
+)
 # Optional text fields left out of the identity while empty, for the same reason: a config
 # without a land-sea mask file keeps the identity it had before these fields existed.
 const _DYNAMIC_RESTART_EMPTY_OMITTED_FIELDS = (:atmosphere_land_sea_mask_path, :atmosphere_land_sea_mask_sha256)

@@ -98,6 +98,11 @@ Base.@kwdef struct ExperimentConfig
     # Opt-in (large_scale_melt_cooling.jl): keep the cooling of large-scale snow that melts as it falls, which
     # SpeedyWeather 0.21.1 computes and then discards. Requires net_column_conservative precipitation.
     atmosphere_large_scale_melt_cooling::Bool = false
+    # Physical time scale of SpeedyWeather's implicit large-scale condensation, in seconds. SpeedyWeather 0.21.1
+    # counts this time scale in time steps (3 by default), so it halves when the time step halves. A positive
+    # value fixes the physical time: time_scale = seconds / Δt. Unset keeps SpeedyWeather's 3 time steps and
+    # leaves the restart identity unchanged.
+    atmosphere_large_scale_condensation_time_scale_seconds::Union{Nothing, Float64} = nothing
     # Saturation law for SpeedyWeather's moist physics and the diagnostic cloud
     # search: :liquid (SpeedyWeather 0.21.1) or :mixed_phase (liquid and ice).
     atmosphere_saturation_law::Symbol = :liquid
@@ -487,6 +492,9 @@ function load_config(path::AbstractString; check_input_files::Bool = true)
         ),
         atmosphere_large_scale_melt_cooling = Bool(
             _mapping_value(raw, "atmosphere_large_scale_melt_cooling", false),
+        ),
+        atmosphere_large_scale_condensation_time_scale_seconds = _optional_float(
+            _mapping_value(raw, "atmosphere_large_scale_condensation_time_scale_seconds", nothing),
         ),
         atmosphere_saturation_law = Symbol(
             _mapping_value(raw, "atmosphere_saturation_law", "liquid"),
@@ -896,6 +904,10 @@ function validate(config::ExperimentConfig; check_input_files::Bool = true)
         config.atmosphere_large_scale_precipitation == :net_column_conservative || throw(ArgumentError(
             "atmosphere_large_scale_melt_cooling requires atmosphere_large_scale_precipitation=net_column_conservative",
         ))
+    seconds = config.atmosphere_large_scale_condensation_time_scale_seconds
+    isnothing(seconds) || (isfinite(seconds) && seconds > 0) || throw(ArgumentError(
+        "atmosphere_large_scale_condensation_time_scale_seconds must be unset (SpeedyWeather default) or positive",
+    ))
     config.atmosphere_saturation_law in (:liquid, :mixed_phase) || throw(ArgumentError(
         "atmosphere_saturation_law must be liquid or mixed_phase",
     ))

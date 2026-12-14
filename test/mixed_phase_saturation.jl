@@ -58,8 +58,9 @@ end
     grid = SW.SpectralGrid(trunc = 31, nlayers = 27)
     liquid_atmosphere = R._atmosphere_thermodynamics(legacy, grid)
     mixed_atmosphere = R._atmosphere_thermodynamics(mixed, grid)
-    @test R._atmosphere_large_scale_condensation(production, grid) isa R.NetColumnImplicitCondensation
-    @test !(R._atmosphere_large_scale_condensation(legacy, grid) isa R.NetColumnImplicitCondensation)
+    stepper = SW.Leapfrog(grid)
+    @test R._atmosphere_large_scale_condensation(production, grid, stepper) isa R.NetColumnImplicitCondensation
+    @test !(R._atmosphere_large_scale_condensation(legacy, grid, stepper) isa R.NetColumnImplicitCondensation)
     earth = SW.EarthAtmosphere(grid)
     @test liquid_atmosphere isa SW.EarthAtmosphere{Float32}
     @test all(isequal(getfield(liquid_atmosphere, n), getfield(earth, n)) for n in fieldnames(typeof(earth)))

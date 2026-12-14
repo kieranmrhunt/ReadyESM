@@ -66,14 +66,15 @@ end
     @test_throws ArgumentError R.validate(bad; check_input_files = false)
     off = R.ExperimentConfig(; merge(base, (; atmosphere_large_scale_precipitation = :net_column_conservative))...)
     grid = S.SpectralGrid(; NF = Float32, trunc = 7, nlayers = 8)
-    @test R._atmosphere_large_scale_condensation(on, grid) isa
+    stepper = S.Leapfrog(grid)
+    @test R._atmosphere_large_scale_condensation(on, grid, stepper) isa
         R.NetColumnImplicitCondensation{<:R.MeltCoolingImplicitCondensation{<:S.ImplicitCondensation}}
     # Off: the same object type and parameters as the release.
-    off_scheme = R._atmosphere_large_scale_condensation(off, grid)
+    off_scheme = R._atmosphere_large_scale_condensation(off, grid, stepper)
     @test off_scheme isa R.NetColumnImplicitCondensation{<:S.ImplicitCondensation}
     @test typeof(off_scheme) == typeof(R.NetColumnImplicitCondensation(grid))
     @test fields(off_scheme.condensation) == fields(S.ImplicitCondensation(grid))
-    @test fields(R._atmosphere_large_scale_condensation(on, grid).condensation.condensation) ==
+    @test fields(R._atmosphere_large_scale_condensation(on, grid, stepper).condensation.condensation) ==
         fields(S.ImplicitCondensation(grid))
 
     # The YAML key is read.

@@ -18,6 +18,7 @@ atmosphere_pbl_mix_humidity: false
 atmosphere_pbl_mix_momentum: true
 atmosphere_dissipative_heating: kinetic_energy_v1
 atmosphere_large_scale_precipitation: net_column_conservative
+atmosphere_large_scale_condensation_time_scale_seconds: 2700.0
 atmosphere_saturation_law: mixed_phase
 atmosphere_moist_mass_coupling: false
 atmosphere_convection: betts_miller_sigma_rh_v1

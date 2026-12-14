@@ -146,17 +146,28 @@ function _aligned_water_table_elevation(
     return faces[argmin(abs.(faces .- target_elevation))]
 end
 
+# SpeedyWeather's time_scale counts time steps. A configured physical time scale in seconds is converted with the
+# built time step, so T31 at 900 s and T63 at 450 s relax supersaturation over the same physical time.
+function _large_scale_condensation_options(config::ExperimentConfig, time_stepping)
+    seconds = config.atmosphere_large_scale_condensation_time_scale_seconds
+    isnothing(seconds) && return (;)
+    Δt_seconds = Dates.value(time_stepping.Δt_millisec) / 1000
+    return (; time_scale = seconds / Δt_seconds)
+end
+
 function _atmosphere_large_scale_condensation(
     config::ExperimentConfig,
     spectral_grid,
+    time_stepping,
 )
+    options = _large_scale_condensation_options(config, time_stepping)
     if config.atmosphere_large_scale_precipitation == :upstream_observed
-        return ObservedImplicitCondensation(spectral_grid)
+        return ObservedImplicitCondensation(spectral_grid; options...)
     elseif config.atmosphere_large_scale_precipitation ==
            :net_column_conservative
         config.atmosphere_large_scale_melt_cooling && return NetColumnImplicitCondensation(
-            MeltCoolingImplicitCondensation(spectral_grid))
-        return NetColumnImplicitCondensation(spectral_grid)
+            MeltCoolingImplicitCondensation(spectral_grid; options...))
+        return NetColumnImplicitCondensation(spectral_grid; options...)
     else
         error(
             "unsupported large-scale precipitation scheme " *
@@ -200,7 +211,7 @@ function build_baseline(config::ExperimentConfig)
     hole_filling = LayerConservativeHumidityHoleFilling(spectral_grid)
     atmosphere = _atmosphere_thermodynamics(config, spectral_grid)
     large_scale_condensation =
-        _atmosphere_large_scale_condensation(config, spectral_grid)
+        _atmosphere_large_scale_condensation(config, spectral_grid, time_stepping)
     convection = _atmosphere_convection(config, spectral_grid)
     ocean = SlabOcean(
         spectral_grid;
@@ -265,7 +276,7 @@ function _rrtmgp_atmosphere_model(config::ExperimentConfig; coupled_ocean = fals
     hole_filling = LayerConservativeHumidityHoleFilling(spectral_grid)
     atmosphere = _atmosphere_thermodynamics(config, spectral_grid)
     large_scale_condensation =
-        _atmosphere_large_scale_condensation(config, spectral_grid)
+        _atmosphere_large_scale_condensation(config, spectral_grid, time_stepping)
     prognostic_cloud_condensate =
         _uses_prognostic_cloud_condensate(config.forcing.cloud_scheme) ?
         PrognosticCloudCondensateState(
