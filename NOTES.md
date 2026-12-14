@@ -61,6 +61,18 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
 
 ## Main known limitations
 
+- The T63 production setup has three regional losses relative to T31 in
+  four six-month members (March–June 1993, against ERA5 climatology).
+  Midlatitude column water vapour error increases in both hemispheres.
+  Reflected sunlight error increases in all extratropical bands. Tropical
+  850 hPa wind error increases. The column water and wind losses come from
+  the resolution change. At T63 the large-scale rain scheme removes about
+  20% more water, so the atmosphere is drier. The reflected sunlight loss
+  comes from the lower liquid cloud water path of 67.5 g/m². That value
+  removes the T63 tropical brightening but also darkens the midlatitudes
+  by about 2 W/m². The tropical reflected sunlight check passed by less
+  than its noise margin. Global net downward radiation became 0.76 W/m²
+  more negative.
 - In four paired January 1993 starts, correcting the timing of downward
   radiation in the surface temperature solve cooled the northern polar
   atmosphere at 500 hPa in every pair. The March–June mean change was

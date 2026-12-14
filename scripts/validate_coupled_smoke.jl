@@ -4,7 +4,8 @@ const O = R.Oceananigans
 length(ARGS) == 1 || error("usage: validate_coupled_smoke.jl OUTPUT")
 output = abspath(only(ARGS))
 ispath(output) && error("refusing to overwrite smoke evidence")
-base = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production.yml"))
+# This check uses the T31 production setup and its 900 s step.
+base = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production_t31.yml"))
 settings = (; (name => getproperty(base, name) for name in fieldnames(typeof(base)))...)
 config = R.ExperimentConfig(; merge(settings, (
     name = "public_native_runoff_four_step",

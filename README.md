@@ -4,8 +4,8 @@ ReadyESM is a global climate model written in Julia. It couples SpeedyWeather
 for the atmosphere, RRTMGP for radiation, Oceananigans for the ocean,
 ClimaSeaIce for sea ice and Terrarium for land.
 
-In the standard setup, the atmosphere has a grid spacing of about 400 km
-(spectral resolution T31) and 27 levels. The ocean has a grid spacing of
+In the standard setup, the atmosphere has a grid spacing of about 200 km
+(spectral resolution T63) and 27 levels. The ocean has a grid spacing of
 about 1 degree and 60 levels. The land has 16 soil layers. ERA5 supplies the
 initial atmosphere and land state. ECCO supplies the ocean and sea ice.
 
@@ -71,7 +71,8 @@ days after warm-up.
 | T63, 27 levels | 360×180×60 | 3.0 | 48–54 min |
 | T127, 27 levels | 360×180×60 | 1.1 | 55–61 min |
 
-The standard setup is T31 with 360×180×60 ocean cells. Start-up includes
+The standard setup is T63 with 360×180×60 ocean cells. The T31 setup is
+available in `config/production_t31.yml`. Start-up includes
 loading, model construction, initialization and warm-up. See
 [timing details](docs/performance.md) for all measured grids.
 

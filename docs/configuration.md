@@ -8,7 +8,7 @@ Edit the existing entries in the YAML file. Forcing options sit under
 | Option | Standard value | Meaning |
 | --- | --- | --- |
 | `device` | `gpu` | Use `gpu` or `cpu`. |
-| `truncation`, `nlayers` | `31`, `27` | Atmospheric horizontal truncation and vertical levels. |
+| `truncation`, `nlayers` | `63`, `27` | Atmospheric horizontal truncation and vertical levels. `config/production_t31.yml` keeps the T31 setup. |
 | `duration_days`, `analysis_start_day` | `730`, `365` | Run length and a recorded analysis-start day. The current runner saves `analysis_start_day` in the metadata. It does not use it to choose which days to average. It must be less than `duration_days`. |
 | `atmosphere_hyperdiffusion_hours` | `4` | Time over which the model smooths small-scale noise in wind, temperature and humidity. A longer time gives weaker smoothing. |
 | `atmosphere_divergence_hyperdiffusion_hours` | `4` | Time over which the model smooths the divergent part of the wind. v0.1.16 used 1 hour. A restart from a saved state with a different value stops with an error. |

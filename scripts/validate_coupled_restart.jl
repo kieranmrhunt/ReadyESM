@@ -5,7 +5,8 @@ length(ARGS) == 2 || error("usage: validate_coupled_restart.jl CHECKPOINT NEW_OU
 checkpoint, output = abspath.(ARGS)
 isfile(checkpoint) || error("missing full coupled checkpoint")
 ispath(output) && error("refusing to overwrite restart evidence")
-base = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production.yml"))
+# This check uses the T31 production setup and its 900 s step.
+base = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production_t31.yml"))
 settings = (; (name => getproperty(base, name) for name in fieldnames(typeof(base)))...)
 config = R.ExperimentConfig(; merge(settings, (
     name = "public_native_runoff_fresh_restart",
