@@ -54,11 +54,14 @@ end
     for config in (released, production, global_on)
         @test R._dynamic_config_identity_hash(config) == hash_without_key(config)
     end
-    # The released v0.1.21 production config used BM upper RH 0.5. Restore
-    # that one historical setting before checking its portable goldens; the
-    # current v0.1.22 production config deliberately uses 0.6. Output paths
-    # and checkout directories are excluded from these identities.
-    v021_production = with(production; atmosphere_convection_upper_relative_humidity = 0.5)
+    # The released v0.1.21 production config was T31 and used BM upper RH 0.5.
+    # Start from the T31 profile and restore that one historical setting before
+    # checking its portable goldens. The v0.1.22 config deliberately uses 0.6.
+    # Output paths, checkout directories and an empty land-sea mask file are
+    # excluded from these identities.
+    t31_production = R.load_config(joinpath(R.PROJECT_ROOT, "config", "production_t31.yml"); check_input_files = false)
+    @test isempty(t31_production.atmosphere_land_sea_mask_path)
+    v021_production = with(t31_production; atmosphere_convection_upper_relative_humidity = 0.5)
     v021_released = with(v021_production; sea_ice_lead_closing_thickness_m = 0.0)
     @test R._dynamic_config_identity_hash(v021_released) ==
         "42f78154105e1810160d5a97886ae3e788adf488e9df40463ebf6b42759da899"
