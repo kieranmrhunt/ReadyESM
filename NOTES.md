@@ -2,7 +2,7 @@
 
 ## Current model
 
-- SpeedyWeather 0.21.1, T31/L27, ERA5 initial atmosphere.
+- SpeedyWeather 0.21.1, T63/L27, ERA5 initial atmosphere.
 - Production removes the extra `l = lmax + 1` row from the ERA5 spectral
   launch before the first grid transform. The generic option remains off.
 - Full-temperature vertical advection, ported from SpeedyWeather PR #1286.

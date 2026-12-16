@@ -109,11 +109,16 @@ same levels), `toa_monthly.nc` (top-of-atmosphere radiation) and
 `eddy_6hourly.nc` (six-hourly wind, temperature and sea-level pressure for
 storm statistics). Each file holds means or samples over the whole run, from
 `start_date` for `duration_days`. The run length must be a whole number of
-six-hour periods, and the atmosphere timestep must divide one hour. The
-release scores check the number of samples for the production timestep of
-900 s; keep that timestep for any run that you will score. Scored callback
-state is included in compatible checkpoints, but the ordinary runner does
-not write a checkpoint during the run.
+six-hour periods, and the atmosphere timestep must divide one hour.
+
+The T63 production profile takes a 450 s step (eight precipitation samples
+per hour). The T31 profile takes a 900 s step (four per hour). When scoring
+a run, check that `flux_samples * timestep_seconds` in `monthly.nc` equals
+the averaging period, `duration_seconds`. Both profiles sample atmospheric
+state, winds and radiation hourly and the eddy fields every six hours.
+
+Scored callback state is included in compatible checkpoints, but the
+ordinary runner does not write a checkpoint during the run.
 
 The experimental [monthly runner](../scripts/run_dynamic_esm_monthly.jl)
 also seals each complete calendar month, including cloud profiles, and pairs
