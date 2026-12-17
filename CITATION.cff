@@ -5,7 +5,7 @@ authors:
   - family-names: Hunt
     given-names: Kieran
   - name: ReadyESM contributors
-version: 0.1.23
-date-released: 2026-12-10
+version: 0.1.24
+date-released: 2026-12-17
 url: https://github.com/kieranmrhunt/ReadyESM
 license: EUPL-1.2

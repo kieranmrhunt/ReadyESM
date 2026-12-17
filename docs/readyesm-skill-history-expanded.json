@@ -44,16 +44,17 @@
   "methods": {
     "comparison": "Lower is better. Do not compare across panels. These observed starts do not establish long-term climate skill.",
     "early": "One 31-day run per season and version, January and July 1993. Nine fields. Six regional RMSEs per field divided by their respective CMIP6 medians, area weighted, then averaged across fields. 59-model cohort. ERA5 and GPCP v2.3.",
-    "recent": "One run per version from 1 January 1993. March–June means, eight fields and 55 CMIP6 models. All bars use the same six-run mask with 8,482 cells at 850 hPa. See validation-v0.1.23.md."
+    "recent": "One run per version from 1 January 1993. March–June means, eight fields and 55 CMIP6 models. All bars use the same seven-run mask with 8,466 cells at 850 hPa. See validation-v0.1.24.md."
   },
-  "pdf_sha256": "2d850b356c35cd39dbb5ee6cd396b7fc61aed6dbd09e376ba9a2a6d1736ad1d0",
-  "png_sha256": "380107913008a5f9dea41c0f3df56989b03c3ff6ac6591722317f878e635a5fb",
+  "pdf_sha256": "2057f9330e2881739811d690dad8f56da1aeda885749bc076f0c376be9137960",
+  "png_sha256": "c38f956151b8bdd9900cfa6911c13d8f4305d5938a1704f19659e005d2ce18ac",
   "recent_onr8": {
-    "v0.1.19": 1.200685656125442,
-    "v0.1.20": 1.160484132799233,
-    "v0.1.21": 1.1790532433813428,
-    "v0.1.22": 1.1060116389487231,
-    "v0.1.23": 1.1534804063899435
+    "v0.1.19": 1.2006734640036107,
+    "v0.1.20": 1.1605486666591993,
+    "v0.1.21": 1.179084462885485,
+    "v0.1.22": 1.1059496656504841,
+    "v0.1.23": 1.153448737472446,
+    "v0.1.24": 1.1004296086266996
   },
   "release_notes": {
     "v0.1.0": "Production startup failed at a Terrarium method ambiguity fixed in v0.1.1.",
@@ -69,7 +70,8 @@
     },
     "v0.1.17–v0.1.18": "Canonical single-member histories. See readyesm_scorecard_versions_v017.json and readyesm_scorecard_versions_v018.json.",
     "v0.1.19": "January and July show one paired member. Initial temperature and humidity differ from v0.1.18. Released with failed energy and January sea-ice checks.",
-    "v0.1.1–v0.1.9": "July uses a reconstructed seasonal ECCO start. The default was January only."
+    "v0.1.1–v0.1.9": "July uses a reconstructed seasonal ECCO start. The default was January only.",
+    "v0.1.24": "First version at T63. The bar is the unperturbed run of the four-run release test."
   },
   "schema": "readyesm_skill_history_v4",
   "sources_sha256": {
@@ -80,9 +82,11 @@
     "MAIN": "77fab1490ff633bd3dcea4cbb5a055eddac8c29c26ef76bdcc974e38e5151de7",
     "NEW": "2095246a59bf6bad83961bbad2a03421f993b9386a31f74711339734883f2965",
     "scorecard-v0.1.23-partc.json": "9a5f896c5623337513c3d8385c8dc307ec9dd45e4e3d6a364b6e3ba4641b5741",
+    "scorecard-v0.1.24-partc.json": "a722d3727485cbce1207fc8277fe32c52550dc90f233359e2904e0e466213f1b",
     "v016_guard": "89fb8f20cb6fc7b94e2a4994d01dac7664f24d9c97693a4d7fa1745a395ce65f",
     "v016_stage": "a848d05a085fd571336a9ddaf7ef7a2ead1b31fee65548a8b09dbad672126f38",
-    "v023_common_masks": "b1746933b4c0b3e48750e62bc304cdf9f580eb96a5a21a4410abb9d4dfe42aad"
+    "v023_common_masks": "b1746933b4c0b3e48750e62bc304cdf9f580eb96a5a21a4410abb9d4dfe42aad",
+    "v024_common_masks": "1dd36b3d1862a0d9007a3d0fd69d8a7c4e72c21a6f5ac37964e76b4dc685bf5f"
   },
-  "typical_cmip6_onr8": 1.0430431437806162
+  "typical_cmip6_onr8": 1.0426804031405967
 }

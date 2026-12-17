@@ -1,12 +1,48 @@
 # Version history
 
-Current version: v0.1.23, 10 December 2026.
-Previous tagged version: [v0.1.22](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.22),
-26 November 2026.
+Current version: v0.1.24, 17 December 2026.
+Previous tagged version: [v0.1.23](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.23),
+10 December 2026.
 
 See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
+
+## 0.1.24 — 2026-12-17
+
+The standard atmosphere now uses T63 with a 450 s time step. Radiation is
+still calculated once per model hour. Earlier versions used T31. The T31
+setup is in `config/production_t31.yml` and keeps the v0.1.23 settings.
+
+At T63 the liquid cloud water path is 67.5 g/m². With 75 g/m², the T63
+tropics reflected too much sunlight.
+
+SpeedyWeather counts the large-scale condensation time scale in time steps.
+A new setting gives this time in seconds. The T63 setup uses 2,700 s, the
+same time as at T31. In four paired runs, the setting reduced the midlatitude
+column water errors. It also moved global net downward radiation closer to
+the T31 value. It did not reduce the large-scale share of rain, so the cause
+of these changes is not known.
+
+The model now loads the land–sea mask once. The second load added to the
+land fraction at some coasts. At T31 it added about 80,000 km² of land, which
+is 0.05% of the land area. This correction changes T31 results. A new T63
+mask file removes three isolated land points at Easter Island and Tristan da
+Cunha. The seasonal land data have no land near these points.
+
+**Start new runs with v0.1.24.** Continue a v0.1.23 run with the v0.1.23
+code and environment.
+
+The CPU suite passed all 77 test files on the release code. Four six-month
+A100 runs each reached 181 days and 34,752 steps. In a two-hour A100 test, a
+fresh process read the one-hour checkpoint. The checkpoints at one and two
+hours matched the continuous run.
+
+Four runs from 1 January 1993 give a mean error ratio of 1.092, against 1.136
+for v0.1.23. Lower is better. The mean decrease is 0.044, with a standard
+error of 0.015. Midlatitude column water vapour errors and extratropical
+reflected sunlight errors increased. See [known limitations](NOTES.md#main-known-limitations)
+and the [validation record](docs/validation-v0.1.24.md).
 
 ## 0.1.23 — 2026-12-10
 

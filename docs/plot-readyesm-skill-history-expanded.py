@@ -47,7 +47,7 @@ def main(record_path, png, pdf):
     record = json.loads(record_path.read_text())
     if record["schema"] != "readyesm_skill_history_v4":
         raise ValueError("unexpected score record")
-    recent = [f"v0.1.{i}" for i in range(19, 24)]
+    recent = [f"v0.1.{i}" for i in range(19, 25)]
     early = [f"v0.1.{i}" for i in range(1, 20)]
     six = series(record, "recent_onr8", recent)
     jan = series(record, "early_jan_onr9", early)
@@ -77,7 +77,7 @@ def main(record_path, png, pdf):
     top.barh(np.arange(len(recent)), six, height=.62, color=["#59758E"] * (len(recent) - 1) + ["#087568"])
     for i, value in enumerate(six):
         top.text(value + .017, i, f"{value:.4f}", va="center", weight="bold", size=11.5)
-    label(.035, .652, "Each version starts on 1 January. All bars use the same 8,482 cells at 850 hPa and 10,368 cells elsewhere.", 10, color=MUTED)
+    label(.035, .652, "Each version starts on 1 January. All bars use the same 8,466 cells at 850 hPa and 10,368 cells elsewhere.", 10, color=MUTED)
 
     label(.035, .608, "Separate 31-day runs", 15, "bold")
     label(.035, .583, "January and July 1993  ·  9 fields  ·  59 CMIP6 models", 11, color=MUTED)

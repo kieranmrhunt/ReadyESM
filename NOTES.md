@@ -61,15 +61,16 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
 
 ## Main known limitations
 
-- The T63 production setup has three regional losses relative to T31 in
-  four six-month members (March–June 1993, against ERA5 climatology).
-  Midlatitude column water vapour error increases in both hemispheres.
-  Reflected sunlight error increases in all extratropical bands. Tropical
-  850 hPa wind error increases. The column water and wind losses come from
+- The T63 production setup has regional losses relative to T31 in four
+  six-month runs (March–June 1993, against ERA5 climatology). Northern
+  midlatitude column water vapour error increases by 26%. Reflected sunlight
+  error increases by 6% to 15% in all four extratropical bands. Tropical
+  wind error at 200 hPa increases by 12%. The column water loss comes from
   the resolution change. At T63 the large-scale rain scheme removes about
   20% more water than at T31. The reflected sunlight loss comes from the
   lower liquid cloud water path of 67.5 g/m². That value removes the T63
-  tropical brightening but also darkens the midlatitudes by about 2 W/m².
+  tropical brightening but also darkens the midlatitudes. The cause of the
+  wind loss is not known.
 - The T63 profile fixes the large-scale condensation time scale at 2700 s,
   the same time as at T31. In four paired members this setting removed 23%
   (north) and 45% (south) of the midlatitude column water loss. Global net
