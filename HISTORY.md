@@ -1,6 +1,6 @@
 # Version history
 
-Current version: v0.1.24, 17 December 2026.
+Current version: v0.1.24, 18 December 2026.
 Previous tagged version: [v0.1.23](https://github.com/kieranmrhunt/ReadyESM/tree/v0.1.23),
 10 December 2026.
 
@@ -8,7 +8,7 @@ See [known limitations](NOTES.md), [current experiments](docs/experiments.md)
 and the [detailed development record](https://github.com/kieranmrhunt/ReadyESM/blob/9c6b388a18d0480d5e0145768fb7f9b72385811b/HISTORY.md)
 for test results and earlier work.
 
-## 0.1.24 — 2026-12-17
+## 0.1.24 — 2026-12-18
 
 The standard atmosphere now uses T63 with a 450 s time step. Radiation is
 still calculated once per model hour. Earlier versions used T31. The T31
