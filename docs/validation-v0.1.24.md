@@ -1,6 +1,6 @@
 # v0.1.24 validation record
 
-**The T63 release test passed.** Four six-month runs at T63 have a lower
+**The T63 package passed its release checks.** Four six-month runs at T63 have a lower
 mean error ratio than four runs of v0.1.23 at T31. Some regional errors
 increased. This release records those losses as known limitations.
 
@@ -64,8 +64,11 @@ fields. This test did not cover a restart during a long run.
 All eight runs started on 1 January 1993. Member 0 used the observed
 initial state. The other members used temperature perturbations of about
 0.005 K root mean square. The two versions use the same random seeds, but
-the perturbations differ because the grids differ. The v0.1.23 runs used
-code `f8265669534cbb28e80c5952ab57db7641edb2ca`.
+the perturbations differ because the grids differ. The v0.1.23 comparison
+uses development commit `f8265669534cbb28e80c5952ab57db7641edb2ca`.
+The [v0.1.23 repeat](validation-v0.1.23.md#four-pairs-from-one-date)
+reproduced member 0 on the versioned source. Members 1–3 ran only on the
+development commit.
 
 | Member | v0.1.23 job | v0.1.24 job | v0.1.23 ratio | v0.1.24 ratio | Change |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -82,10 +85,20 @@ This measures variation between nearby initial states on one date. It does
 not measure variation between years. The nine-field mean fell from 1.117852
 to 1.084950.
 
+### What the condensation experiment showed
+
+Within T63, increasing the time scale from 1,350 to 2,700 s reduced
+midlatitude column water vapour errors in both hemispheres. The share of
+moisture removal due to large-scale condensation rose from 22.62% to
+22.81%. The experiment required that share to fall, so it missed one of
+its three criteria for improvement. The eight-field mean changed from
+1.085580 to 1.092466 (paired change +0.006886, standard error 0.016823).
+The 2,700 s setting keeps the same physical time scale as T31.
+
 ### Regional changes
 
-The table lists the regional errors that changed by at least 5% and by at
-least two standard errors. Each value is the mean of four runs. Temperature
+The table compares v0.1.24 with v0.1.23. It lists regional errors that
+changed by at least 5% and by at least two standard errors. Each value is the mean of four runs. Temperature
 and wind errors are in K and m/s. Column water vapour is in kg/m².
 Precipitation is in mm/day. Radiation is in W/m².
 
@@ -155,10 +168,12 @@ was 105.375 W/m² for v0.1.23 and 105.539 W/m² for v0.1.24. The check allowed
 up to 105.875 W/m². The margin of 0.336 W/m² is smaller than the noise
 allowance of 0.372 W/m².
 
-In the unperturbed run, sea ice gathers in one coastal ocean cell off East
-Greenland at 66.75°N, 33.7°W. By 1 July 1993 this cell holds 8.4 m of ice.
-The matching T63 run with the older condensation time scale holds 9.7 m in
-the same cell. The v0.1.23 maximum on this date was 4.5 m.
+On 1 July 1993 the largest ice volume per unit cell area in the
+unperturbed run was 8.4 m of ice equivalent. This was in a coastal cell
+off East Greenland (66.75°N, 33.7°W). The quantity is ice concentration
+times thickness.
+The T63 run with the older condensation time scale reached 9.7 m in
+the same cell. The v0.1.23 global maximum was 4.5 m near Antarctica.
 
 [Day-181 maps](readiesm-v0.1.24-six-month-maps.png) ·
 [Daily timelines](readiesm-v0.1.24-six-month-timelines.png) ·

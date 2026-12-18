@@ -65,21 +65,21 @@ The Oceananigans grid-ordering override is in `src/ordered_ocean_grid.jl`.
   six-month runs (March–June 1993, against ERA5 climatology). Northern
   midlatitude column water vapour error increases by 26%. Reflected sunlight
   error increases by 6% to 15% in all four extratropical bands. Tropical
-  wind error at 200 hPa increases by 12%. The column water loss comes from
-  the resolution change. At T63 the large-scale rain scheme removes about
-  20% more water than at T31. The reflected sunlight loss comes from the
-  lower liquid cloud water path of 67.5 g/m². That value removes the T63
-  tropical brightening but also darkens the midlatitudes. The cause of the
-  wind loss is not known.
+  wind error at 200 hPa increases by 12%. At T63 the large-scale rain
+  scheme removes about 20% more water than at T31. Lowering the liquid
+  cloud water path to 67.5 g/m² reduced the tropical brightening at T63
+  and darkened the midlatitudes. Several settings changed between T31
+  and T63, so this comparison cannot isolate the effect of resolution.
 - The T63 profile fixes the large-scale condensation time scale at 2700 s,
   the same time as at T31. In four paired members this setting removed 23%
   (north) and 45% (south) of the midlatitude column water loss. Global net
   downward radiation is now 0.23 W/m² more negative than at T31, against
   0.76 W/m² without the setting. The tropical reflected sunlight check
   passed by 0.34 W/m², which is still inside its noise margin of 0.37 W/m².
-  Tropical column water error increased by 0.22 kg/m². The setting did not
-  reduce the large-scale share of rain, so the cause of these changes is
-  not known.
+  Compared with the 1,350 s T63 runs, tropical column water error rose by
+  0.22 kg/m². The large-scale share of moisture removal also rose, so
+  the [condensation experiment](docs/validation-v0.1.24.md#what-the-condensation-experiment-showed)
+  missed one of its criteria for improvement.
 - In four paired January 1993 starts, correcting the timing of downward
   radiation in the surface temperature solve cooled the northern polar
   atmosphere at 500 hPa in every pair. The March–June mean change was

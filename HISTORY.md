@@ -26,7 +26,7 @@ of these changes is not known.
 
 The model now loads the land–sea mask once. The second load added to the
 land fraction at some coasts. At T31 it added about 80,000 km² of land, which
-is 0.05% of the land area. This correction changes T31 results. A new T63
+is about 0.055% of the land area. This correction changes T31 results. A new T63
 mask file removes three isolated land points at Easter Island and Tristan da
 Cunha. The seasonal land data have no land near these points.
 
